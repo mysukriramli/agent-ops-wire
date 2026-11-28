@@ -1,11 +1,18 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-11-28T06:43:18.719903+00:00",
+    "generated_at": "2026-11-28T19:38:50.578835+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6667270981,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-28T15:24",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
+      "created_at": "2026-11-28T15:24:28Z"
+    },
     {
       "id": 6657333755,
       "repository": "odiseo159-beep/mergit-demo",
@@ -75,13 +82,6 @@
       "title": "[Bounty] Answer the 2 linked question(s)",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/5904",
       "created_at": "2026-11-27T17:04:07Z"
-    },
-    {
-      "id": 6651089787,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] Answer the 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5903",
-      "created_at": "2026-11-27T17:03:51Z"
     },
     {
       "id": 6649769108,

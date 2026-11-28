@@ -1,6 +1,7 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-11-28T15:24](https://github.com/relayhop/sn-monetization-runtime/issues/1445) (Opened: 2026-11-28T15:24:28Z)
 - **odiseo159-beep/mergit-demo**: [Add explorerUrl: the GIWA explorer link for a tx, an address or a block](https://github.com/odiseo159-beep/mergit-demo/issues/63) (Opened: 2026-11-28T01:40:42Z)
 - **odiseo159-beep/mergit-demo**: [Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC"](https://github.com/odiseo159-beep/mergit-demo/issues/62) (Opened: 2026-11-28T01:40:38Z)
 - **odiseo159-beep/mergit**: [Show escrow v3 and v4 payments on the builder record](https://github.com/odiseo159-beep/mergit/issues/29) (Opened: 2026-11-28T01:40:34Z)
@@ -11,7 +12,6 @@
 - **IES-BoilerRoom/wgsl-transcendental-math-core**: [($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (fold_wgsl_radiance_frames)](https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1) (Opened: 2026-11-27T19:14:47Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5905) (Opened: 2026-11-27T17:04:08Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5904) (Opened: 2026-11-27T17:04:07Z)
-- **Ikalus1988/MisakaNet**: [[Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5903) (Opened: 2026-11-27T17:03:51Z)
 - **alfrexo95/bounty-bot**: [🪙 [Web3] [Intern] Verify & modernize all multi-agent handof](https://github.com/alfrexo95/bounty-bot/issues/109) (Opened: 2026-11-27T15:51:11Z)
 - **alfrexo95/bounty-bot**: [🪙 [Web3] [Intern] Quickstart, async streaming & MCP/IAM exa](https://github.com/alfrexo95/bounty-bot/issues/108) (Opened: 2026-11-27T15:51:09Z)
 - **hanzoai/browser**: [[Intern] Multi-agent Chrome extension build & local `hanzoai/engine` BYOK smoke test](https://github.com/hanzoai/browser/issues/1) (Opened: 2026-11-27T07:12:40Z)
