@@ -1,11 +1,18 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-11-28T19:38:50.578835+00:00",
+    "generated_at": "2026-11-29T06:03:27.619774+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6674177583,
+      "repository": "odiseo159-beep/mergit-demo",
+      "title": "Add parseFundCommand: \"put 0.0005 ETH on <issue link>\" \u2192 amount and issue",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/112",
+      "created_at": "2026-11-29T03:03:41Z"
+    },
     {
       "id": 6667270981,
       "repository": "relayhop/sn-monetization-runtime",
@@ -126,69 +133,6 @@
       "created_at": "2026-11-27T07:10:58Z"
     },
     {
-      "id": 6641793112,
-      "repository": "hanzoai/post",
-      "title": "[Intern] Social publishing scheduler timezone & media validation unit tests",
-      "url": "https://github.com/hanzoai/post/issues/21",
-      "created_at": "2026-11-27T07:10:57Z"
-    },
-    {
-      "id": 6641792974,
-      "repository": "hanzoai/mail",
-      "title": "[Intern] Local loopback SMTP/IMAP/webmail smoke test & 5-minute dev recipe",
-      "url": "https://github.com/hanzoai/mail/issues/1",
-      "created_at": "2026-11-27T07:10:57Z"
-    },
-    {
-      "id": 6641792905,
-      "repository": "hanzoai/cal",
-      "title": "[Intern] Local scheduling E2E flow backed by `hanzoai/cloud` (`/v1/base`)",
-      "url": "https://github.com/hanzoai/cal/issues/1",
-      "created_at": "2026-11-27T07:10:56Z"
-    },
-    {
-      "id": 6641792810,
-      "repository": "hanzoai/billing",
-      "title": "[Intern] Plans, invoices & usage dashboard mock-API test suite",
-      "url": "https://github.com/hanzoai/billing/issues/1",
-      "created_at": "2026-11-27T07:10:56Z"
-    },
-    {
-      "id": 6641792613,
-      "repository": "hanzoai/ide",
-      "title": "[Intern] Clean source build, large-repo (`hanzoai/cloud`) open latency profile & warning cleanup",
-      "url": "https://github.com/hanzoai/ide/issues/20",
-      "created_at": "2026-11-27T07:10:55Z"
-    },
-    {
-      "id": 6641792728,
-      "repository": "hanzoai/team",
-      "title": "[Intern] Clean local build, `@hanzo/gui` peer check & core workspace UI smoke tests",
-      "url": "https://github.com/hanzoai/team/issues/43",
-      "created_at": "2026-11-27T07:10:55Z"
-    },
-    {
-      "id": 6641792514,
-      "repository": "hanzoai/ui",
-      "title": "[Intern] Verify `@hanzo/ui` tree-shaking, React 19 / Next.js static export & Storybook/tests",
-      "url": "https://github.com/hanzoai/ui/issues/337",
-      "created_at": "2026-11-27T07:10:54Z"
-    },
-    {
-      "id": 6641792533,
-      "repository": "hanzoai/extension",
-      "title": "[Intern] Browser extension (Chrome/Firefox/Edge) + VS Code `.vsix` build & ZAP/MCP bridge QA",
-      "url": "https://github.com/hanzoai/extension/issues/30",
-      "created_at": "2026-11-27T07:10:54Z"
-    },
-    {
-      "id": 6641792437,
-      "repository": "hanzoai/gui",
-      "title": "[Intern] Keyboard navigation, focus-ring & WCAG AA accessibility audit on core primitives",
-      "url": "https://github.com/hanzoai/gui/issues/21",
-      "created_at": "2026-11-27T07:10:54Z"
-    },
-    {
       "id": 6641792326,
       "repository": "hanzoai/chat",
       "title": "[Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests",
@@ -215,6 +159,62 @@
       "title": "[Intern] Local Cloud (`hanzo up`) & local Engine (`:1234`) endpoint switcher QA",
       "url": "https://github.com/hanzoai/desktop/issues/67",
       "created_at": "2026-11-27T07:10:52Z"
+    },
+    {
+      "id": 6641792039,
+      "repository": "hanzoai/dev",
+      "title": "[Intern] Standalone Tauri desktop build & cross-OS QA (macOS, Linux, Windows)",
+      "url": "https://github.com/hanzoai/dev/issues/106",
+      "created_at": "2026-11-27T07:10:52Z"
+    },
+    {
+      "id": 6641791874,
+      "repository": "hanzoai/flow",
+      "title": "[Intern] Clean local boot & 3 starter agentic workflow templates (RAG, Router, Tool Agent)",
+      "url": "https://github.com/hanzoai/flow/issues/51",
+      "created_at": "2026-11-27T07:10:51Z"
+    },
+    {
+      "id": 6641791863,
+      "repository": "hanzoai/studio",
+      "title": "[Intern] Local node-graph pipeline verification & API health smoke tests",
+      "url": "https://github.com/hanzoai/studio/issues/1",
+      "created_at": "2026-11-27T07:10:51Z"
+    },
+    {
+      "id": 6641791659,
+      "repository": "hanzoai/bot",
+      "title": "[Intern] Offline-first `hanzo-bot onboard` wired to local `engine` (`:1234`) + `cloud` (`:8080`)",
+      "url": "https://github.com/hanzoai/bot/issues/96",
+      "created_at": "2026-11-27T07:10:50Z"
+    },
+    {
+      "id": 6641791236,
+      "repository": "hanzoai/engine",
+      "title": "[Intern] Cross-platform local `zen-nano` inference QA (OpenAI, Anthropic, Embeddings & `/ui`)",
+      "url": "https://github.com/hanzoai/engine/issues/164",
+      "created_at": "2026-11-27T07:10:48Z"
+    },
+    {
+      "id": 6641791317,
+      "repository": "hanzoai/engine",
+      "title": "[Intern] Streaming tool-calling & JSON-schema structured output conformance suite",
+      "url": "https://github.com/hanzoai/engine/issues/165",
+      "created_at": "2026-11-27T07:10:48Z"
+    },
+    {
+      "id": 6641791012,
+      "repository": "hanzoai/ai",
+      "title": "[Intern] Local `hanzoai/engine` streaming proxy & 503 failover test suite",
+      "url": "https://github.com/hanzoai/ai/issues/196",
+      "created_at": "2026-11-27T07:10:47Z"
+    },
+    {
+      "id": 6641791001,
+      "repository": "hanzoai/s3",
+      "title": "[Intern] S3 API conformance test suite (multipart upload, range GET, ETag, presigned URLs)",
+      "url": "https://github.com/hanzoai/s3/issues/56",
+      "created_at": "2026-11-27T07:10:47Z"
     }
   ]
 }
