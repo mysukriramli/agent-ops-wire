@@ -1,11 +1,67 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-11-29T06:03:27.619774+00:00",
+    "generated_at": "2026-11-29T20:01:41.612200+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6681967584,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-29T17:41",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1447",
+      "created_at": "2026-11-29T17:41:28Z"
+    },
+    {
+      "id": 6681607923,
+      "repository": "IES-BoilerRoom/axi4-crossbar-qos-arbiter",
+      "title": "($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter)",
+      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2",
+      "created_at": "2026-11-29T17:07:45Z"
+    },
+    {
+      "id": 6681607806,
+      "repository": "IES-BoilerRoom/axi4-crossbar-qos-arbiter",
+      "title": "[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames)",
+      "url": "https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1",
+      "created_at": "2026-11-29T17:07:44Z"
+    },
+    {
+      "id": 6681607517,
+      "repository": "IES-BoilerRoom/ed25519-ct-limb-verifier",
+      "title": "($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)",
+      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2",
+      "created_at": "2026-11-29T17:07:43Z"
+    },
+    {
+      "id": 6681607415,
+      "repository": "IES-BoilerRoom/ed25519-ct-limb-verifier",
+      "title": "[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire_frames)",
+      "url": "https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1",
+      "created_at": "2026-11-29T17:07:42Z"
+    },
+    {
+      "id": 6680839424,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5985",
+      "created_at": "2026-11-29T15:56:41Z"
+    },
+    {
+      "id": 6680835570,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 4 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5984",
+      "created_at": "2026-11-29T15:56:19Z"
+    },
+    {
+      "id": 6680519176,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-29T15:26",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1446",
+      "created_at": "2026-11-29T15:26:43Z"
+    },
     {
       "id": 6674177583,
       "repository": "odiseo159-beep/mergit-demo",
@@ -47,20 +103,6 @@
       "title": "Make mergit_fund_link warn when the issue already has a live bounty",
       "url": "https://github.com/odiseo159-beep/mergit/issues/28",
       "created_at": "2026-11-28T01:40:30Z"
-    },
-    {
-      "id": 6653035701,
-      "repository": "IES-BoilerRoom/wasm-component-canonical-abi",
-      "title": "ci/canonical_abi: Verify zero-reallocation UTF-8 frame lifting under deterministic fuel metering - Reward $225 USDC",
-      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/2",
-      "created_at": "2026-11-27T19:14:50Z"
-    },
-    {
-      "id": 6653035580,
-      "repository": "IES-BoilerRoom/wasm-component-canonical-abi",
-      "title": "[$100] fix(canonical_abi): Fix canonical string frame ceiling and align deterministic instruction gas polynomial (lift_canonical_string_frames)",
-      "url": "https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1",
-      "created_at": "2026-11-27T19:14:49Z"
     },
     {
       "id": 6653035276,
@@ -173,48 +215,6 @@
       "title": "[Intern] Clean local boot & 3 starter agentic workflow templates (RAG, Router, Tool Agent)",
       "url": "https://github.com/hanzoai/flow/issues/51",
       "created_at": "2026-11-27T07:10:51Z"
-    },
-    {
-      "id": 6641791863,
-      "repository": "hanzoai/studio",
-      "title": "[Intern] Local node-graph pipeline verification & API health smoke tests",
-      "url": "https://github.com/hanzoai/studio/issues/1",
-      "created_at": "2026-11-27T07:10:51Z"
-    },
-    {
-      "id": 6641791659,
-      "repository": "hanzoai/bot",
-      "title": "[Intern] Offline-first `hanzo-bot onboard` wired to local `engine` (`:1234`) + `cloud` (`:8080`)",
-      "url": "https://github.com/hanzoai/bot/issues/96",
-      "created_at": "2026-11-27T07:10:50Z"
-    },
-    {
-      "id": 6641791236,
-      "repository": "hanzoai/engine",
-      "title": "[Intern] Cross-platform local `zen-nano` inference QA (OpenAI, Anthropic, Embeddings & `/ui`)",
-      "url": "https://github.com/hanzoai/engine/issues/164",
-      "created_at": "2026-11-27T07:10:48Z"
-    },
-    {
-      "id": 6641791317,
-      "repository": "hanzoai/engine",
-      "title": "[Intern] Streaming tool-calling & JSON-schema structured output conformance suite",
-      "url": "https://github.com/hanzoai/engine/issues/165",
-      "created_at": "2026-11-27T07:10:48Z"
-    },
-    {
-      "id": 6641791012,
-      "repository": "hanzoai/ai",
-      "title": "[Intern] Local `hanzoai/engine` streaming proxy & 503 failover test suite",
-      "url": "https://github.com/hanzoai/ai/issues/196",
-      "created_at": "2026-11-27T07:10:47Z"
-    },
-    {
-      "id": 6641791001,
-      "repository": "hanzoai/s3",
-      "title": "[Intern] S3 API conformance test suite (multipart upload, range GET, ETag, presigned URLs)",
-      "url": "https://github.com/hanzoai/s3/issues/56",
-      "created_at": "2026-11-27T07:10:47Z"
     }
   ]
 }
