@@ -1,6 +1,9 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-11-29T23:59](https://github.com/relayhop/sn-monetization-runtime/issues/1448) (Opened: 2026-11-29T23:59:33Z)
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409) (Opened: 2026-11-29T22:42:44Z)
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410) (Opened: 2026-11-29T22:42:44Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-11-29T17:41](https://github.com/relayhop/sn-monetization-runtime/issues/1447) (Opened: 2026-11-29T17:41:28Z)
 - **IES-BoilerRoom/axi4-crossbar-qos-arbiter**: [($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter)](https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2) (Opened: 2026-11-29T17:07:45Z)
 - **IES-BoilerRoom/axi4-crossbar-qos-arbiter**: [[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames)](https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1) (Opened: 2026-11-29T17:07:44Z)
@@ -9,7 +12,6 @@
 - **Ikalus1988/MisakaNet**: [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5985) (Opened: 2026-11-29T15:56:41Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] Answer the 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5984) (Opened: 2026-11-29T15:56:19Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-11-29T15:26](https://github.com/relayhop/sn-monetization-runtime/issues/1446) (Opened: 2026-11-29T15:26:43Z)
-- **odiseo159-beep/mergit-demo**: [Add parseFundCommand: "put 0.0005 ETH on <issue link>" → amount and issue](https://github.com/odiseo159-beep/mergit-demo/issues/112) (Opened: 2026-11-29T03:03:41Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-11-28T15:24](https://github.com/relayhop/sn-monetization-runtime/issues/1445) (Opened: 2026-11-28T15:24:28Z)
 - **odiseo159-beep/mergit-demo**: [Add explorerUrl: the GIWA explorer link for a tx, an address or a block](https://github.com/odiseo159-beep/mergit-demo/issues/63) (Opened: 2026-11-28T01:40:42Z)
 - **odiseo159-beep/mergit-demo**: [Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC"](https://github.com/odiseo159-beep/mergit-demo/issues/62) (Opened: 2026-11-28T01:40:38Z)
@@ -23,11 +25,9 @@
 - **alfrexo95/bounty-bot**: [🪙 [Web3] [Intern] Quickstart, async streaming & MCP/IAM exa](https://github.com/alfrexo95/bounty-bot/issues/108) (Opened: 2026-11-27T15:51:09Z)
 - **hanzoai/browser**: [[Intern] Multi-agent Chrome extension build & local `hanzoai/engine` BYOK smoke test](https://github.com/hanzoai/browser/issues/1) (Opened: 2026-11-27T07:12:40Z)
 - **hanzoai/docs**: [[Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & OSS Onboarding guides](https://github.com/hanzoai/docs/issues/26) (Opened: 2026-11-27T07:11:00Z)
-- **hanzoai/python-sdk**: [[Intern] Quickstart, async streaming & MCP/IAM example verification on Python 3.12+](https://github.com/hanzoai/python-sdk/issues/55) (Opened: 2026-11-27T07:10:59Z)
 - **hanzoai/o11y**: [[Intern] OpenTelemetry OTLP trace/metric/log ingest smoke test from local `hanzoai/cloud`](https://github.com/hanzoai/o11y/issues/49) (Opened: 2026-11-27T07:10:58Z)
 - **hanzoai/chat**: [[Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests](https://github.com/hanzoai/chat/issues/3) (Opened: 2026-11-27T07:10:53Z)
 - **hanzoai/app**: [[Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the `@hanzo/app` siderail](https://github.com/hanzoai/app/issues/140) (Opened: 2026-11-27T07:10:53Z)
 - **hanzoai/mobile**: [[Intern] Android APK/ADB & iOS Xcode USB end-to-end install and UX QA](https://github.com/hanzoai/mobile/issues/2) (Opened: 2026-11-27T07:10:53Z)
 - **hanzoai/desktop**: [[Intern] Local Cloud (`hanzo up`) & local Engine (`:1234`) endpoint switcher QA](https://github.com/hanzoai/desktop/issues/67) (Opened: 2026-11-27T07:10:52Z)
 - **hanzoai/dev**: [[Intern] Standalone Tauri desktop build & cross-OS QA (macOS, Linux, Windows)](https://github.com/hanzoai/dev/issues/106) (Opened: 2026-11-27T07:10:52Z)
-- **hanzoai/flow**: [[Intern] Clean local boot & 3 starter agentic workflow templates (RAG, Router, Tool Agent)](https://github.com/hanzoai/flow/issues/51) (Opened: 2026-11-27T07:10:51Z)
