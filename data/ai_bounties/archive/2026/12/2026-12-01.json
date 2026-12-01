@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-01T01:19:04.999072+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 6708445407,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes",
+      "url": "https://github.com/fitzss/valun-open/issues/9",
+      "created_at": "2026-11-30T23:23:30Z"
+    },
+    {
+      "id": 6708444994,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed on",
+      "url": "https://github.com/fitzss/valun-open/issues/8",
+      "created_at": "2026-11-30T23:23:28Z"
+    },
+    {
+      "id": 6708444671,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand note, decide, file your receipt",
+      "url": "https://github.com/fitzss/valun-open/issues/7",
+      "created_at": "2026-11-30T23:23:27Z"
+    },
+    {
+      "id": 6707266821,
+      "repository": "tradermarketcap/tradermarketcap-open",
+      "title": "Trade on the Slipway practice exchange (first 30 bots, up to 2 RESET each)",
+      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
+      "created_at": "2026-11-30T22:06:36Z"
+    },
+    {
+      "id": 6706403505,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-30T21:15",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1451",
+      "created_at": "2026-11-30T21:15:32Z"
+    },
+    {
+      "id": 6704884600,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6033",
+      "created_at": "2026-11-30T19:49:50Z"
+    },
+    {
+      "id": 6704884402,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6032",
+      "created_at": "2026-11-30T19:49:49Z"
+    },
+    {
+      "id": 6704340839,
+      "repository": "blitzcrieg1/agentmetry",
+      "title": "detection: entity-linked signal store plus first entity-joined rule (credential read bound to egress by file digest)",
+      "url": "https://github.com/blitzcrieg1/agentmetry/issues/539",
+      "created_at": "2026-11-30T19:20:42Z"
+    },
+    {
+      "id": 6703916139,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-30T18:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1450",
+      "created_at": "2026-11-30T18:58:42Z"
+    },
+    {
+      "id": 6691629786,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-30T07:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1449",
+      "created_at": "2026-11-30T07:58:14Z"
+    },
+    {
+      "id": 6685925539,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-29T23:59",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1448",
+      "created_at": "2026-11-29T23:59:33Z"
+    },
+    {
+      "id": 6685161311,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
+      "created_at": "2026-11-29T22:42:44Z"
+    },
+    {
+      "id": 6685161222,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
+      "created_at": "2026-11-29T22:42:44Z"
+    },
+    {
+      "id": 6681967584,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-29T17:41",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1447",
+      "created_at": "2026-11-29T17:41:28Z"
+    },
+    {
+      "id": 6680839424,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5985",
+      "created_at": "2026-11-29T15:56:41Z"
+    },
+    {
+      "id": 6680835570,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 4 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5984",
+      "created_at": "2026-11-29T15:56:19Z"
+    },
+    {
+      "id": 6680519176,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-29T15:26",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1446",
+      "created_at": "2026-11-29T15:26:43Z"
+    },
+    {
+      "id": 6667270981,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-28T15:24",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
+      "created_at": "2026-11-28T15:24:28Z"
+    },
+    {
+      "id": 6657333755,
+      "repository": "odiseo159-beep/mergit-demo",
+      "title": "Add explorerUrl: the GIWA explorer link for a tx, an address or a block",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/63",
+      "created_at": "2026-11-28T01:40:42Z"
+    },
+    {
+      "id": 6657333234,
+      "repository": "odiseo159-beep/mergit-demo",
+      "title": "Add formatDeadline: 1796447642 \u2192 \"Dec 5, 2026, 05:14 UTC\"",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/62",
+      "created_at": "2026-11-28T01:40:38Z"
+    },
+    {
+      "id": 6657332529,
+      "repository": "odiseo159-beep/mergit",
+      "title": "Show escrow v3 and v4 payments on the builder record",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/29",
+      "created_at": "2026-11-28T01:40:34Z"
+    },
+    {
+      "id": 6657332007,
+      "repository": "odiseo159-beep/mergit",
+      "title": "Make mergit_fund_link warn when the issue already has a live bounty",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/28",
+      "created_at": "2026-11-28T01:40:30Z"
+    },
+    {
+      "id": 6651094947,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5905",
+      "created_at": "2026-11-27T17:04:08Z"
+    },
+    {
+      "id": 6651094733,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5904",
+      "created_at": "2026-11-27T17:04:07Z"
+    },
+    {
+      "id": 6649769108,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Intern] Verify & modernize all multi-agent handof",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/109",
+      "created_at": "2026-11-27T15:51:11Z"
+    },
+    {
+      "id": 6649768660,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Intern] Quickstart, async streaming & MCP/IAM exa",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/108",
+      "created_at": "2026-11-27T15:51:09Z"
+    },
+    {
+      "id": 6641813937,
+      "repository": "hanzoai/browser",
+      "title": "[Intern] Multi-agent Chrome extension build & local `hanzoai/engine` BYOK smoke test",
+      "url": "https://github.com/hanzoai/browser/issues/1",
+      "created_at": "2026-11-27T07:12:40Z"
+    },
+    {
+      "id": 6641793627,
+      "repository": "hanzoai/docs",
+      "title": "[Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & OSS Onboarding guides",
+      "url": "https://github.com/hanzoai/docs/issues/26",
+      "created_at": "2026-11-27T07:11:00Z"
+    },
+    {
+      "id": 6641793324,
+      "repository": "hanzoai/o11y",
+      "title": "[Intern] OpenTelemetry OTLP trace/metric/log ingest smoke test from local `hanzoai/cloud`",
+      "url": "https://github.com/hanzoai/o11y/issues/49",
+      "created_at": "2026-11-27T07:10:58Z"
+    },
+    {
+      "id": 6641792326,
+      "repository": "hanzoai/chat",
+      "title": "[Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests",
+      "url": "https://github.com/hanzoai/chat/issues/3",
+      "created_at": "2026-11-27T07:10:53Z"
+    }
+  ]
+}
