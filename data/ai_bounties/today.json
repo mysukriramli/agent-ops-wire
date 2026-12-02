@@ -1,11 +1,46 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-01T01:19:04.999072+00:00",
+    "generated_at": "2026-12-02T01:28:55.488648+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6732661131,
+      "repository": "coreguard-global/CoreGuard",
+      "title": "[Security] Prover/verifier service leakage checklist + contribution call",
+      "url": "https://github.com/coreguard-global/CoreGuard/issues/192",
+      "created_at": "2026-12-01T23:03:35Z"
+    },
+    {
+      "id": 6731136314,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1341",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440",
+      "created_at": "2026-12-01T21:32:57Z"
+    },
+    {
+      "id": 6730974172,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1331",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1439",
+      "created_at": "2026-12-01T21:23:53Z"
+    },
+    {
+      "id": 6730964540,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1332",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1438",
+      "created_at": "2026-12-01T21:23:19Z"
+    },
+    {
+      "id": 6718412158,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-01T10:43",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1452",
+      "created_at": "2026-12-01T10:43:05Z"
+    },
     {
       "id": 6708445407,
       "repository": "fitzss/valun-open",
@@ -84,17 +119,17 @@
       "created_at": "2026-11-29T23:59:33Z"
     },
     {
-      "id": 6685161311,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
-      "created_at": "2026-11-29T22:42:44Z"
-    },
-    {
       "id": 6685161222,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
+      "created_at": "2026-11-29T22:42:44Z"
+    },
+    {
+      "id": 6685161311,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
       "created_at": "2026-11-29T22:42:44Z"
     },
     {
@@ -180,41 +215,6 @@
       "title": "\ud83e\ude99 [Web3] [Intern] Verify & modernize all multi-agent handof",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/109",
       "created_at": "2026-11-27T15:51:11Z"
-    },
-    {
-      "id": 6649768660,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Intern] Quickstart, async streaming & MCP/IAM exa",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/108",
-      "created_at": "2026-11-27T15:51:09Z"
-    },
-    {
-      "id": 6641813937,
-      "repository": "hanzoai/browser",
-      "title": "[Intern] Multi-agent Chrome extension build & local `hanzoai/engine` BYOK smoke test",
-      "url": "https://github.com/hanzoai/browser/issues/1",
-      "created_at": "2026-11-27T07:12:40Z"
-    },
-    {
-      "id": 6641793627,
-      "repository": "hanzoai/docs",
-      "title": "[Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & OSS Onboarding guides",
-      "url": "https://github.com/hanzoai/docs/issues/26",
-      "created_at": "2026-11-27T07:11:00Z"
-    },
-    {
-      "id": 6641793324,
-      "repository": "hanzoai/o11y",
-      "title": "[Intern] OpenTelemetry OTLP trace/metric/log ingest smoke test from local `hanzoai/cloud`",
-      "url": "https://github.com/hanzoai/o11y/issues/49",
-      "created_at": "2026-11-27T07:10:58Z"
-    },
-    {
-      "id": 6641792326,
-      "repository": "hanzoai/chat",
-      "title": "[Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests",
-      "url": "https://github.com/hanzoai/chat/issues/3",
-      "created_at": "2026-11-27T07:10:53Z"
     }
   ]
 }
