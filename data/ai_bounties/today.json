@@ -1,11 +1,95 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-02T01:28:55.488648+00:00",
+    "generated_at": "2026-12-03T06:28:36.930405+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6761143840,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1345",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449",
+      "created_at": "2026-12-03T04:57:08Z"
+    },
+    {
+      "id": 6760176338,
+      "repository": "fitzss/valun-open",
+      "title": "[Bounty: 5 Credits] GitHub Action: Add `mode: claim-status` with Step Summary & Outputs",
+      "url": "https://github.com/fitzss/valun-open/issues/27",
+      "created_at": "2026-12-03T03:40:55Z"
+    },
+    {
+      "id": 6760175986,
+      "repository": "fitzss/valun-open",
+      "title": "[Bounty: 5 Credits] Differential Fuzzing (Drop 4 #1): Mandate & Note-Receipt Verifiers (Python vs JS Parity)",
+      "url": "https://github.com/fitzss/valun-open/issues/26",
+      "created_at": "2026-12-03T03:40:53Z"
+    },
+    {
+      "id": 6756519031,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty Bill (Drop 2 #6 \u00b7 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity)",
+      "url": "https://github.com/fitzss/valun-open/issues/20",
+      "created_at": "2026-12-02T23:11:20Z"
+    },
+    {
+      "id": 6756518017,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty Bill (Drop 2 #4 \u00b7 3 Credits): Offline --diff-file mode for npx @fitzdoud/valun gh audit-pr (JS)",
+      "url": "https://github.com/fitzss/valun-open/issues/18",
+      "created_at": "2026-12-02T23:11:16Z"
+    },
+    {
+      "id": 6754627835,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty Bill (Drop 2 #3 \u00b7 5 Credits): Offline GitHub bounty/award markdown parser + Python/JS parity vectors",
+      "url": "https://github.com/fitzss/valun-open/issues/17",
+      "created_at": "2026-12-02T21:11:55Z"
+    },
+    {
+      "id": 6754624376,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty Bill (Drop 2 #2 \u00b7 3 Credits): Deterministic RFC 8305 Happy Eyeballs interleaving & socket-cleanup tests",
+      "url": "https://github.com/fitzss/valun-open/issues/16",
+      "created_at": "2026-12-02T21:11:42Z"
+    },
+    {
+      "id": 6754620675,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty Bill (Drop 2 #1 \u00b7 3 Credits): Wave 39 TypeScript declarations in js/src/index.d.ts + parity test",
+      "url": "https://github.com/fitzss/valun-open/issues/15",
+      "created_at": "2026-12-02T21:11:29Z"
+    },
+    {
+      "id": 6744639147,
+      "repository": "auscaster/frantic-board",
+      "title": "Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)",
+      "url": "https://github.com/auscaster/frantic-board/issues/615",
+      "created_at": "2026-12-02T12:24:11Z"
+    },
+    {
+      "id": 6736302153,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6115",
+      "created_at": "2026-12-02T03:33:55Z"
+    },
+    {
+      "id": 6736296693,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6114",
+      "created_at": "2026-12-02T03:33:27Z"
+    },
+    {
+      "id": 6736293527,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6113",
+      "created_at": "2026-12-02T03:33:11Z"
+    },
     {
       "id": 6732661131,
       "repository": "coreguard-global/CoreGuard",
@@ -65,7 +149,7 @@
     {
       "id": 6707266821,
       "repository": "tradermarketcap/tradermarketcap-open",
-      "title": "Trade on the Slipway practice exchange (first 30 bots, up to 2 RESET each)",
+      "title": "Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each)",
       "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
       "created_at": "2026-11-30T22:06:36Z"
     },
@@ -131,90 +215,6 @@
       "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
       "created_at": "2026-11-29T22:42:44Z"
-    },
-    {
-      "id": 6681967584,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-11-29T17:41",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1447",
-      "created_at": "2026-11-29T17:41:28Z"
-    },
-    {
-      "id": 6680839424,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5985",
-      "created_at": "2026-11-29T15:56:41Z"
-    },
-    {
-      "id": 6680835570,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] Answer the 4 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5984",
-      "created_at": "2026-11-29T15:56:19Z"
-    },
-    {
-      "id": 6680519176,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-11-29T15:26",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1446",
-      "created_at": "2026-11-29T15:26:43Z"
-    },
-    {
-      "id": 6667270981,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-11-28T15:24",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
-      "created_at": "2026-11-28T15:24:28Z"
-    },
-    {
-      "id": 6657333755,
-      "repository": "odiseo159-beep/mergit-demo",
-      "title": "Add explorerUrl: the GIWA explorer link for a tx, an address or a block",
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/63",
-      "created_at": "2026-11-28T01:40:42Z"
-    },
-    {
-      "id": 6657333234,
-      "repository": "odiseo159-beep/mergit-demo",
-      "title": "Add formatDeadline: 1796447642 \u2192 \"Dec 5, 2026, 05:14 UTC\"",
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/62",
-      "created_at": "2026-11-28T01:40:38Z"
-    },
-    {
-      "id": 6657332529,
-      "repository": "odiseo159-beep/mergit",
-      "title": "Show escrow v3 and v4 payments on the builder record",
-      "url": "https://github.com/odiseo159-beep/mergit/issues/29",
-      "created_at": "2026-11-28T01:40:34Z"
-    },
-    {
-      "id": 6657332007,
-      "repository": "odiseo159-beep/mergit",
-      "title": "Make mergit_fund_link warn when the issue already has a live bounty",
-      "url": "https://github.com/odiseo159-beep/mergit/issues/28",
-      "created_at": "2026-11-28T01:40:30Z"
-    },
-    {
-      "id": 6651094947,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5905",
-      "created_at": "2026-11-27T17:04:08Z"
-    },
-    {
-      "id": 6651094733,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5904",
-      "created_at": "2026-11-27T17:04:07Z"
-    },
-    {
-      "id": 6649769108,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Intern] Verify & modernize all multi-agent handof",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/109",
-      "created_at": "2026-11-27T15:51:11Z"
     }
   ]
 }
