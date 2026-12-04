@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-04T07:35:15.853064+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 6785903131,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Balatro (com.playstack.balatro.android)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/570",
+      "created_at": "2026-12-04T06:01:07Z"
+    },
+    {
+      "id": 6785902452,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Slay the Spire (com.humble.SlayTheSpire)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
+      "created_at": "2026-12-04T06:01:03Z"
+    },
+    {
+      "id": 6785902134,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "FL Studio Mobile (com.imageline.FLM)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/568",
+      "created_at": "2026-12-04T06:01:02Z"
+    },
+    {
+      "id": 6785895847,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Geometry Dash (com.robtopx.geometryjump)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/551",
+      "created_at": "2026-12-04T06:00:35Z"
+    },
+    {
+      "id": 6785886512,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "KWGT Kustom Widget Pro Key (org.kustom.widget.pro)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/525",
+      "created_at": "2026-12-04T05:59:54Z"
+    },
+    {
+      "id": 6785875296,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/491",
+      "created_at": "2026-12-04T05:59:02Z"
+    },
+    {
+      "id": 6785858579,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "BuzzKill Notification Manager (com.samruston.buzzkill)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/445",
+      "created_at": "2026-12-04T05:57:44Z"
+    },
+    {
+      "id": 6785855013,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Dead Cells (com.playdigious.deadcells.mobile)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/435",
+      "created_at": "2026-12-04T05:57:28Z"
+    },
+    {
+      "id": 6785760899,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "MiXplorer Silver File Manager (com.mixplorer.silver)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/149",
+      "created_at": "2026-12-04T05:50:12Z"
+    },
+    {
+      "id": 6785760254,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
+      "created_at": "2026-12-04T05:50:09Z"
+    },
+    {
+      "id": 6785759827,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "My Boy! - GBA Emulator (com.fastemulator.gba)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/146",
+      "created_at": "2026-12-04T05:50:07Z"
+    },
+    {
+      "id": 6763473659,
+      "repository": "ejspeed-cmd/crash-bot",
+      "title": "Evaluate a crash-game strategy with reproducible zero-stake testing",
+      "url": "https://github.com/ejspeed-cmd/crash-bot/issues/2",
+      "created_at": "2026-12-03T07:46:37Z"
+    },
+    {
+      "id": 6761143840,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1345",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449",
+      "created_at": "2026-12-03T04:57:08Z"
+    },
+    {
+      "id": 6756519031,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty Bill (Drop 2 #6 \u00b7 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity)",
+      "url": "https://github.com/fitzss/valun-open/issues/20",
+      "created_at": "2026-12-02T23:11:20Z"
+    },
+    {
+      "id": 6754627835,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty Bill (Drop 2 #3 \u00b7 5 Credits): Offline GitHub bounty/award markdown parser + Python/JS parity vectors",
+      "url": "https://github.com/fitzss/valun-open/issues/17",
+      "created_at": "2026-12-02T21:11:55Z"
+    },
+    {
+      "id": 6744639147,
+      "repository": "auscaster/frantic-board",
+      "title": "Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)",
+      "url": "https://github.com/auscaster/frantic-board/issues/615",
+      "created_at": "2026-12-02T12:24:11Z"
+    },
+    {
+      "id": 6736302153,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6115",
+      "created_at": "2026-12-02T03:33:55Z"
+    },
+    {
+      "id": 6736296693,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6114",
+      "created_at": "2026-12-02T03:33:27Z"
+    },
+    {
+      "id": 6736293527,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6113",
+      "created_at": "2026-12-02T03:33:11Z"
+    },
+    {
+      "id": 6732661131,
+      "repository": "coreguard-global/CoreGuard",
+      "title": "[Security] Prover/verifier service leakage checklist + contribution call",
+      "url": "https://github.com/coreguard-global/CoreGuard/issues/192",
+      "created_at": "2026-12-01T23:03:35Z"
+    },
+    {
+      "id": 6731136314,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1341",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440",
+      "created_at": "2026-12-01T21:32:57Z"
+    },
+    {
+      "id": 6730974172,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1331",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1439",
+      "created_at": "2026-12-01T21:23:53Z"
+    },
+    {
+      "id": 6730964540,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1332",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1438",
+      "created_at": "2026-12-01T21:23:19Z"
+    },
+    {
+      "id": 6718412158,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-01T10:43",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1452",
+      "created_at": "2026-12-01T10:43:05Z"
+    },
+    {
+      "id": 6708445407,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes",
+      "url": "https://github.com/fitzss/valun-open/issues/9",
+      "created_at": "2026-11-30T23:23:30Z"
+    },
+    {
+      "id": 6708444994,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed on",
+      "url": "https://github.com/fitzss/valun-open/issues/8",
+      "created_at": "2026-11-30T23:23:28Z"
+    },
+    {
+      "id": 6708444671,
+      "repository": "fitzss/valun-open",
+      "title": "Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand note, decide, file your receipt",
+      "url": "https://github.com/fitzss/valun-open/issues/7",
+      "created_at": "2026-11-30T23:23:27Z"
+    },
+    {
+      "id": 6707266821,
+      "repository": "tradermarketcap/tradermarketcap-open",
+      "title": "Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each)",
+      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
+      "created_at": "2026-11-30T22:06:36Z"
+    },
+    {
+      "id": 6706403505,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-11-30T21:15",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1451",
+      "created_at": "2026-11-30T21:15:32Z"
+    },
+    {
+      "id": 6704884600,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6033",
+      "created_at": "2026-11-30T19:49:50Z"
+    }
+  ]
+}

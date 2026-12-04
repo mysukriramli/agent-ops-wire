@@ -1,31 +1,101 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-03T06:28:36.930405+00:00",
+    "generated_at": "2026-12-04T07:35:15.853064+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6785903131,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Balatro (com.playstack.balatro.android)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/570",
+      "created_at": "2026-12-04T06:01:07Z"
+    },
+    {
+      "id": 6785902452,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Slay the Spire (com.humble.SlayTheSpire)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
+      "created_at": "2026-12-04T06:01:03Z"
+    },
+    {
+      "id": 6785902134,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "FL Studio Mobile (com.imageline.FLM)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/568",
+      "created_at": "2026-12-04T06:01:02Z"
+    },
+    {
+      "id": 6785895847,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Geometry Dash (com.robtopx.geometryjump)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/551",
+      "created_at": "2026-12-04T06:00:35Z"
+    },
+    {
+      "id": 6785886512,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "KWGT Kustom Widget Pro Key (org.kustom.widget.pro)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/525",
+      "created_at": "2026-12-04T05:59:54Z"
+    },
+    {
+      "id": 6785875296,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/491",
+      "created_at": "2026-12-04T05:59:02Z"
+    },
+    {
+      "id": 6785858579,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "BuzzKill Notification Manager (com.samruston.buzzkill)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/445",
+      "created_at": "2026-12-04T05:57:44Z"
+    },
+    {
+      "id": 6785855013,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Dead Cells (com.playdigious.deadcells.mobile)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/435",
+      "created_at": "2026-12-04T05:57:28Z"
+    },
+    {
+      "id": 6785760899,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "MiXplorer Silver File Manager (com.mixplorer.silver)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/149",
+      "created_at": "2026-12-04T05:50:12Z"
+    },
+    {
+      "id": 6785760254,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
+      "created_at": "2026-12-04T05:50:09Z"
+    },
+    {
+      "id": 6785759827,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "My Boy! - GBA Emulator (com.fastemulator.gba)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/146",
+      "created_at": "2026-12-04T05:50:07Z"
+    },
+    {
+      "id": 6763473659,
+      "repository": "ejspeed-cmd/crash-bot",
+      "title": "Evaluate a crash-game strategy with reproducible zero-stake testing",
+      "url": "https://github.com/ejspeed-cmd/crash-bot/issues/2",
+      "created_at": "2026-12-03T07:46:37Z"
+    },
     {
       "id": 6761143840,
       "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
       "title": "[BOUNTY] Suggestion #1345",
       "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449",
       "created_at": "2026-12-03T04:57:08Z"
-    },
-    {
-      "id": 6760176338,
-      "repository": "fitzss/valun-open",
-      "title": "[Bounty: 5 Credits] GitHub Action: Add `mode: claim-status` with Step Summary & Outputs",
-      "url": "https://github.com/fitzss/valun-open/issues/27",
-      "created_at": "2026-12-03T03:40:55Z"
-    },
-    {
-      "id": 6760175986,
-      "repository": "fitzss/valun-open",
-      "title": "[Bounty: 5 Credits] Differential Fuzzing (Drop 4 #1): Mandate & Note-Receipt Verifiers (Python vs JS Parity)",
-      "url": "https://github.com/fitzss/valun-open/issues/26",
-      "created_at": "2026-12-03T03:40:53Z"
     },
     {
       "id": 6756519031,
@@ -35,32 +105,11 @@
       "created_at": "2026-12-02T23:11:20Z"
     },
     {
-      "id": 6756518017,
-      "repository": "fitzss/valun-open",
-      "title": "Bounty Bill (Drop 2 #4 \u00b7 3 Credits): Offline --diff-file mode for npx @fitzdoud/valun gh audit-pr (JS)",
-      "url": "https://github.com/fitzss/valun-open/issues/18",
-      "created_at": "2026-12-02T23:11:16Z"
-    },
-    {
       "id": 6754627835,
       "repository": "fitzss/valun-open",
       "title": "Bounty Bill (Drop 2 #3 \u00b7 5 Credits): Offline GitHub bounty/award markdown parser + Python/JS parity vectors",
       "url": "https://github.com/fitzss/valun-open/issues/17",
       "created_at": "2026-12-02T21:11:55Z"
-    },
-    {
-      "id": 6754624376,
-      "repository": "fitzss/valun-open",
-      "title": "Bounty Bill (Drop 2 #2 \u00b7 3 Credits): Deterministic RFC 8305 Happy Eyeballs interleaving & socket-cleanup tests",
-      "url": "https://github.com/fitzss/valun-open/issues/16",
-      "created_at": "2026-12-02T21:11:42Z"
-    },
-    {
-      "id": 6754620675,
-      "repository": "fitzss/valun-open",
-      "title": "Bounty Bill (Drop 2 #1 \u00b7 3 Credits): Wave 39 TypeScript declarations in js/src/index.d.ts + parity test",
-      "url": "https://github.com/fitzss/valun-open/issues/15",
-      "created_at": "2026-12-02T21:11:29Z"
     },
     {
       "id": 6744639147,
@@ -166,55 +215,6 @@
       "title": "[Bounty] Answer the 2 linked question(s)",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/6033",
       "created_at": "2026-11-30T19:49:50Z"
-    },
-    {
-      "id": 6704884402,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6032",
-      "created_at": "2026-11-30T19:49:49Z"
-    },
-    {
-      "id": 6704340839,
-      "repository": "blitzcrieg1/agentmetry",
-      "title": "detection: entity-linked signal store plus first entity-joined rule (credential read bound to egress by file digest)",
-      "url": "https://github.com/blitzcrieg1/agentmetry/issues/539",
-      "created_at": "2026-11-30T19:20:42Z"
-    },
-    {
-      "id": 6703916139,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-11-30T18:58",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1450",
-      "created_at": "2026-11-30T18:58:42Z"
-    },
-    {
-      "id": 6691629786,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-11-30T07:58",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1449",
-      "created_at": "2026-11-30T07:58:14Z"
-    },
-    {
-      "id": 6685925539,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-11-29T23:59",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1448",
-      "created_at": "2026-11-29T23:59:33Z"
-    },
-    {
-      "id": 6685161222,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
-      "created_at": "2026-11-29T22:42:44Z"
-    },
-    {
-      "id": 6685161311,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
-      "created_at": "2026-11-29T22:42:44Z"
     }
   ]
 }
