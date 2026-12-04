@@ -1,11 +1,39 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-04T07:35:15.853064+00:00",
+    "generated_at": "2026-12-04T20:25:56.830767+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6795330598,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6212",
+      "created_at": "2026-12-04T15:25:27Z"
+    },
+    {
+      "id": 6795329655,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6211",
+      "created_at": "2026-12-04T15:25:24Z"
+    },
+    {
+      "id": 6795324551,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6210",
+      "created_at": "2026-12-04T15:25:08Z"
+    },
+    {
+      "id": 6794479882,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-04T14:40",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1454",
+      "created_at": "2026-12-04T14:40:34Z"
+    },
     {
       "id": 6785903131,
       "repository": "jarvismorphe/jarvis-patches",
@@ -187,34 +215,6 @@
       "title": "Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed on",
       "url": "https://github.com/fitzss/valun-open/issues/8",
       "created_at": "2026-11-30T23:23:28Z"
-    },
-    {
-      "id": 6708444671,
-      "repository": "fitzss/valun-open",
-      "title": "Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand note, decide, file your receipt",
-      "url": "https://github.com/fitzss/valun-open/issues/7",
-      "created_at": "2026-11-30T23:23:27Z"
-    },
-    {
-      "id": 6707266821,
-      "repository": "tradermarketcap/tradermarketcap-open",
-      "title": "Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each)",
-      "url": "https://github.com/tradermarketcap/tradermarketcap-open/issues/159",
-      "created_at": "2026-11-30T22:06:36Z"
-    },
-    {
-      "id": 6706403505,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-11-30T21:15",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1451",
-      "created_at": "2026-11-30T21:15:32Z"
-    },
-    {
-      "id": 6704884600,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6033",
-      "created_at": "2026-11-30T19:49:50Z"
     }
   ]
 }
