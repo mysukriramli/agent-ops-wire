@@ -1,9 +1,16 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **Ikalus1988/MisakaNet**: [[Bounty] `because file files` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6264) (Opened: 2026-12-05T16:02:15Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `connection distinguish openssh` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6263) (Opened: 2026-12-05T16:01:46Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `because name rejected` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6262) (Opened: 2026-12-05T16:01:36Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `distinguish files read-only` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6261) (Opened: 2026-12-05T16:01:33Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `checks` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6260) (Opened: 2026-12-05T16:01:14Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `hard links migration` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6259) (Opened: 2026-12-05T16:01:13Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `recovery session` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6258) (Opened: 2026-12-05T16:01:11Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-05T15:29](https://github.com/relayhop/sn-monetization-runtime/issues/1455) (Opened: 2026-12-05T15:29:50Z)
 - **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131) (Opened: 2026-12-05T01:10:15Z)
 - **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130) (Opened: 2026-12-05T01:10:14Z)
-- **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] fix(ledger): reject boolean seq inputs and missing seq keys in src/ledger_validator.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129) (Opened: 2026-12-05T01:10:13Z)
 - **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128) (Opened: 2026-12-05T01:10:12Z)
 - **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127) (Opened: 2026-12-05T01:10:10Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6212) (Opened: 2026-12-04T15:25:27Z)
@@ -24,10 +31,3 @@
 - **ejspeed-cmd/crash-bot**: [Evaluate a crash-game strategy with reproducible zero-stake testing](https://github.com/ejspeed-cmd/crash-bot/issues/2) (Opened: 2026-12-03T07:46:37Z)
 - **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1345](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449) (Opened: 2026-12-03T04:57:08Z)
 - **fitzss/valun-open**: [Bounty Bill (Drop 2 #6 · 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity)](https://github.com/fitzss/valun-open/issues/20) (Opened: 2026-12-02T23:11:20Z)
-- **fitzss/valun-open**: [Bounty Bill (Drop 2 #3 · 5 Credits): Offline GitHub bounty/award markdown parser + Python/JS parity vectors](https://github.com/fitzss/valun-open/issues/17) (Opened: 2026-12-02T21:11:55Z)
-- **auscaster/frantic-board**: [Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)](https://github.com/auscaster/frantic-board/issues/615) (Opened: 2026-12-02T12:24:11Z)
-- **Ikalus1988/MisakaNet**: [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6115) (Opened: 2026-12-02T03:33:55Z)
-- **Ikalus1988/MisakaNet**: [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6114) (Opened: 2026-12-02T03:33:27Z)
-- **Ikalus1988/MisakaNet**: [[Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6113) (Opened: 2026-12-02T03:33:11Z)
-- **coreguard-global/CoreGuard**: [[Security] Prover/verifier service leakage checklist + contribution call](https://github.com/coreguard-global/CoreGuard/issues/192) (Opened: 2026-12-01T23:03:35Z)
-- **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1341](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440) (Opened: 2026-12-01T21:32:57Z)
