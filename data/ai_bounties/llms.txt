@@ -1,6 +1,11 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131) (Opened: 2026-12-05T01:10:15Z)
+- **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130) (Opened: 2026-12-05T01:10:14Z)
+- **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] fix(ledger): reject boolean seq inputs and missing seq keys in src/ledger_validator.py](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129) (Opened: 2026-12-05T01:10:13Z)
+- **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128) (Opened: 2026-12-05T01:10:12Z)
+- **PhanKhoa95/oss-bot-trap-benchmark**: [[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127) (Opened: 2026-12-05T01:10:10Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6212) (Opened: 2026-12-04T15:25:27Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6211) (Opened: 2026-12-04T15:25:24Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6210) (Opened: 2026-12-04T15:25:08Z)
@@ -26,8 +31,3 @@
 - **Ikalus1988/MisakaNet**: [[Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6113) (Opened: 2026-12-02T03:33:11Z)
 - **coreguard-global/CoreGuard**: [[Security] Prover/verifier service leakage checklist + contribution call](https://github.com/coreguard-global/CoreGuard/issues/192) (Opened: 2026-12-01T23:03:35Z)
 - **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1341](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440) (Opened: 2026-12-01T21:32:57Z)
-- **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1331](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1439) (Opened: 2026-12-01T21:23:53Z)
-- **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1332](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1438) (Opened: 2026-12-01T21:23:19Z)
-- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-01T10:43](https://github.com/relayhop/sn-monetization-runtime/issues/1452) (Opened: 2026-12-01T10:43:05Z)
-- **fitzss/valun-open**: [Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes](https://github.com/fitzss/valun-open/issues/9) (Opened: 2026-11-30T23:23:30Z)
-- **fitzss/valun-open**: [Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed on](https://github.com/fitzss/valun-open/issues/8) (Opened: 2026-11-30T23:23:28Z)

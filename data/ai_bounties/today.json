@@ -1,11 +1,46 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-04T20:25:56.830767+00:00",
+    "generated_at": "2026-12-05T06:29:52.559352+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6804652824,
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131",
+      "created_at": "2026-12-05T01:10:15Z"
+    },
+    {
+      "id": 6804652587,
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "title": "[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130",
+      "created_at": "2026-12-05T01:10:14Z"
+    },
+    {
+      "id": 6804652337,
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "title": "[Wave 12] fix(ledger): reject boolean seq inputs and missing seq keys in src/ledger_validator.py",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129",
+      "created_at": "2026-12-05T01:10:13Z"
+    },
+    {
+      "id": 6804652124,
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "title": "[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128",
+      "created_at": "2026-12-05T01:10:12Z"
+    },
+    {
+      "id": 6804651887,
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
+      "created_at": "2026-12-05T01:10:10Z"
+    },
     {
       "id": 6795330598,
       "repository": "Ikalus1988/MisakaNet",
@@ -180,41 +215,6 @@
       "title": "[BOUNTY] Suggestion #1341",
       "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440",
       "created_at": "2026-12-01T21:32:57Z"
-    },
-    {
-      "id": 6730974172,
-      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1331",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1439",
-      "created_at": "2026-12-01T21:23:53Z"
-    },
-    {
-      "id": 6730964540,
-      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1332",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1438",
-      "created_at": "2026-12-01T21:23:19Z"
-    },
-    {
-      "id": 6718412158,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-01T10:43",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1452",
-      "created_at": "2026-12-01T10:43:05Z"
-    },
-    {
-      "id": 6708445407,
-      "repository": "fitzss/valun-open",
-      "title": "Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes",
-      "url": "https://github.com/fitzss/valun-open/issues/9",
-      "created_at": "2026-11-30T23:23:30Z"
-    },
-    {
-      "id": 6708444994,
-      "repository": "fitzss/valun-open",
-      "title": "Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed on",
-      "url": "https://github.com/fitzss/valun-open/issues/8",
-      "created_at": "2026-11-30T23:23:28Z"
     }
   ]
 }
