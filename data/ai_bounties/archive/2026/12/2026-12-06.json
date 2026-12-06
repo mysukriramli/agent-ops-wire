@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-06T06:15:39.668028+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 6821226181,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/3",
+      "created_at": "2026-12-06T02:54:30Z"
+    },
+    {
+      "id": 6821226096,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/2",
+      "created_at": "2026-12-06T02:54:29Z"
+    },
+    {
+      "id": 6821225978,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/1",
+      "created_at": "2026-12-06T02:54:28Z"
+    },
+    {
+      "id": 6818271032,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `checks` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/114",
+      "created_at": "2026-12-05T22:05:59Z"
+    },
+    {
+      "id": 6818270773,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `distinguish files read-only` \u2014 answer 2 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/113",
+      "created_at": "2026-12-05T22:05:58Z"
+    },
+    {
+      "id": 6818270498,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `because name rejected` \u2014 answer 2 linked",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/112",
+      "created_at": "2026-12-05T22:05:56Z"
+    },
+    {
+      "id": 6818270244,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `connection distinguish openssh` \u2014 answer",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/111",
+      "created_at": "2026-12-05T22:05:55Z"
+    },
+    {
+      "id": 6818270063,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `because file files` \u2014 answer 2 linked qu",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/110",
+      "created_at": "2026-12-05T22:05:54Z"
+    },
+    {
+      "id": 6814012896,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `because file files` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6264",
+      "created_at": "2026-12-05T16:02:15Z"
+    },
+    {
+      "id": 6814006273,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `connection distinguish openssh` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6263",
+      "created_at": "2026-12-05T16:01:46Z"
+    },
+    {
+      "id": 6814003931,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `because name rejected` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6262",
+      "created_at": "2026-12-05T16:01:36Z"
+    },
+    {
+      "id": 6814003370,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `distinguish files read-only` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6261",
+      "created_at": "2026-12-05T16:01:33Z"
+    },
+    {
+      "id": 6813999182,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `checks` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6260",
+      "created_at": "2026-12-05T16:01:14Z"
+    },
+    {
+      "id": 6813999001,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `hard links migration` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6259",
+      "created_at": "2026-12-05T16:01:13Z"
+    },
+    {
+      "id": 6813998628,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `recovery session` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6258",
+      "created_at": "2026-12-05T16:01:11Z"
+    },
+    {
+      "id": 6813584951,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-05T15:29",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1455",
+      "created_at": "2026-12-05T15:29:50Z"
+    },
+    {
+      "id": 6804652824,
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131",
+      "created_at": "2026-12-05T01:10:15Z"
+    },
+    {
+      "id": 6804652587,
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "title": "[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130",
+      "created_at": "2026-12-05T01:10:14Z"
+    },
+    {
+      "id": 6804652124,
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "title": "[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128",
+      "created_at": "2026-12-05T01:10:12Z"
+    },
+    {
+      "id": 6804651887,
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
+      "created_at": "2026-12-05T01:10:10Z"
+    },
+    {
+      "id": 6795330598,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6212",
+      "created_at": "2026-12-04T15:25:27Z"
+    },
+    {
+      "id": 6795329655,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6211",
+      "created_at": "2026-12-04T15:25:24Z"
+    },
+    {
+      "id": 6795324551,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6210",
+      "created_at": "2026-12-04T15:25:08Z"
+    },
+    {
+      "id": 6794479882,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-04T14:40",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1454",
+      "created_at": "2026-12-04T14:40:34Z"
+    },
+    {
+      "id": 6785903131,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Balatro (com.playstack.balatro.android)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/570",
+      "created_at": "2026-12-04T06:01:07Z"
+    },
+    {
+      "id": 6785902452,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Slay the Spire (com.humble.SlayTheSpire)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
+      "created_at": "2026-12-04T06:01:03Z"
+    },
+    {
+      "id": 6785902134,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "FL Studio Mobile (com.imageline.FLM)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/568",
+      "created_at": "2026-12-04T06:01:02Z"
+    },
+    {
+      "id": 6785895847,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "Geometry Dash (com.robtopx.geometryjump)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/551",
+      "created_at": "2026-12-04T06:00:35Z"
+    },
+    {
+      "id": 6785886512,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "KWGT Kustom Widget Pro Key (org.kustom.widget.pro)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/525",
+      "created_at": "2026-12-04T05:59:54Z"
+    },
+    {
+      "id": 6785875296,
+      "repository": "jarvismorphe/jarvis-patches",
+      "title": "USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/491",
+      "created_at": "2026-12-04T05:59:02Z"
+    }
+  ]
+}

@@ -1,11 +1,67 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-05T19:58:51.666770+00:00",
+    "generated_at": "2026-12-06T06:15:39.668028+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6821226181,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/3",
+      "created_at": "2026-12-06T02:54:30Z"
+    },
+    {
+      "id": 6821226096,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/2",
+      "created_at": "2026-12-06T02:54:29Z"
+    },
+    {
+      "id": 6821225978,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/1",
+      "created_at": "2026-12-06T02:54:28Z"
+    },
+    {
+      "id": 6818271032,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `checks` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/114",
+      "created_at": "2026-12-05T22:05:59Z"
+    },
+    {
+      "id": 6818270773,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `distinguish files read-only` \u2014 answer 2 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/113",
+      "created_at": "2026-12-05T22:05:58Z"
+    },
+    {
+      "id": 6818270498,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `because name rejected` \u2014 answer 2 linked",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/112",
+      "created_at": "2026-12-05T22:05:56Z"
+    },
+    {
+      "id": 6818270244,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `connection distinguish openssh` \u2014 answer",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/111",
+      "created_at": "2026-12-05T22:05:55Z"
+    },
+    {
+      "id": 6818270063,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `because file files` \u2014 answer 2 linked qu",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/110",
+      "created_at": "2026-12-05T22:05:54Z"
+    },
     {
       "id": 6814012896,
       "repository": "Ikalus1988/MisakaNet",
@@ -159,62 +215,6 @@
       "title": "USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
       "url": "https://github.com/jarvismorphe/jarvis-patches/issues/491",
       "created_at": "2026-12-04T05:59:02Z"
-    },
-    {
-      "id": 6785858579,
-      "repository": "jarvismorphe/jarvis-patches",
-      "title": "BuzzKill Notification Manager (com.samruston.buzzkill)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/445",
-      "created_at": "2026-12-04T05:57:44Z"
-    },
-    {
-      "id": 6785855013,
-      "repository": "jarvismorphe/jarvis-patches",
-      "title": "Dead Cells (com.playdigious.deadcells.mobile)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/435",
-      "created_at": "2026-12-04T05:57:28Z"
-    },
-    {
-      "id": 6785760899,
-      "repository": "jarvismorphe/jarvis-patches",
-      "title": "MiXplorer Silver File Manager (com.mixplorer.silver)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/149",
-      "created_at": "2026-12-04T05:50:12Z"
-    },
-    {
-      "id": 6785760254,
-      "repository": "jarvismorphe/jarvis-patches",
-      "title": "My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
-      "created_at": "2026-12-04T05:50:09Z"
-    },
-    {
-      "id": 6785759827,
-      "repository": "jarvismorphe/jarvis-patches",
-      "title": "My Boy! - GBA Emulator (com.fastemulator.gba)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/146",
-      "created_at": "2026-12-04T05:50:07Z"
-    },
-    {
-      "id": 6763473659,
-      "repository": "ejspeed-cmd/crash-bot",
-      "title": "Evaluate a crash-game strategy with reproducible zero-stake testing",
-      "url": "https://github.com/ejspeed-cmd/crash-bot/issues/2",
-      "created_at": "2026-12-03T07:46:37Z"
-    },
-    {
-      "id": 6761143840,
-      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1345",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449",
-      "created_at": "2026-12-03T04:57:08Z"
-    },
-    {
-      "id": 6756519031,
-      "repository": "fitzss/valun-open",
-      "title": "Bounty Bill (Drop 2 #6 \u00b7 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity)",
-      "url": "https://github.com/fitzss/valun-open/issues/20",
-      "created_at": "2026-12-02T23:11:20Z"
     }
   ]
 }

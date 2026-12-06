@@ -1,6 +1,14 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **siccfo/sic-escrow**: [Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/siccfo/sic-escrow/issues/3) (Opened: 2026-12-06T02:54:30Z)
+- **siccfo/sic-escrow**: [Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) (Opened: 2026-12-06T02:54:29Z)
+- **siccfo/sic-escrow**: [Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/siccfo/sic-escrow/issues/1) (Opened: 2026-12-06T02:54:28Z)
+- **alfrexo95/bounty-bot**: [🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) (Opened: 2026-12-05T22:05:59Z)
+- **alfrexo95/bounty-bot**: [🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 ](https://github.com/alfrexo95/bounty-bot/issues/113) (Opened: 2026-12-05T22:05:58Z)
+- **alfrexo95/bounty-bot**: [🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/112) (Opened: 2026-12-05T22:05:56Z)
+- **alfrexo95/bounty-bot**: [🪙 [Web3] [Bounty] `connection distinguish openssh` — answer](https://github.com/alfrexo95/bounty-bot/issues/111) (Opened: 2026-12-05T22:05:55Z)
+- **alfrexo95/bounty-bot**: [🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu](https://github.com/alfrexo95/bounty-bot/issues/110) (Opened: 2026-12-05T22:05:54Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `because file files` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6264) (Opened: 2026-12-05T16:02:15Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `connection distinguish openssh` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6263) (Opened: 2026-12-05T16:01:46Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `because name rejected` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6262) (Opened: 2026-12-05T16:01:36Z)
@@ -23,11 +31,3 @@
 - **jarvismorphe/jarvis-patches**: [Geometry Dash (com.robtopx.geometryjump)](https://github.com/jarvismorphe/jarvis-patches/issues/551) (Opened: 2026-12-04T06:00:35Z)
 - **jarvismorphe/jarvis-patches**: [KWGT Kustom Widget Pro Key (org.kustom.widget.pro)](https://github.com/jarvismorphe/jarvis-patches/issues/525) (Opened: 2026-12-04T05:59:54Z)
 - **jarvismorphe/jarvis-patches**: [USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)](https://github.com/jarvismorphe/jarvis-patches/issues/491) (Opened: 2026-12-04T05:59:02Z)
-- **jarvismorphe/jarvis-patches**: [BuzzKill Notification Manager (com.samruston.buzzkill)](https://github.com/jarvismorphe/jarvis-patches/issues/445) (Opened: 2026-12-04T05:57:44Z)
-- **jarvismorphe/jarvis-patches**: [Dead Cells (com.playdigious.deadcells.mobile)](https://github.com/jarvismorphe/jarvis-patches/issues/435) (Opened: 2026-12-04T05:57:28Z)
-- **jarvismorphe/jarvis-patches**: [MiXplorer Silver File Manager (com.mixplorer.silver)](https://github.com/jarvismorphe/jarvis-patches/issues/149) (Opened: 2026-12-04T05:50:12Z)
-- **jarvismorphe/jarvis-patches**: [My OldBoy! - GBC Emulator (com.fastemulator.gbc)](https://github.com/jarvismorphe/jarvis-patches/issues/147) (Opened: 2026-12-04T05:50:09Z)
-- **jarvismorphe/jarvis-patches**: [My Boy! - GBA Emulator (com.fastemulator.gba)](https://github.com/jarvismorphe/jarvis-patches/issues/146) (Opened: 2026-12-04T05:50:07Z)
-- **ejspeed-cmd/crash-bot**: [Evaluate a crash-game strategy with reproducible zero-stake testing](https://github.com/ejspeed-cmd/crash-bot/issues/2) (Opened: 2026-12-03T07:46:37Z)
-- **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1345](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449) (Opened: 2026-12-03T04:57:08Z)
-- **fitzss/valun-open**: [Bounty Bill (Drop 2 #6 · 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity)](https://github.com/fitzss/valun-open/issues/20) (Opened: 2026-12-02T23:11:20Z)
