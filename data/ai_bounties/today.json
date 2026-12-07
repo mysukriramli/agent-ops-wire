@@ -1,11 +1,53 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-06T19:58:05.867526+00:00",
+    "generated_at": "2026-12-07T06:44:34.131450+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6834402872,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-06T23:15",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1458",
+      "created_at": "2026-12-06T23:15:08Z"
+    },
+    {
+      "id": 6833680272,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `association episode-file rescanseries se",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/119",
+      "created_at": "2026-12-06T22:11:21Z"
+    },
+    {
+      "id": 6833680022,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `attributeerror blocks content either` \u2014 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/118",
+      "created_at": "2026-12-06T22:11:20Z"
+    },
+    {
+      "id": 6833679778,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `api distinguish qbittorrent web` \u2014 answe",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/117",
+      "created_at": "2026-12-06T22:11:19Z"
+    },
+    {
+      "id": 6833679498,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `bind lxc media unprivileged` \u2014 answer 2 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/116",
+      "created_at": "2026-12-06T22:11:17Z"
+    },
+    {
+      "id": 6833679213,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `existing migration preflight` \u2014 answer 2",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/115",
+      "created_at": "2026-12-06T22:11:16Z"
+    },
     {
       "id": 6829944586,
       "repository": "relayhop/sn-monetization-runtime",
@@ -21,17 +63,17 @@
       "created_at": "2026-12-06T16:05:17Z"
     },
     {
-      "id": 6829295794,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `directory mount verify` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6367",
-      "created_at": "2026-12-06T16:05:16Z"
-    },
-    {
       "id": 6829295944,
       "repository": "Ikalus1988/MisakaNet",
       "title": "[Bounty] `bind lxc media unprivileged` \u2014 answer 2 linked question(s)",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/6368",
+      "created_at": "2026-12-06T16:05:16Z"
+    },
+    {
+      "id": 6829295794,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `directory mount verify` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6367",
       "created_at": "2026-12-06T16:05:16Z"
     },
     {
@@ -154,17 +196,17 @@
       "created_at": "2026-12-06T15:32:37Z"
     },
     {
-      "id": 6824317189,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
-      "created_at": "2026-12-06T08:16:35Z"
-    },
-    {
       "id": 6824317257,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
+      "created_at": "2026-12-06T08:16:35Z"
+    },
+    {
+      "id": 6824317189,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
       "created_at": "2026-12-06T08:16:35Z"
     },
     {
@@ -173,48 +215,6 @@
       "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
       "created_at": "2026-12-06T08:16:34Z"
-    },
-    {
-      "id": 6821226181,
-      "repository": "siccfo/sic-escrow",
-      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/3",
-      "created_at": "2026-12-06T02:54:30Z"
-    },
-    {
-      "id": 6821226096,
-      "repository": "siccfo/sic-escrow",
-      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/2",
-      "created_at": "2026-12-06T02:54:29Z"
-    },
-    {
-      "id": 6821225978,
-      "repository": "siccfo/sic-escrow",
-      "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/1",
-      "created_at": "2026-12-06T02:54:28Z"
-    },
-    {
-      "id": 6818271032,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `checks` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/114",
-      "created_at": "2026-12-05T22:05:59Z"
-    },
-    {
-      "id": 6818270773,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `distinguish files read-only` \u2014 answer 2 ",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/113",
-      "created_at": "2026-12-05T22:05:58Z"
-    },
-    {
-      "id": 6818270498,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `because name rejected` \u2014 answer 2 linked",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/112",
-      "created_at": "2026-12-05T22:05:56Z"
     }
   ]
 }

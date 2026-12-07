@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-07T06:44:34.131450+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 6834402872,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-06T23:15",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1458",
+      "created_at": "2026-12-06T23:15:08Z"
+    },
+    {
+      "id": 6833680272,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `association episode-file rescanseries se",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/119",
+      "created_at": "2026-12-06T22:11:21Z"
+    },
+    {
+      "id": 6833680022,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `attributeerror blocks content either` \u2014 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/118",
+      "created_at": "2026-12-06T22:11:20Z"
+    },
+    {
+      "id": 6833679778,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `api distinguish qbittorrent web` \u2014 answe",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/117",
+      "created_at": "2026-12-06T22:11:19Z"
+    },
+    {
+      "id": 6833679498,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `bind lxc media unprivileged` \u2014 answer 2 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/116",
+      "created_at": "2026-12-06T22:11:17Z"
+    },
+    {
+      "id": 6833679213,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `existing migration preflight` \u2014 answer 2",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/115",
+      "created_at": "2026-12-06T22:11:16Z"
+    },
+    {
+      "id": 6829944586,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-06T16:59",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1457",
+      "created_at": "2026-12-06T16:59:20Z"
+    },
+    {
+      "id": 6829296117,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `existing migration preflight` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6369",
+      "created_at": "2026-12-06T16:05:17Z"
+    },
+    {
+      "id": 6829295944,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `bind lxc media unprivileged` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6368",
+      "created_at": "2026-12-06T16:05:16Z"
+    },
+    {
+      "id": 6829295794,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `directory mount verify` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6367",
+      "created_at": "2026-12-06T16:05:16Z"
+    },
+    {
+      "id": 6829295653,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `api distinguish qbittorrent web` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6366",
+      "created_at": "2026-12-06T16:05:15Z"
+    },
+    {
+      "id": 6829295376,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `attributeerror blocks content either` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6365",
+      "created_at": "2026-12-06T16:05:14Z"
+    },
+    {
+      "id": 6829295232,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `association episode-file rescanseries seriesid` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6364",
+      "created_at": "2026-12-06T16:05:13Z"
+    },
+    {
+      "id": 6829295092,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `monitoring series sonarr` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6363",
+      "created_at": "2026-12-06T16:05:12Z"
+    },
+    {
+      "id": 6829294775,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `catalog path scanning` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6362",
+      "created_at": "2026-12-06T16:05:11Z"
+    },
+    {
+      "id": 6829291588,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `exit powershell windows` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6361",
+      "created_at": "2026-12-06T16:04:55Z"
+    },
+    {
+      "id": 6829290814,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `check distinguish file` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6360",
+      "created_at": "2026-12-06T16:04:51Z"
+    },
+    {
+      "id": 6829290662,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `acl posix` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6359",
+      "created_at": "2026-12-06T16:04:50Z"
+    },
+    {
+      "id": 6829290489,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `lxc proxmox` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6358",
+      "created_at": "2026-12-06T16:04:49Z"
+    },
+    {
+      "id": 6829290354,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `lxc proxmox` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6357",
+      "created_at": "2026-12-06T16:04:48Z"
+    },
+    {
+      "id": 6829290215,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `catalog sonarr verify` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6356",
+      "created_at": "2026-12-06T16:04:47Z"
+    },
+    {
+      "id": 6829290080,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `stopped` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6355",
+      "created_at": "2026-12-06T16:04:47Z"
+    },
+    {
+      "id": 6829289950,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `editor movefiles` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6354",
+      "created_at": "2026-12-06T16:04:46Z"
+    },
+    {
+      "id": 6829289825,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `manifest paths` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6353",
+      "created_at": "2026-12-06T16:04:45Z"
+    },
+    {
+      "id": 6829287700,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `qbittorrent` \u2014 answer 6 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6352",
+      "created_at": "2026-12-06T16:04:35Z"
+    },
+    {
+      "id": 6829287561,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `read-only` \u2014 answer 6 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6351",
+      "created_at": "2026-12-06T16:04:34Z"
+    },
+    {
+      "id": 6828895056,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-06T15:32",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1456",
+      "created_at": "2026-12-06T15:32:37Z"
+    },
+    {
+      "id": 6824317257,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
+      "created_at": "2026-12-06T08:16:35Z"
+    },
+    {
+      "id": 6824317189,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
+      "created_at": "2026-12-06T08:16:35Z"
+    },
+    {
+      "id": 6824317128,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
+      "created_at": "2026-12-06T08:16:34Z"
+    }
+  ]
+}
