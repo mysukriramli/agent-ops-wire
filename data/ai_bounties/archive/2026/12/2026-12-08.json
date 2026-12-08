@@ -1,11 +1,158 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-08T01:28:22.085146+00:00",
+    "generated_at": "2026-12-08T17:47:50.452241+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6876999419,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] Draft HIP amendment: research-bound model identity",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/126",
+      "created_at": "2026-12-08T17:27:57Z"
+    },
+    {
+      "id": 6876999069,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] Research evidence conformance: native SDK capture,",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/125",
+      "created_at": "2026-12-08T17:27:56Z"
+    },
+    {
+      "id": 6868314742,
+      "repository": "janzeerOrg/janzeer-sdk-ts",
+      "title": "[100 JNZ] Discord bot example",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12",
+      "created_at": "2026-12-08T10:17:48Z"
+    },
+    {
+      "id": 6868312898,
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
+      "created_at": "2026-12-08T10:17:41Z"
+    },
+    {
+      "id": 6868311012,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[50 JNZ] Home Assistant sensors for a node",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/5",
+      "created_at": "2026-12-08T10:17:35Z"
+    },
+    {
+      "id": 6868309335,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[50 JNZ] Grafana dashboard for a validator",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/4",
+      "created_at": "2026-12-08T10:17:29Z"
+    },
+    {
+      "id": 6868307120,
+      "repository": "janzeerOrg/janzeer-docs",
+      "title": "[50 JNZ] Translate the user guide into your language",
+      "url": "https://github.com/janzeerOrg/janzeer-docs/issues/1",
+      "created_at": "2026-12-08T10:17:21Z"
+    },
+    {
+      "id": 6866411355,
+      "repository": "hanzoai/benchmarks",
+      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
+      "url": "https://github.com/hanzoai/benchmarks/issues/8",
+      "created_at": "2026-12-08T08:32:48Z"
+    },
+    {
+      "id": 6866410223,
+      "repository": "hanzoai/hips",
+      "title": "Draft HIP amendment: research-bound model identity, alpha admission and evidence-gated publication",
+      "url": "https://github.com/hanzoai/hips/issues/100",
+      "created_at": "2026-12-08T08:32:45Z"
+    },
+    {
+      "id": 6866329326,
+      "repository": "hanzoai/research",
+      "title": "Community bounty: World-model and continual-learning literature review",
+      "url": "https://github.com/hanzoai/research/issues/9",
+      "created_at": "2026-12-08T08:28:05Z"
+    },
+    {
+      "id": 6866328814,
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Efficient native Rust latent-model inference and training primitives",
+      "url": "https://github.com/hanzoai/research/issues/8",
+      "created_at": "2026-12-08T08:28:03Z"
+    },
+    {
+      "id": 6866327304,
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Continual learning and test-time adaptation evaluation",
+      "url": "https://github.com/hanzoai/research/issues/7",
+      "created_at": "2026-12-08T08:27:58Z"
+    },
+    {
+      "id": 6866326844,
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
+      "url": "https://github.com/hanzoai/research/issues/6",
+      "created_at": "2026-12-08T08:27:56Z"
+    },
+    {
+      "id": 6866326288,
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Active inference and epistemic planning benchmark",
+      "url": "https://github.com/hanzoai/research/issues/5",
+      "created_at": "2026-12-08T08:27:54Z"
+    },
+    {
+      "id": 6866325687,
+      "repository": "hanzoai/research",
+      "title": "Community bounty: Action-conditioned latent world model benchmark",
+      "url": "https://github.com/hanzoai/research/issues/4",
+      "created_at": "2026-12-08T08:27:52Z"
+    },
+    {
+      "id": 6865424384,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-08T07:35",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1462",
+      "created_at": "2026-12-08T07:35:14Z"
+    },
+    {
+      "id": 6863852917,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `mcp parse response unable` \u2014 answer 3 li",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/124",
+      "created_at": "2026-12-08T05:54:58Z"
+    },
+    {
+      "id": 6863852706,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `failure report validation` \u2014 answer 2 li",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/123",
+      "created_at": "2026-12-08T05:54:57Z"
+    },
+    {
+      "id": 6863852440,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `cli pattern there` \u2014 answer 2 linked que",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/122",
+      "created_at": "2026-12-08T05:54:56Z"
+    },
+    {
+      "id": 6863852229,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `hard media migration` \u2014 answer 2 linked ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/121",
+      "created_at": "2026-12-08T05:54:55Z"
+    },
+    {
+      "id": 6863851966,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `dry files rsync run` \u2014 answer 2 linked q",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/120",
+      "created_at": "2026-12-08T05:54:53Z"
+    },
     {
       "id": 6856820518,
       "repository": "relayhop/sn-monetization-runtime",
@@ -68,153 +215,6 @@
       "title": "[Bounty] `file library torrent` \u2014 answer 3 linked question(s)",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/6440",
       "created_at": "2026-12-07T20:22:33Z"
-    },
-    {
-      "id": 6855374111,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `force qbittorrent` \u2014 answer 5 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6439",
-      "created_at": "2026-12-07T20:22:16Z"
-    },
-    {
-      "id": 6855373292,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `failure specific` \u2014 answer 9 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6438",
-      "created_at": "2026-12-07T20:22:13Z"
-    },
-    {
-      "id": 6853980983,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-07T19:03",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1460",
-      "created_at": "2026-12-07T19:03:23Z"
-    },
-    {
-      "id": 6840971697,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-07T07:51",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1459",
-      "created_at": "2026-12-07T07:51:41Z"
-    },
-    {
-      "id": 6834402872,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-06T23:15",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1458",
-      "created_at": "2026-12-06T23:15:08Z"
-    },
-    {
-      "id": 6833680272,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `association episode-file rescanseries se",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/119",
-      "created_at": "2026-12-06T22:11:21Z"
-    },
-    {
-      "id": 6833680022,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `attributeerror blocks content either` \u2014 ",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/118",
-      "created_at": "2026-12-06T22:11:20Z"
-    },
-    {
-      "id": 6833679778,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `api distinguish qbittorrent web` \u2014 answe",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/117",
-      "created_at": "2026-12-06T22:11:19Z"
-    },
-    {
-      "id": 6833679498,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `bind lxc media unprivileged` \u2014 answer 2 ",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/116",
-      "created_at": "2026-12-06T22:11:17Z"
-    },
-    {
-      "id": 6833679213,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `existing migration preflight` \u2014 answer 2",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/115",
-      "created_at": "2026-12-06T22:11:16Z"
-    },
-    {
-      "id": 6829944586,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-06T16:59",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1457",
-      "created_at": "2026-12-06T16:59:20Z"
-    },
-    {
-      "id": 6829295794,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `directory mount verify` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6367",
-      "created_at": "2026-12-06T16:05:16Z"
-    },
-    {
-      "id": 6829295092,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `monitoring series sonarr` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6363",
-      "created_at": "2026-12-06T16:05:12Z"
-    },
-    {
-      "id": 6829294775,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `catalog path scanning` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6362",
-      "created_at": "2026-12-06T16:05:11Z"
-    },
-    {
-      "id": 6829290814,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `check distinguish file` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6360",
-      "created_at": "2026-12-06T16:04:51Z"
-    },
-    {
-      "id": 6829290662,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `acl posix` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6359",
-      "created_at": "2026-12-06T16:04:50Z"
-    },
-    {
-      "id": 6829290489,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `lxc proxmox` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6358",
-      "created_at": "2026-12-06T16:04:49Z"
-    },
-    {
-      "id": 6829290354,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `lxc proxmox` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6357",
-      "created_at": "2026-12-06T16:04:48Z"
-    },
-    {
-      "id": 6829290080,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `stopped` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6355",
-      "created_at": "2026-12-06T16:04:47Z"
-    },
-    {
-      "id": 6829290215,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `catalog sonarr verify` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6356",
-      "created_at": "2026-12-06T16:04:47Z"
-    },
-    {
-      "id": 6829289950,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `editor movefiles` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6354",
-      "created_at": "2026-12-06T16:04:46Z"
     }
   ]
 }
