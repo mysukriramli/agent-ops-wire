@@ -1,11 +1,102 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-07T06:44:34.131450+00:00",
+    "generated_at": "2026-12-08T01:28:22.085146+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6856820518,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-07T21:44",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461",
+      "created_at": "2026-12-07T21:44:49Z"
+    },
+    {
+      "id": 6855391127,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `dry files rsync run` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
+      "created_at": "2026-12-07T20:23:13Z"
+    },
+    {
+      "id": 6855390559,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `hard media migration` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
+      "created_at": "2026-12-07T20:23:11Z"
+    },
+    {
+      "id": 6855388007,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `cli pattern there` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
+      "created_at": "2026-12-07T20:23:02Z"
+    },
+    {
+      "id": 6855387685,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `failure report validation` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6444",
+      "created_at": "2026-12-07T20:23:01Z"
+    },
+    {
+      "id": 6855383469,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `mcp parse response unable` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6443",
+      "created_at": "2026-12-07T20:22:47Z"
+    },
+    {
+      "id": 6855381296,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `service` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6442",
+      "created_at": "2026-12-07T20:22:40Z"
+    },
+    {
+      "id": 6855379536,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `torrent` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6441",
+      "created_at": "2026-12-07T20:22:34Z"
+    },
+    {
+      "id": 6855379284,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `file library torrent` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6440",
+      "created_at": "2026-12-07T20:22:33Z"
+    },
+    {
+      "id": 6855374111,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `force qbittorrent` \u2014 answer 5 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6439",
+      "created_at": "2026-12-07T20:22:16Z"
+    },
+    {
+      "id": 6855373292,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `failure specific` \u2014 answer 9 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6438",
+      "created_at": "2026-12-07T20:22:13Z"
+    },
+    {
+      "id": 6853980983,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-07T19:03",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1460",
+      "created_at": "2026-12-07T19:03:23Z"
+    },
+    {
+      "id": 6840971697,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-07T07:51",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1459",
+      "created_at": "2026-12-07T07:51:41Z"
+    },
     {
       "id": 6834402872,
       "repository": "relayhop/sn-monetization-runtime",
@@ -56,46 +147,11 @@
       "created_at": "2026-12-06T16:59:20Z"
     },
     {
-      "id": 6829296117,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `existing migration preflight` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6369",
-      "created_at": "2026-12-06T16:05:17Z"
-    },
-    {
-      "id": 6829295944,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `bind lxc media unprivileged` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6368",
-      "created_at": "2026-12-06T16:05:16Z"
-    },
-    {
       "id": 6829295794,
       "repository": "Ikalus1988/MisakaNet",
       "title": "[Bounty] `directory mount verify` \u2014 answer 2 linked question(s)",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/6367",
       "created_at": "2026-12-06T16:05:16Z"
-    },
-    {
-      "id": 6829295653,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `api distinguish qbittorrent web` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6366",
-      "created_at": "2026-12-06T16:05:15Z"
-    },
-    {
-      "id": 6829295376,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `attributeerror blocks content either` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6365",
-      "created_at": "2026-12-06T16:05:14Z"
-    },
-    {
-      "id": 6829295232,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `association episode-file rescanseries seriesid` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6364",
-      "created_at": "2026-12-06T16:05:13Z"
     },
     {
       "id": 6829295092,
@@ -110,13 +166,6 @@
       "title": "[Bounty] `catalog path scanning` \u2014 answer 2 linked question(s)",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/6362",
       "created_at": "2026-12-06T16:05:11Z"
-    },
-    {
-      "id": 6829291588,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `exit powershell windows` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6361",
-      "created_at": "2026-12-06T16:04:55Z"
     },
     {
       "id": 6829290814,
@@ -147,17 +196,17 @@
       "created_at": "2026-12-06T16:04:48Z"
     },
     {
-      "id": 6829290215,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `catalog sonarr verify` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6356",
-      "created_at": "2026-12-06T16:04:47Z"
-    },
-    {
       "id": 6829290080,
       "repository": "Ikalus1988/MisakaNet",
       "title": "[Bounty] `stopped` \u2014 answer 3 linked question(s)",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/6355",
+      "created_at": "2026-12-06T16:04:47Z"
+    },
+    {
+      "id": 6829290215,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `catalog sonarr verify` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6356",
       "created_at": "2026-12-06T16:04:47Z"
     },
     {
@@ -166,55 +215,6 @@
       "title": "[Bounty] `editor movefiles` \u2014 answer 3 linked question(s)",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/6354",
       "created_at": "2026-12-06T16:04:46Z"
-    },
-    {
-      "id": 6829289825,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `manifest paths` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6353",
-      "created_at": "2026-12-06T16:04:45Z"
-    },
-    {
-      "id": 6829287700,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `qbittorrent` \u2014 answer 6 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6352",
-      "created_at": "2026-12-06T16:04:35Z"
-    },
-    {
-      "id": 6829287561,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `read-only` \u2014 answer 6 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6351",
-      "created_at": "2026-12-06T16:04:34Z"
-    },
-    {
-      "id": 6828895056,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-06T15:32",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1456",
-      "created_at": "2026-12-06T15:32:37Z"
-    },
-    {
-      "id": 6824317257,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
-      "created_at": "2026-12-06T08:16:35Z"
-    },
-    {
-      "id": 6824317189,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
-      "created_at": "2026-12-06T08:16:35Z"
-    },
-    {
-      "id": 6824317128,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
-      "created_at": "2026-12-06T08:16:34Z"
     }
   ]
 }
