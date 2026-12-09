@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-09T03:22:08.892286+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 6881097635,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Hide templates from listings",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/8",
+      "created_at": "2026-12-08T21:05:54Z"
+    },
+    {
+      "id": 6881096961,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Expand `~` and environment variables in search paths",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/7",
+      "created_at": "2026-12-08T21:05:52Z"
+    },
+    {
+      "id": 6881096402,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Transform names before lookup",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/6",
+      "created_at": "2026-12-08T21:05:50Z"
+    },
+    {
+      "id": 6881095887,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Remember where a template was found",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/5",
+      "created_at": "2026-12-08T21:05:48Z"
+    },
+    {
+      "id": 6881095322,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Search path priority",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/4",
+      "created_at": "2026-12-08T21:05:47Z"
+    },
+    {
+      "id": 6881094796,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Validate template names",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/3",
+      "created_at": "2026-12-08T21:05:45Z"
+    },
+    {
+      "id": 6881094275,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Normalize template names",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/2",
+      "created_at": "2026-12-08T21:05:43Z"
+    },
+    {
+      "id": 6881093827,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Fallback search paths",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/1",
+      "created_at": "2026-12-08T21:05:41Z"
+    },
+    {
+      "id": 6881078227,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Hide templates from listings",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/8",
+      "created_at": "2026-12-08T21:04:49Z"
+    },
+    {
+      "id": 6881077736,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Expand `~` and environment variables in search paths",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/7",
+      "created_at": "2026-12-08T21:04:47Z"
+    },
+    {
+      "id": 6881077214,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Transform names before lookup",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/6",
+      "created_at": "2026-12-08T21:04:46Z"
+    },
+    {
+      "id": 6881076695,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Remember where a template was found",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/5",
+      "created_at": "2026-12-08T21:04:44Z"
+    },
+    {
+      "id": 6881076233,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Search path priority",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/4",
+      "created_at": "2026-12-08T21:04:42Z"
+    },
+    {
+      "id": 6881075688,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Validate template names",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/3",
+      "created_at": "2026-12-08T21:04:40Z"
+    },
+    {
+      "id": 6881075193,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Normalize template names",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/2",
+      "created_at": "2026-12-08T21:04:39Z"
+    },
+    {
+      "id": 6881074697,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Fallback search paths",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/1",
+      "created_at": "2026-12-08T21:04:37Z"
+    },
+    {
+      "id": 6878920994,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `against export files verified` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6515",
+      "created_at": "2026-12-08T19:08:54Z"
+    },
+    {
+      "id": 6878918536,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `container independently verified` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6514",
+      "created_at": "2026-12-08T19:08:46Z"
+    },
+    {
+      "id": 6878918155,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `rescanseries sonarr verify` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6513",
+      "created_at": "2026-12-08T19:08:45Z"
+    },
+    {
+      "id": 6878917114,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `current incomplete torrent` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6512",
+      "created_at": "2026-12-08T19:08:42Z"
+    },
+    {
+      "id": 6878915413,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `checks container filesystem` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6511",
+      "created_at": "2026-12-08T19:08:36Z"
+    },
+    {
+      "id": 6878912235,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `command optional` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6510",
+      "created_at": "2026-12-08T19:08:26Z"
+    },
+    {
+      "id": 6878909437,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `read-only separate` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6509",
+      "created_at": "2026-12-08T19:08:17Z"
+    },
+    {
+      "id": 6878908412,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `deletefiles false qbittorrent` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6508",
+      "created_at": "2026-12-08T19:08:13Z"
+    },
+    {
+      "id": 6876999419,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] Draft HIP amendment: research-bound model identity",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/126",
+      "created_at": "2026-12-08T17:27:57Z"
+    },
+    {
+      "id": 6876999069,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] Research evidence conformance: native SDK capture,",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/125",
+      "created_at": "2026-12-08T17:27:56Z"
+    },
+    {
+      "id": 6868314742,
+      "repository": "janzeerOrg/janzeer-sdk-ts",
+      "title": "[100 JNZ] Discord bot example",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12",
+      "created_at": "2026-12-08T10:17:48Z"
+    },
+    {
+      "id": 6868312898,
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
+      "created_at": "2026-12-08T10:17:41Z"
+    },
+    {
+      "id": 6868311012,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[50 JNZ] Home Assistant sensors for a node",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/5",
+      "created_at": "2026-12-08T10:17:35Z"
+    },
+    {
+      "id": 6868309335,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[50 JNZ] Grafana dashboard for a validator",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/4",
+      "created_at": "2026-12-08T10:17:29Z"
+    }
+  ]
+}

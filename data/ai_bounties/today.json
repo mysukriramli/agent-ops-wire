@@ -1,11 +1,179 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-08T17:47:50.452241+00:00",
+    "generated_at": "2026-12-09T03:22:08.892286+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6881097635,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Hide templates from listings",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/8",
+      "created_at": "2026-12-08T21:05:54Z"
+    },
+    {
+      "id": 6881096961,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Expand `~` and environment variables in search paths",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/7",
+      "created_at": "2026-12-08T21:05:52Z"
+    },
+    {
+      "id": 6881096402,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Transform names before lookup",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/6",
+      "created_at": "2026-12-08T21:05:50Z"
+    },
+    {
+      "id": 6881095887,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Remember where a template was found",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/5",
+      "created_at": "2026-12-08T21:05:48Z"
+    },
+    {
+      "id": 6881095322,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Search path priority",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/4",
+      "created_at": "2026-12-08T21:05:47Z"
+    },
+    {
+      "id": 6881094796,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Validate template names",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/3",
+      "created_at": "2026-12-08T21:05:45Z"
+    },
+    {
+      "id": 6881094275,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Normalize template names",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/2",
+      "created_at": "2026-12-08T21:05:43Z"
+    },
+    {
+      "id": 6881093827,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Fallback search paths",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/1",
+      "created_at": "2026-12-08T21:05:41Z"
+    },
+    {
+      "id": 6881078227,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Hide templates from listings",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/8",
+      "created_at": "2026-12-08T21:04:49Z"
+    },
+    {
+      "id": 6881077736,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Expand `~` and environment variables in search paths",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/7",
+      "created_at": "2026-12-08T21:04:47Z"
+    },
+    {
+      "id": 6881077214,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Transform names before lookup",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/6",
+      "created_at": "2026-12-08T21:04:46Z"
+    },
+    {
+      "id": 6881076695,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Remember where a template was found",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/5",
+      "created_at": "2026-12-08T21:04:44Z"
+    },
+    {
+      "id": 6881076233,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Search path priority",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/4",
+      "created_at": "2026-12-08T21:04:42Z"
+    },
+    {
+      "id": 6881075688,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Validate template names",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/3",
+      "created_at": "2026-12-08T21:04:40Z"
+    },
+    {
+      "id": 6881075193,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Normalize template names",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/2",
+      "created_at": "2026-12-08T21:04:39Z"
+    },
+    {
+      "id": 6881074697,
+      "repository": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Fallback search paths",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/1",
+      "created_at": "2026-12-08T21:04:37Z"
+    },
+    {
+      "id": 6878920994,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `against export files verified` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6515",
+      "created_at": "2026-12-08T19:08:54Z"
+    },
+    {
+      "id": 6878918536,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `container independently verified` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6514",
+      "created_at": "2026-12-08T19:08:46Z"
+    },
+    {
+      "id": 6878918155,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `rescanseries sonarr verify` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6513",
+      "created_at": "2026-12-08T19:08:45Z"
+    },
+    {
+      "id": 6878917114,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `current incomplete torrent` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6512",
+      "created_at": "2026-12-08T19:08:42Z"
+    },
+    {
+      "id": 6878915413,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `checks container filesystem` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6511",
+      "created_at": "2026-12-08T19:08:36Z"
+    },
+    {
+      "id": 6878912235,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `command optional` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6510",
+      "created_at": "2026-12-08T19:08:26Z"
+    },
+    {
+      "id": 6878909437,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `read-only separate` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6509",
+      "created_at": "2026-12-08T19:08:17Z"
+    },
+    {
+      "id": 6878908412,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `deletefiles false qbittorrent` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6508",
+      "created_at": "2026-12-08T19:08:13Z"
+    },
     {
       "id": 6876999419,
       "repository": "alfrexo95/bounty-bot",
@@ -47,174 +215,6 @@
       "title": "[50 JNZ] Grafana dashboard for a validator",
       "url": "https://github.com/janzeerOrg/janzeer-node/issues/4",
       "created_at": "2026-12-08T10:17:29Z"
-    },
-    {
-      "id": 6868307120,
-      "repository": "janzeerOrg/janzeer-docs",
-      "title": "[50 JNZ] Translate the user guide into your language",
-      "url": "https://github.com/janzeerOrg/janzeer-docs/issues/1",
-      "created_at": "2026-12-08T10:17:21Z"
-    },
-    {
-      "id": 6866411355,
-      "repository": "hanzoai/benchmarks",
-      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
-      "url": "https://github.com/hanzoai/benchmarks/issues/8",
-      "created_at": "2026-12-08T08:32:48Z"
-    },
-    {
-      "id": 6866410223,
-      "repository": "hanzoai/hips",
-      "title": "Draft HIP amendment: research-bound model identity, alpha admission and evidence-gated publication",
-      "url": "https://github.com/hanzoai/hips/issues/100",
-      "created_at": "2026-12-08T08:32:45Z"
-    },
-    {
-      "id": 6866329326,
-      "repository": "hanzoai/research",
-      "title": "Community bounty: World-model and continual-learning literature review",
-      "url": "https://github.com/hanzoai/research/issues/9",
-      "created_at": "2026-12-08T08:28:05Z"
-    },
-    {
-      "id": 6866328814,
-      "repository": "hanzoai/research",
-      "title": "Community bounty: Efficient native Rust latent-model inference and training primitives",
-      "url": "https://github.com/hanzoai/research/issues/8",
-      "created_at": "2026-12-08T08:28:03Z"
-    },
-    {
-      "id": 6866327304,
-      "repository": "hanzoai/research",
-      "title": "Community bounty: Continual learning and test-time adaptation evaluation",
-      "url": "https://github.com/hanzoai/research/issues/7",
-      "created_at": "2026-12-08T08:27:58Z"
-    },
-    {
-      "id": 6866326844,
-      "repository": "hanzoai/research",
-      "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
-      "url": "https://github.com/hanzoai/research/issues/6",
-      "created_at": "2026-12-08T08:27:56Z"
-    },
-    {
-      "id": 6866326288,
-      "repository": "hanzoai/research",
-      "title": "Community bounty: Active inference and epistemic planning benchmark",
-      "url": "https://github.com/hanzoai/research/issues/5",
-      "created_at": "2026-12-08T08:27:54Z"
-    },
-    {
-      "id": 6866325687,
-      "repository": "hanzoai/research",
-      "title": "Community bounty: Action-conditioned latent world model benchmark",
-      "url": "https://github.com/hanzoai/research/issues/4",
-      "created_at": "2026-12-08T08:27:52Z"
-    },
-    {
-      "id": 6865424384,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-08T07:35",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1462",
-      "created_at": "2026-12-08T07:35:14Z"
-    },
-    {
-      "id": 6863852917,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `mcp parse response unable` \u2014 answer 3 li",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/124",
-      "created_at": "2026-12-08T05:54:58Z"
-    },
-    {
-      "id": 6863852706,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `failure report validation` \u2014 answer 2 li",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/123",
-      "created_at": "2026-12-08T05:54:57Z"
-    },
-    {
-      "id": 6863852440,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `cli pattern there` \u2014 answer 2 linked que",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/122",
-      "created_at": "2026-12-08T05:54:56Z"
-    },
-    {
-      "id": 6863852229,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `hard media migration` \u2014 answer 2 linked ",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/121",
-      "created_at": "2026-12-08T05:54:55Z"
-    },
-    {
-      "id": 6863851966,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty] `dry files rsync run` \u2014 answer 2 linked q",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/120",
-      "created_at": "2026-12-08T05:54:53Z"
-    },
-    {
-      "id": 6856820518,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-07T21:44",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1461",
-      "created_at": "2026-12-07T21:44:49Z"
-    },
-    {
-      "id": 6855391127,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `dry files rsync run` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
-      "created_at": "2026-12-07T20:23:13Z"
-    },
-    {
-      "id": 6855390559,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `hard media migration` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
-      "created_at": "2026-12-07T20:23:11Z"
-    },
-    {
-      "id": 6855388007,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `cli pattern there` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
-      "created_at": "2026-12-07T20:23:02Z"
-    },
-    {
-      "id": 6855387685,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `failure report validation` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6444",
-      "created_at": "2026-12-07T20:23:01Z"
-    },
-    {
-      "id": 6855383469,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `mcp parse response unable` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6443",
-      "created_at": "2026-12-07T20:22:47Z"
-    },
-    {
-      "id": 6855381296,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `service` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6442",
-      "created_at": "2026-12-07T20:22:40Z"
-    },
-    {
-      "id": 6855379536,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `torrent` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6441",
-      "created_at": "2026-12-07T20:22:34Z"
-    },
-    {
-      "id": 6855379284,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `file library torrent` \u2014 answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6440",
-      "created_at": "2026-12-07T20:22:33Z"
     }
   ]
 }
