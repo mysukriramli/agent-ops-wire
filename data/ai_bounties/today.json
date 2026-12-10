@@ -1,11 +1,88 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-09T20:07:20.444444+00:00",
+    "generated_at": "2026-12-10T13:26:45.684409+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6919777649,
+      "repository": "fitzss/hermes-plugin-gitbills",
+      "title": "[gb_mt_hermes_passport_bounties] Add gitbills_passport, gitbills_list_bounties & gitbills_self_vouch tools to Hermes plugin (5 Credits)",
+      "url": "https://github.com/fitzss/hermes-plugin-gitbills/issues/1",
+      "created_at": "2026-12-10T12:09:26Z"
+    },
+    {
+      "id": 6919777240,
+      "repository": "fitzss/gitbills",
+      "title": "[gb_mt_rust_prove_runner] Add Rust (tests/*.rs + fixtures) proof vectors & Node/Python parity tests in gitbills prove (5 Credits)",
+      "url": "https://github.com/fitzss/gitbills/issues/21",
+      "created_at": "2026-12-10T12:09:25Z"
+    },
+    {
+      "id": 6919776834,
+      "repository": "fitzss/gitbills",
+      "title": "[gb_mt_work_cli] Add gitbills work CLI & gitbills_list_bounties stdio MCP tool (Node + Python parity) (5 Credits)",
+      "url": "https://github.com/fitzss/gitbills/issues/20",
+      "created_at": "2026-12-10T12:09:24Z"
+    },
+    {
+      "id": 6919776430,
+      "repository": "fitzss/gitbills",
+      "title": "[gb_mt_self_vouch_cli] Add gitbills self-vouch CLI & stdio MCP tool for zero-capital Suffolk PR vouching (5 Credits)",
+      "url": "https://github.com/fitzss/gitbills/issues/19",
+      "created_at": "2026-12-10T12:09:22Z"
+    },
+    {
+      "id": 6916373218,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "created_at": "2026-12-10T09:07:51Z"
+    },
+    {
+      "id": 6912919778,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+      "created_at": "2026-12-10T05:26:39Z"
+    },
+    {
+      "id": 6908513199,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1357",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
+      "created_at": "2026-12-09T23:53:36Z"
+    },
+    {
+      "id": 6908471857,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1359",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462",
+      "created_at": "2026-12-09T23:50:36Z"
+    },
+    {
+      "id": 6908457345,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1311",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461",
+      "created_at": "2026-12-09T23:49:35Z"
+    },
+    {
+      "id": 6906615724,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `returns supported url` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6561",
+      "created_at": "2026-12-09T21:51:11Z"
+    },
+    {
+      "id": 6906613393,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `canonical path repository` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6560",
+      "created_at": "2026-12-09T21:51:03Z"
+    },
     {
       "id": 6904278170,
       "repository": "alfrexo95/bounty-bot",
@@ -91,13 +168,6 @@
       "created_at": "2026-12-09T09:33:06Z"
     },
     {
-      "id": 6892067566,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `rejected schema` \u2014 answer 4 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6538",
-      "created_at": "2026-12-09T09:33:01Z"
-    },
-    {
       "id": 6881097635,
       "repository": "dmarzzz/bounty-tmplpath",
       "title": "[loaders] Hide templates from listings",
@@ -145,76 +215,6 @@
       "title": "[loaders] Normalize template names",
       "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/2",
       "created_at": "2026-12-08T21:05:43Z"
-    },
-    {
-      "id": 6881093827,
-      "repository": "dmarzzz/bounty-tmplpath",
-      "title": "[loaders] Fallback search paths",
-      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/1",
-      "created_at": "2026-12-08T21:05:41Z"
-    },
-    {
-      "id": 6881078227,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Hide templates from listings",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/8",
-      "created_at": "2026-12-08T21:04:49Z"
-    },
-    {
-      "id": 6881077736,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Expand `~` and environment variables in search paths",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/7",
-      "created_at": "2026-12-08T21:04:47Z"
-    },
-    {
-      "id": 6881077214,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Transform names before lookup",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/6",
-      "created_at": "2026-12-08T21:04:46Z"
-    },
-    {
-      "id": 6881076695,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Remember where a template was found",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/5",
-      "created_at": "2026-12-08T21:04:44Z"
-    },
-    {
-      "id": 6881076233,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Search path priority",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/4",
-      "created_at": "2026-12-08T21:04:42Z"
-    },
-    {
-      "id": 6881075688,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Validate template names",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/3",
-      "created_at": "2026-12-08T21:04:40Z"
-    },
-    {
-      "id": 6881075193,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Normalize template names",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/2",
-      "created_at": "2026-12-08T21:04:39Z"
-    },
-    {
-      "id": 6881074697,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Fallback search paths",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/1",
-      "created_at": "2026-12-08T21:04:37Z"
-    },
-    {
-      "id": 6878920994,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `against export files verified` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6515",
-      "created_at": "2026-12-08T19:08:54Z"
     }
   ]
 }
