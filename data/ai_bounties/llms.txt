@@ -1,6 +1,14 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **Ikalus1988/MisakaNet**: [[Bounty] `assistant installed python` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6625) (Opened: 2026-12-12T00:04:07Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6624) (Opened: 2026-12-12T00:04:04Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-11T23:16](https://github.com/relayhop/sn-monetization-runtime/issues/1466) (Opened: 2026-12-11T23:16:06Z)
+- **janzeerOrg/janzeer-node**: [[20 JNZ] Field report: a watch-only node for 7 days on your hardware](https://github.com/janzeerOrg/janzeer-node/issues/12) (Opened: 2026-12-11T10:49:31Z)
+- **janzeerOrg/janzeer-sdk-python**: [[50 JNZ] Telegram bot example](https://github.com/janzeerOrg/janzeer-sdk-python/issues/16) (Opened: 2026-12-11T10:49:22Z)
+- **janzeerOrg/janzeer-sdk-kotlin**: [[100 JNZ] Android sample app](https://github.com/janzeerOrg/janzeer-sdk-kotlin/issues/14) (Opened: 2026-12-11T10:49:15Z)
+- **janzeerOrg/janzeer-cli**: [[50 JNZ] Native macOS build of jz in CI](https://github.com/janzeerOrg/janzeer-cli/issues/13) (Opened: 2026-12-11T10:48:55Z)
+- **janzeerOrg/janzeer-node**: [[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard](https://github.com/janzeerOrg/janzeer-node/issues/11) (Opened: 2026-12-11T10:48:44Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `actual directory mounted path` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6600) (Opened: 2026-12-11T03:37:33Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6599) (Opened: 2026-12-11T03:37:22Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `argument list missing syntax` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6592) (Opened: 2026-12-10T23:39:19Z)
@@ -15,7 +23,6 @@
 - **alfrexo95/bounty-bot**: [🪙 [Web3] [Bounty] `missing parsererror powershell` — answer](https://github.com/alfrexo95/bounty-bot/issues/129) (Opened: 2026-12-09T19:43:19Z)
 - **alfrexo95/bounty-bot**: [🪙 [Web3] [Bounty] `check openssh pinned` — answer 2 linked ](https://github.com/alfrexo95/bounty-bot/issues/128) (Opened: 2026-12-09T19:43:17Z)
 - **alfrexo95/bounty-bot**: [🪙 [Web3] [Bounty] `assistant home installed` — answer 2 lin](https://github.com/alfrexo95/bounty-bot/issues/127) (Opened: 2026-12-09T19:43:16Z)
-- **Ikalus1988/MisakaNet**: [[Bounty] `assistant home installed` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6545) (Opened: 2026-12-09T09:34:15Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `check openssh pinned` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6544) (Opened: 2026-12-09T09:34:06Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `offline operator qbittorrent` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6542) (Opened: 2026-12-09T09:33:44Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `already files partial` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6541) (Opened: 2026-12-09T09:33:35Z)
@@ -24,10 +31,3 @@
 - **dmarzzz/bounty-tmplpath**: [[loaders] Hide templates from listings](https://github.com/dmarzzz/bounty-tmplpath/issues/8) (Opened: 2026-12-08T21:05:54Z)
 - **dmarzzz/bounty-tmplpath**: [[loaders] Expand `~` and environment variables in search paths](https://github.com/dmarzzz/bounty-tmplpath/issues/7) (Opened: 2026-12-08T21:05:52Z)
 - **dmarzzz/bounty-tmplpath**: [[loaders] Transform names before lookup](https://github.com/dmarzzz/bounty-tmplpath/issues/6) (Opened: 2026-12-08T21:05:50Z)
-- **dmarzzz/bounty-tmplpath**: [[loaders] Remember where a template was found](https://github.com/dmarzzz/bounty-tmplpath/issues/5) (Opened: 2026-12-08T21:05:48Z)
-- **dmarzzz/bounty-tmplpath**: [[loaders] Search path priority](https://github.com/dmarzzz/bounty-tmplpath/issues/4) (Opened: 2026-12-08T21:05:47Z)
-- **dmarzzz/bounty-tmplpath**: [[loaders] Validate template names](https://github.com/dmarzzz/bounty-tmplpath/issues/3) (Opened: 2026-12-08T21:05:45Z)
-- **dmarzzz/bounty-tmplpath**: [[loaders] Normalize template names](https://github.com/dmarzzz/bounty-tmplpath/issues/2) (Opened: 2026-12-08T21:05:43Z)
-- **dmarzzz/bounty-tmplpath**: [[loaders] Fallback search paths](https://github.com/dmarzzz/bounty-tmplpath/issues/1) (Opened: 2026-12-08T21:05:41Z)
-- **decentralpark1/bounty-tmplseek**: [[loaders] Hide templates from listings](https://github.com/decentralpark1/bounty-tmplseek/issues/8) (Opened: 2026-12-08T21:04:49Z)
-- **decentralpark1/bounty-tmplseek**: [[loaders] Expand `~` and environment variables in search paths](https://github.com/decentralpark1/bounty-tmplseek/issues/7) (Opened: 2026-12-08T21:04:47Z)

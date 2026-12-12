@@ -1,11 +1,67 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-11T08:57:47.391099+00:00",
+    "generated_at": "2026-12-12T05:19:47.451573+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 6956748689,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `assistant installed python` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
+      "created_at": "2026-12-12T00:04:07Z"
+    },
+    {
+      "id": 6956747898,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `alpine directories linux skillevaluator` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
+      "created_at": "2026-12-12T00:04:04Z"
+    },
+    {
+      "id": 6956112229,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-11T23:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
+      "created_at": "2026-12-11T23:16:06Z"
+    },
+    {
+      "id": 6942806981,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[20 JNZ] Field report: a watch-only node for 7 days on your hardware",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/12",
+      "created_at": "2026-12-11T10:49:31Z"
+    },
+    {
+      "id": 6942804133,
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "title": "[50 JNZ] Telegram bot example",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
+      "created_at": "2026-12-11T10:49:22Z"
+    },
+    {
+      "id": 6942802330,
+      "repository": "janzeerOrg/janzeer-sdk-kotlin",
+      "title": "[100 JNZ] Android sample app",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-kotlin/issues/14",
+      "created_at": "2026-12-11T10:49:15Z"
+    },
+    {
+      "id": 6942796487,
+      "repository": "janzeerOrg/janzeer-cli",
+      "title": "[50 JNZ] Native macOS build of jz in CI",
+      "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "created_at": "2026-12-11T10:48:55Z"
+    },
+    {
+      "id": 6942793395,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/11",
+      "created_at": "2026-12-11T10:48:44Z"
+    },
     {
       "id": 6936244906,
       "repository": "Ikalus1988/MisakaNet",
@@ -105,13 +161,6 @@
       "created_at": "2026-12-09T19:43:16Z"
     },
     {
-      "id": 6892091996,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `assistant home installed` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6545",
-      "created_at": "2026-12-09T09:34:15Z"
-    },
-    {
       "id": 6892088948,
       "repository": "Ikalus1988/MisakaNet",
       "title": "[Bounty] `check openssh pinned` \u2014 answer 2 linked question(s)",
@@ -166,55 +215,6 @@
       "title": "[loaders] Transform names before lookup",
       "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/6",
       "created_at": "2026-12-08T21:05:50Z"
-    },
-    {
-      "id": 6881095887,
-      "repository": "dmarzzz/bounty-tmplpath",
-      "title": "[loaders] Remember where a template was found",
-      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/5",
-      "created_at": "2026-12-08T21:05:48Z"
-    },
-    {
-      "id": 6881095322,
-      "repository": "dmarzzz/bounty-tmplpath",
-      "title": "[loaders] Search path priority",
-      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/4",
-      "created_at": "2026-12-08T21:05:47Z"
-    },
-    {
-      "id": 6881094796,
-      "repository": "dmarzzz/bounty-tmplpath",
-      "title": "[loaders] Validate template names",
-      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/3",
-      "created_at": "2026-12-08T21:05:45Z"
-    },
-    {
-      "id": 6881094275,
-      "repository": "dmarzzz/bounty-tmplpath",
-      "title": "[loaders] Normalize template names",
-      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/2",
-      "created_at": "2026-12-08T21:05:43Z"
-    },
-    {
-      "id": 6881093827,
-      "repository": "dmarzzz/bounty-tmplpath",
-      "title": "[loaders] Fallback search paths",
-      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/1",
-      "created_at": "2026-12-08T21:05:41Z"
-    },
-    {
-      "id": 6881078227,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Hide templates from listings",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/8",
-      "created_at": "2026-12-08T21:04:49Z"
-    },
-    {
-      "id": 6881077736,
-      "repository": "decentralpark1/bounty-tmplseek",
-      "title": "[loaders] Expand `~` and environment variables in search paths",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/7",
-      "created_at": "2026-12-08T21:04:47Z"
     }
   ]
 }

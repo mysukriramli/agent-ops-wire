@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-12T05:19:47.451573+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 6956748689,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `assistant installed python` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
+      "created_at": "2026-12-12T00:04:07Z"
+    },
+    {
+      "id": 6956747898,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `alpine directories linux skillevaluator` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
+      "created_at": "2026-12-12T00:04:04Z"
+    },
+    {
+      "id": 6956112229,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-11T23:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
+      "created_at": "2026-12-11T23:16:06Z"
+    },
+    {
+      "id": 6942806981,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[20 JNZ] Field report: a watch-only node for 7 days on your hardware",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/12",
+      "created_at": "2026-12-11T10:49:31Z"
+    },
+    {
+      "id": 6942804133,
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "title": "[50 JNZ] Telegram bot example",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
+      "created_at": "2026-12-11T10:49:22Z"
+    },
+    {
+      "id": 6942802330,
+      "repository": "janzeerOrg/janzeer-sdk-kotlin",
+      "title": "[100 JNZ] Android sample app",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-kotlin/issues/14",
+      "created_at": "2026-12-11T10:49:15Z"
+    },
+    {
+      "id": 6942796487,
+      "repository": "janzeerOrg/janzeer-cli",
+      "title": "[50 JNZ] Native macOS build of jz in CI",
+      "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "created_at": "2026-12-11T10:48:55Z"
+    },
+    {
+      "id": 6942793395,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/11",
+      "created_at": "2026-12-11T10:48:44Z"
+    },
+    {
+      "id": 6936244906,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `actual directory mounted path` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6600",
+      "created_at": "2026-12-11T03:37:33Z"
+    },
+    {
+      "id": 6936242629,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] answer 4 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6599",
+      "created_at": "2026-12-11T03:37:22Z"
+    },
+    {
+      "id": 6933005352,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `argument list missing syntax` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6592",
+      "created_at": "2026-12-10T23:39:19Z"
+    },
+    {
+      "id": 6930616486,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] \ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "created_at": "2026-12-10T21:14:25Z"
+    },
+    {
+      "id": 6916373218,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "created_at": "2026-12-10T09:07:51Z"
+    },
+    {
+      "id": 6912919778,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+      "created_at": "2026-12-10T05:26:39Z"
+    },
+    {
+      "id": 6908513199,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1357",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
+      "created_at": "2026-12-09T23:53:36Z"
+    },
+    {
+      "id": 6908471857,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1359",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462",
+      "created_at": "2026-12-09T23:50:36Z"
+    },
+    {
+      "id": 6908457345,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1311",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461",
+      "created_at": "2026-12-09T23:49:35Z"
+    },
+    {
+      "id": 6904278170,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `assistant home` \u2014 answer 3 linked questi",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/131",
+      "created_at": "2026-12-09T19:43:21Z"
+    },
+    {
+      "id": 6904277760,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `already files partial` \u2014 answer 2 linked",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/130",
+      "created_at": "2026-12-09T19:43:20Z"
+    },
+    {
+      "id": 6904277330,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `missing parsererror powershell` \u2014 answer",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/129",
+      "created_at": "2026-12-09T19:43:19Z"
+    },
+    {
+      "id": 6904276922,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `check openssh pinned` \u2014 answer 2 linked ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/128",
+      "created_at": "2026-12-09T19:43:17Z"
+    },
+    {
+      "id": 6904276557,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty] `assistant home installed` \u2014 answer 2 lin",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/127",
+      "created_at": "2026-12-09T19:43:16Z"
+    },
+    {
+      "id": 6892088948,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `check openssh pinned` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6544",
+      "created_at": "2026-12-09T09:34:06Z"
+    },
+    {
+      "id": 6892081954,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `offline operator qbittorrent` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6542",
+      "created_at": "2026-12-09T09:33:44Z"
+    },
+    {
+      "id": 6892078909,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `already files partial` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6541",
+      "created_at": "2026-12-09T09:33:35Z"
+    },
+    {
+      "id": 6892074923,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `assistant home` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6540",
+      "created_at": "2026-12-09T09:33:22Z"
+    },
+    {
+      "id": 6892069423,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `mount volume` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6539",
+      "created_at": "2026-12-09T09:33:06Z"
+    },
+    {
+      "id": 6881097635,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Hide templates from listings",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/8",
+      "created_at": "2026-12-08T21:05:54Z"
+    },
+    {
+      "id": 6881096961,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Expand `~` and environment variables in search paths",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/7",
+      "created_at": "2026-12-08T21:05:52Z"
+    },
+    {
+      "id": 6881096402,
+      "repository": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Transform names before lookup",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/6",
+      "created_at": "2026-12-08T21:05:50Z"
+    }
+  ]
+}
