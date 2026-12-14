@@ -1,6 +1,9 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **Ikalus1988/MisakaNet**: [[Bounty] answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6664) (Opened: 2026-12-13T22:22:48Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-13T21:19](https://github.com/relayhop/sn-monetization-runtime/issues/1471) (Opened: 2026-12-13T21:19:24Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-13T17:25](https://github.com/relayhop/sn-monetization-runtime/issues/1470) (Opened: 2026-12-13T17:25:31Z)
 - **opencodeiiita/lumen-browser**: [🐛 Find and Report Bugs in the Repository](https://github.com/opencodeiiita/lumen-browser/issues/2) (Opened: 2026-12-13T06:58:53Z)
 - **alfrexo95/bounty-bot**: [🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to](https://github.com/alfrexo95/bounty-bot/issues/137) (Opened: 2026-12-13T05:47:01Z)
 - **alfrexo95/bounty-bot**: [🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 ](https://github.com/alfrexo95/bounty-bot/issues/136) (Opened: 2026-12-13T05:47:00Z)
@@ -22,12 +25,9 @@
 - **janzeerOrg/janzeer-sdk-python**: [[50 JNZ] Telegram bot example](https://github.com/janzeerOrg/janzeer-sdk-python/issues/16) (Opened: 2026-12-11T10:49:22Z)
 - **janzeerOrg/janzeer-cli**: [[50 JNZ] Native macOS build of jz in CI](https://github.com/janzeerOrg/janzeer-cli/issues/13) (Opened: 2026-12-11T10:48:55Z)
 - **janzeerOrg/janzeer-node**: [[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard](https://github.com/janzeerOrg/janzeer-node/issues/11) (Opened: 2026-12-11T10:48:44Z)
-- **Ikalus1988/MisakaNet**: [[Bounty] `actual directory mounted path` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6600) (Opened: 2026-12-11T03:37:33Z)
-- **Ikalus1988/MisakaNet**: [[Bounty] answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6599) (Opened: 2026-12-11T03:37:22Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `argument list missing syntax` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6592) (Opened: 2026-12-10T23:39:19Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428) (Opened: 2026-12-10T21:14:25Z)
 - **alfrexo95/bounty-bot**: [🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/alfrexo95/bounty-bot/issues/132) (Opened: 2026-12-10T09:07:51Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426) (Opened: 2026-12-10T05:26:39Z)
 - **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1357](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463) (Opened: 2026-12-09T23:53:36Z)
 - **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1359](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462) (Opened: 2026-12-09T23:50:36Z)
-- **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1311](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461) (Opened: 2026-12-09T23:49:35Z)

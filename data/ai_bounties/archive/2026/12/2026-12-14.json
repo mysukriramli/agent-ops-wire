@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-14T07:25:54.880235+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 6987678072,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] answer 4 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6664",
+      "created_at": "2026-12-13T22:22:48Z"
+    },
+    {
+      "id": 6986852771,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-13T21:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1471",
+      "created_at": "2026-12-13T21:19:24Z"
+    },
+    {
+      "id": 6983961540,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-13T17:25",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1470",
+      "created_at": "2026-12-13T17:25:31Z"
+    },
+    {
+      "id": 6977076938,
+      "repository": "opencodeiiita/lumen-browser",
+      "title": "\ud83d\udc1b Find and Report Bugs in the Repository",
+      "url": "https://github.com/opencodeiiita/lumen-browser/issues/2",
+      "created_at": "2026-12-13T06:58:53Z"
+    },
+    {
+      "id": 6976441647,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/137",
+      "created_at": "2026-12-13T05:47:01Z"
+    },
+    {
+      "id": 6976441500,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/136",
+      "created_at": "2026-12-13T05:47:00Z"
+    },
+    {
+      "id": 6971675173,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-12T21:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
+      "created_at": "2026-12-12T21:58:18Z"
+    },
+    {
+      "id": 6970934584,
+      "repository": "bshelby88/raen-bounties",
+      "title": "BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/39",
+      "created_at": "2026-12-12T20:56:26Z"
+    },
+    {
+      "id": 6970930272,
+      "repository": "bshelby88/raen-bounties",
+      "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/38",
+      "created_at": "2026-12-12T20:56:04Z"
+    },
+    {
+      "id": 6970920894,
+      "repository": "bshelby88/raen-bounties",
+      "title": "BOUNTY: Python x402 client for the MCP gateway paid tools/call (EIP-3009 -> real settle + tool result)",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/37",
+      "created_at": "2026-12-12T20:55:18Z"
+    },
+    {
+      "id": 6969895316,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432",
+      "created_at": "2026-12-12T19:31:40Z"
+    },
+    {
+      "id": 6969895404,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433",
+      "created_at": "2026-12-12T19:31:40Z"
+    },
+    {
+      "id": 6969895223,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431",
+      "created_at": "2026-12-12T19:31:39Z"
+    },
+    {
+      "id": 6969033788,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1369",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1466",
+      "created_at": "2026-12-12T18:19:06Z"
+    },
+    {
+      "id": 6968600077,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
+      "url": "https://github.com/siccfo/sic-escrow/issues/26",
+      "created_at": "2026-12-12T17:44:19Z"
+    },
+    {
+      "id": 6968599742,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)",
+      "url": "https://github.com/siccfo/sic-escrow/issues/25",
+      "created_at": "2026-12-12T17:44:17Z"
+    },
+    {
+      "id": 6968599426,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
+      "url": "https://github.com/siccfo/sic-escrow/issues/24",
+      "created_at": "2026-12-12T17:44:16Z"
+    },
+    {
+      "id": 6956748689,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `assistant installed python` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
+      "created_at": "2026-12-12T00:04:07Z"
+    },
+    {
+      "id": 6956747898,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `alpine directories linux skillevaluator` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
+      "created_at": "2026-12-12T00:04:04Z"
+    },
+    {
+      "id": 6956112229,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-11T23:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
+      "created_at": "2026-12-11T23:16:06Z"
+    },
+    {
+      "id": 6942806981,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[20 JNZ] Field report: a watch-only node for 7 days on your hardware",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/12",
+      "created_at": "2026-12-11T10:49:31Z"
+    },
+    {
+      "id": 6942804133,
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "title": "[50 JNZ] Telegram bot example",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
+      "created_at": "2026-12-11T10:49:22Z"
+    },
+    {
+      "id": 6942796487,
+      "repository": "janzeerOrg/janzeer-cli",
+      "title": "[50 JNZ] Native macOS build of jz in CI",
+      "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "created_at": "2026-12-11T10:48:55Z"
+    },
+    {
+      "id": 6942793395,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/11",
+      "created_at": "2026-12-11T10:48:44Z"
+    },
+    {
+      "id": 6933005352,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `argument list missing syntax` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6592",
+      "created_at": "2026-12-10T23:39:19Z"
+    },
+    {
+      "id": 6930616486,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] \ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "created_at": "2026-12-10T21:14:25Z"
+    },
+    {
+      "id": 6916373218,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "created_at": "2026-12-10T09:07:51Z"
+    },
+    {
+      "id": 6912919778,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+      "created_at": "2026-12-10T05:26:39Z"
+    },
+    {
+      "id": 6908513199,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1357",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
+      "created_at": "2026-12-09T23:53:36Z"
+    },
+    {
+      "id": 6908471857,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1359",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462",
+      "created_at": "2026-12-09T23:50:36Z"
+    }
+  ]
+}
