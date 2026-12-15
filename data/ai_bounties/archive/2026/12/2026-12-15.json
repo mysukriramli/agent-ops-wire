@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-15T09:38:19.304996+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 7018495144,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-15T04:56",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1477",
+      "created_at": "2026-12-15T04:56:47Z"
+    },
+    {
+      "id": 7016615459,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `relevant returned search` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6716",
+      "created_at": "2026-12-15T02:42:49Z"
+    },
+    {
+      "id": 7016614281,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `appropriate shell way` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6715",
+      "created_at": "2026-12-15T02:42:44Z"
+    },
+    {
+      "id": 7016613247,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `blocked bypassing diagnostic` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6714",
+      "created_at": "2026-12-15T02:42:40Z"
+    },
+    {
+      "id": 7016609785,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `pattern powershell` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6713",
+      "created_at": "2026-12-15T02:42:25Z"
+    },
+    {
+      "id": 7015504932,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-15T01:22",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1475",
+      "created_at": "2026-12-15T01:22:22Z"
+    },
+    {
+      "id": 7006952898,
+      "repository": "BrianSeong99/journeyman",
+      "title": "Add a Python version of the Fibonacci demo",
+      "url": "https://github.com/BrianSeong99/journeyman/issues/87",
+      "created_at": "2026-12-14T17:22:59Z"
+    },
+    {
+      "id": 6995085334,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-14T07:41",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1473",
+      "created_at": "2026-12-14T07:41:58Z"
+    },
+    {
+      "id": 6987678072,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] answer 4 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6664",
+      "created_at": "2026-12-13T22:22:48Z"
+    },
+    {
+      "id": 6986852771,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-13T21:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1471",
+      "created_at": "2026-12-13T21:19:24Z"
+    },
+    {
+      "id": 6983961540,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-13T17:25",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1470",
+      "created_at": "2026-12-13T17:25:31Z"
+    },
+    {
+      "id": 6976441647,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/137",
+      "created_at": "2026-12-13T05:47:01Z"
+    },
+    {
+      "id": 6976441500,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/136",
+      "created_at": "2026-12-13T05:47:00Z"
+    },
+    {
+      "id": 6971675173,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-12T21:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1469",
+      "created_at": "2026-12-12T21:58:18Z"
+    },
+    {
+      "id": 6970934584,
+      "repository": "bshelby88/raen-bounties",
+      "title": "BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/39",
+      "created_at": "2026-12-12T20:56:26Z"
+    },
+    {
+      "id": 6970930272,
+      "repository": "bshelby88/raen-bounties",
+      "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/38",
+      "created_at": "2026-12-12T20:56:04Z"
+    },
+    {
+      "id": 6970920894,
+      "repository": "bshelby88/raen-bounties",
+      "title": "BOUNTY: Python x402 client for the MCP gateway paid tools/call (EIP-3009 -> real settle + tool result)",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/37",
+      "created_at": "2026-12-12T20:55:18Z"
+    },
+    {
+      "id": 6969895316,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432",
+      "created_at": "2026-12-12T19:31:40Z"
+    },
+    {
+      "id": 6969895404,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433",
+      "created_at": "2026-12-12T19:31:40Z"
+    },
+    {
+      "id": 6969895223,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431",
+      "created_at": "2026-12-12T19:31:39Z"
+    },
+    {
+      "id": 6969033788,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1369",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1466",
+      "created_at": "2026-12-12T18:19:06Z"
+    },
+    {
+      "id": 6968600077,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
+      "url": "https://github.com/siccfo/sic-escrow/issues/26",
+      "created_at": "2026-12-12T17:44:19Z"
+    },
+    {
+      "id": 6968599742,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)",
+      "url": "https://github.com/siccfo/sic-escrow/issues/25",
+      "created_at": "2026-12-12T17:44:17Z"
+    },
+    {
+      "id": 6968599426,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
+      "url": "https://github.com/siccfo/sic-escrow/issues/24",
+      "created_at": "2026-12-12T17:44:16Z"
+    },
+    {
+      "id": 6956748689,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `assistant installed python` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
+      "created_at": "2026-12-12T00:04:07Z"
+    },
+    {
+      "id": 6956747898,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `alpine directories linux skillevaluator` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
+      "created_at": "2026-12-12T00:04:04Z"
+    },
+    {
+      "id": 6956112229,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-11T23:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1466",
+      "created_at": "2026-12-11T23:16:06Z"
+    },
+    {
+      "id": 6942806981,
+      "repository": "janzeerOrg/janzeer-node",
+      "title": "[20 JNZ] Field report: a watch-only node for 7 days on your hardware",
+      "url": "https://github.com/janzeerOrg/janzeer-node/issues/12",
+      "created_at": "2026-12-11T10:49:31Z"
+    },
+    {
+      "id": 6942804133,
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "title": "[50 JNZ] Telegram bot example",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
+      "created_at": "2026-12-11T10:49:22Z"
+    },
+    {
+      "id": 6942796487,
+      "repository": "janzeerOrg/janzeer-cli",
+      "title": "[50 JNZ] Native macOS build of jz in CI",
+      "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "created_at": "2026-12-11T10:48:55Z"
+    }
+  ]
+}

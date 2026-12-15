@@ -1,11 +1,67 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-14T07:25:54.880235+00:00",
+    "generated_at": "2026-12-15T09:38:19.304996+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7018495144,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-15T04:56",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1477",
+      "created_at": "2026-12-15T04:56:47Z"
+    },
+    {
+      "id": 7016615459,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `relevant returned search` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6716",
+      "created_at": "2026-12-15T02:42:49Z"
+    },
+    {
+      "id": 7016614281,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `appropriate shell way` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6715",
+      "created_at": "2026-12-15T02:42:44Z"
+    },
+    {
+      "id": 7016613247,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `blocked bypassing diagnostic` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6714",
+      "created_at": "2026-12-15T02:42:40Z"
+    },
+    {
+      "id": 7016609785,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `pattern powershell` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6713",
+      "created_at": "2026-12-15T02:42:25Z"
+    },
+    {
+      "id": 7015504932,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-15T01:22",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1475",
+      "created_at": "2026-12-15T01:22:22Z"
+    },
+    {
+      "id": 7006952898,
+      "repository": "BrianSeong99/journeyman",
+      "title": "Add a Python version of the Fibonacci demo",
+      "url": "https://github.com/BrianSeong99/journeyman/issues/87",
+      "created_at": "2026-12-14T17:22:59Z"
+    },
+    {
+      "id": 6995085334,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-14T07:41",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1473",
+      "created_at": "2026-12-14T07:41:58Z"
+    },
     {
       "id": 6987678072,
       "repository": "Ikalus1988/MisakaNet",
@@ -26,13 +82,6 @@
       "title": "[radar] SN open bounty 2026-12-13T17:25",
       "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1470",
       "created_at": "2026-12-13T17:25:31Z"
-    },
-    {
-      "id": 6977076938,
-      "repository": "opencodeiiita/lumen-browser",
-      "title": "\ud83d\udc1b Find and Report Bugs in the Repository",
-      "url": "https://github.com/opencodeiiita/lumen-browser/issues/2",
-      "created_at": "2026-12-13T06:58:53Z"
     },
     {
       "id": 6976441647,
@@ -166,55 +215,6 @@
       "title": "[50 JNZ] Native macOS build of jz in CI",
       "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
       "created_at": "2026-12-11T10:48:55Z"
-    },
-    {
-      "id": 6942793395,
-      "repository": "janzeerOrg/janzeer-node",
-      "title": "[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard",
-      "url": "https://github.com/janzeerOrg/janzeer-node/issues/11",
-      "created_at": "2026-12-11T10:48:44Z"
-    },
-    {
-      "id": 6933005352,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `argument list missing syntax` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6592",
-      "created_at": "2026-12-10T23:39:19Z"
-    },
-    {
-      "id": 6930616486,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] \ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
-      "created_at": "2026-12-10T21:14:25Z"
-    },
-    {
-      "id": 6916373218,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
-      "created_at": "2026-12-10T09:07:51Z"
-    },
-    {
-      "id": 6912919778,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
-      "created_at": "2026-12-10T05:26:39Z"
-    },
-    {
-      "id": 6908513199,
-      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1357",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463",
-      "created_at": "2026-12-09T23:53:36Z"
-    },
-    {
-      "id": 6908471857,
-      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1359",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462",
-      "created_at": "2026-12-09T23:50:36Z"
     }
   ]
 }
