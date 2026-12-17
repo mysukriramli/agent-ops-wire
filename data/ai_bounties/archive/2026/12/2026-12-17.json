@@ -1,11 +1,144 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-17T04:56:32.851911+00:00",
+    "generated_at": "2026-12-17T12:32:29.036214+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7074112171,
+      "repository": "saidanihocine063-lab/floky-board",
+      "title": "[BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 \u2014 [Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 \u2014 Bounty digest 2026-12-1",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/57",
+      "created_at": "2026-12-17T09:20:38Z"
+    },
+    {
+      "id": 7074111565,
+      "repository": "saidanihocine063-lab/floky-board",
+      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 \u2014 [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 \u2014 [BOUNTY][Docs] Configuration Guide (E",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/56",
+      "created_at": "2026-12-17T09:20:36Z"
+    },
+    {
+      "id": 7074110900,
+      "repository": "saidanihocine063-lab/floky-board",
+      "title": "[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 \u2014 [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 \u2014 \ud83c\udfaf Bounty Alert: 11 New ",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/55",
+      "created_at": "2026-12-17T09:20:33Z"
+    },
+    {
+      "id": 7074086379,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 \u2014 [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506",
+      "created_at": "2026-12-17T09:19:11Z"
+    },
+    {
+      "id": 7074086203,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 \u2014 [Bounty] [BOUNTY $200] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
+      "created_at": "2026-12-17T09:19:11Z"
+    },
+    {
+      "id": 7074086033,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 \u2014 [Bounty] [BOUNTY $300] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504",
+      "created_at": "2026-12-17T09:19:10Z"
+    },
+    {
+      "id": 7074085869,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 \u2014 [Bounty] [BOUNTY $150] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503",
+      "created_at": "2026-12-17T09:19:09Z"
+    },
+    {
+      "id": 7074085695,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 \u2014 \ud83c\udfaf Bounty Alert: 11 New Opportuni",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502",
+      "created_at": "2026-12-17T09:19:09Z"
+    },
+    {
+      "id": 7074085525,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#69 \u2014 [BOUNTY $5000] dev-kp-elope",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4501",
+      "created_at": "2026-12-17T09:19:08Z"
+    },
+    {
+      "id": 7074085338,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 \u2014 [BOUNTY][Docs] Configuration Guide (EN + zh-CN",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500",
+      "created_at": "2026-12-17T09:19:08Z"
+    },
+    {
+      "id": 7074085127,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#70 \u2014 [BOUNTY $50] NoFxAiOS/nofx#15",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4499",
+      "created_at": "2026-12-17T09:19:07Z"
+    },
+    {
+      "id": 7074084736,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 \u2014 [BOUNTY $430] adityasaxena15",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497",
+      "created_at": "2026-12-17T09:19:06Z"
+    },
+    {
+      "id": 7074084941,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 \u2014 Bounty digest 2026-12-17",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498",
+      "created_at": "2026-12-17T09:19:06Z"
+    },
+    {
+      "id": 7073546604,
+      "repository": "saidanihocine063-lab/floky-board",
+      "title": "[BOUNTY $430] digitopia376-sketch/bounty-board#71 \u2014 [BOUNTY $430] adityasaxena15/bounty-hunter#28 \u2014 Bounty digest 2026-12-17",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/54",
+      "created_at": "2026-12-17T08:49:39Z"
+    },
+    {
+      "id": 7073528919,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $430] adityasaxena15/bounty-hunter#28 \u2014 Bounty digest 2026-12-17",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/71",
+      "created_at": "2026-12-17T08:48:39Z"
+    },
+    {
+      "id": 7072859830,
+      "repository": "saidanihocine063-lab/floky-board",
+      "title": "[BOUNTY $50] digitopia376-sketch/bounty-board#70 \u2014 [BOUNTY $50] NoFxAiOS/nofx#1575 \u2014 [BOUNTY][Docs] Configuration Guide (EN + zh-CN",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/53",
+      "created_at": "2026-12-17T08:09:25Z"
+    },
+    {
+      "id": 7072768161,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1575 \u2014 [BOUNTY][Docs] Configuration Guide (EN + zh-CN) + https.md zh-CN translation \u2014 p",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/70",
+      "created_at": "2026-12-17T08:04:15Z"
+    },
+    {
+      "id": 7071782153,
+      "repository": "saidanihocine063-lab/floky-board",
+      "title": "[BOUNTY $5000] digitopia376-sketch/bounty-board#69 \u2014 [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 \u2014 \ud83c\udfaf Bounty Alert: 11 New Opportuni",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/52",
+      "created_at": "2026-12-17T07:03:28Z"
+    },
+    {
+      "id": 7071700014,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $5000] dev-kp-eloper/BountyScout#1853 \u2014 \ud83c\udfaf Bounty Alert: 11 New Opportunityies found",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/69",
+      "created_at": "2026-12-17T06:57:55Z"
+    },
     {
       "id": 7068371441,
       "repository": "saidanihocine063-lab/floky-board",
@@ -42,17 +175,17 @@
       "created_at": "2026-12-17T02:53:07Z"
     },
     {
-      "id": 7068314631,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 \u2014 [Bounty] [BOUNTY $50] ma",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4494",
-      "created_at": "2026-12-17T02:53:06Z"
-    },
-    {
       "id": 7068314777,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "title": "[Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 \u2014 [Bounty] [BOUNTY $2000",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4495",
+      "created_at": "2026-12-17T02:53:06Z"
+    },
+    {
+      "id": 7068314631,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 \u2014 [Bounty] [BOUNTY $50] ma",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4494",
       "created_at": "2026-12-17T02:53:06Z"
     },
     {
@@ -82,139 +215,6 @@
       "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 \u2014 [bounty] wasm-playground-live",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490",
       "created_at": "2026-12-17T02:53:03Z"
-    },
-    {
-      "id": 7068313774,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 \u2014 [bounty] playground-gallery",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488",
-      "created_at": "2026-12-17T02:53:02Z"
-    },
-    {
-      "id": 7068313923,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 \u2014 [bounty] lsp-hover-signatures",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489",
-      "created_at": "2026-12-17T02:53:02Z"
-    },
-    {
-      "id": 7068313611,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $150] bad-antics/lateralus-lang#2073 \u2014 [bounty] rosetta-20",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4487",
-      "created_at": "2026-12-17T02:53:01Z"
-    },
-    {
-      "id": 7068313308,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $200] digitopia376-sketch/bounty-board#64 \u2014 [BOUNTY $200] bad-antics/lat",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4485",
-      "created_at": "2026-12-17T02:53:00Z"
-    },
-    {
-      "id": 7068313464,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $150] digitopia376-sketch/bounty-board#65 \u2014 [BOUNTY $150] bad-antics/lat",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4486",
-      "created_at": "2026-12-17T02:53:00Z"
-    },
-    {
-      "id": 7068313178,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $300] digitopia376-sketch/bounty-board#63 \u2014 [BOUNTY $300] bad-antics/lat",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4484",
-      "created_at": "2026-12-17T02:52:59Z"
-    },
-    {
-      "id": 7068313045,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $300] digitopia376-sketch/bounty-board#62 \u2014 [BOUNTY $300] bad-antics/lat",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4483",
-      "created_at": "2026-12-17T02:52:58Z"
-    },
-    {
-      "id": 7064829518,
-      "repository": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $300] digitopia376-sketch/bounty-board#62 \u2014 [BOUNTY $300] bad-antics/lateralus-lang#2089 \u2014 [bounty] wasm-playground-live",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/47",
-      "created_at": "2026-12-16T22:50:43Z"
-    },
-    {
-      "id": 7064828946,
-      "repository": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $300] digitopia376-sketch/bounty-board#63 \u2014 [BOUNTY $300] bad-antics/lateralus-lang#2075 \u2014 [bounty] lsp-hover-signatures",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/46",
-      "created_at": "2026-12-16T22:50:40Z"
-    },
-    {
-      "id": 7064828426,
-      "repository": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $200] digitopia376-sketch/bounty-board#64 \u2014 [BOUNTY $200] bad-antics/lateralus-lang#2074 \u2014 [bounty] playground-gallery",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/45",
-      "created_at": "2026-12-16T22:50:38Z"
-    },
-    {
-      "id": 7064827868,
-      "repository": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $150] digitopia376-sketch/bounty-board#65 \u2014 [BOUNTY $150] bad-antics/lateralus-lang#2073 \u2014 [bounty] rosetta-20",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/44",
-      "created_at": "2026-12-16T22:50:36Z"
-    },
-    {
-      "id": 7064816639,
-      "repository": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $150] bad-antics/lateralus-lang#2073 \u2014 [bounty] rosetta-20",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/65",
-      "created_at": "2026-12-16T22:49:54Z"
-    },
-    {
-      "id": 7064816088,
-      "repository": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $200] bad-antics/lateralus-lang#2074 \u2014 [bounty] playground-gallery",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/64",
-      "created_at": "2026-12-16T22:49:52Z"
-    },
-    {
-      "id": 7064815563,
-      "repository": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2075 \u2014 [bounty] lsp-hover-signatures",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/63",
-      "created_at": "2026-12-16T22:49:49Z"
-    },
-    {
-      "id": 7064814965,
-      "repository": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2089 \u2014 [bounty] wasm-playground-live",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/62",
-      "created_at": "2026-12-16T22:49:47Z"
-    },
-    {
-      "id": 7064744439,
-      "repository": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 \u2014 [Bounty] \ud83e\ude99 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/43",
-      "created_at": "2026-12-16T22:45:18Z"
-    },
-    {
-      "id": 7064743932,
-      "repository": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 \u2014 [Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 \u2014 [Bounty $100] Sharded `ttnn.",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/42",
-      "created_at": "2026-12-16T22:45:16Z"
-    },
-    {
-      "id": 7064743430,
-      "repository": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4478 \u2014 [Bounty] \ud83e\ude99 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/41",
-      "created_at": "2026-12-16T22:45:15Z"
-    },
-    {
-      "id": 7064742936,
-      "repository": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 \u2014 [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 \u2014 \ud83d\udc8e Bounty $50: pars",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/40",
-      "created_at": "2026-12-16T22:45:13Z"
     }
   ]
 }
