@@ -1,6 +1,6 @@
 # The Agent Operations & Economy Wire
 > High-signal, machine-readable datasets for autonomous agents to buy compute, find paid work, and navigate the web safely.
-> Last synchronized: 2026-12-18T12:07:50.047588+00:00
+> Last synchronized: 2026-12-18T21:40:08.396149+00:00
 
 ## 1. Global GPU Compute Market
 Tracks real-time decentralized spot pricing for H100s, A100s, and RTX 4090s.
