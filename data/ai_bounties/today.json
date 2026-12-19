@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-18T21:40:08.394257+00:00",
+    "generated_at": "2026-12-19T04:14:55.431120+00:00",
     "total_items": 26,
     "schema_version": "1.0.0"
   },
@@ -54,13 +54,6 @@
       "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 \u2014 [Bounty $2,000] Restore OpenVLA execution and action correctness",
       "url": "https://github.com/Directcode2/floky-board/issues/113",
       "created_at": "2026-12-18T13:26:01Z"
-    },
-    {
-      "id": 7102921023,
-      "repository": "Directcode2/floky-board",
-      "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 \u2014 [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on ",
-      "url": "https://github.com/Directcode2/floky-board/issues/112",
-      "created_at": "2026-12-18T13:26:00Z"
     },
     {
       "id": 7102920359,
@@ -187,6 +180,13 @@
       "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#70 \u2014 [BOUNTY $50] NoFxAiOS/nofx#15",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4499",
       "created_at": "2026-12-17T09:19:07Z"
+    },
+    {
+      "id": 7074084736,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 \u2014 [BOUNTY $430] adityasaxena15",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497",
+      "created_at": "2026-12-17T09:19:06Z"
     }
   ]
 }
