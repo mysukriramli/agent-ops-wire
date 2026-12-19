@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-19T16:38:18.428063+00:00",
+    "generated_at": "2026-12-19T20:57:07.532955+00:00",
     "total_items": 26,
     "schema_version": "1.0.0"
   },
@@ -161,17 +161,17 @@
       "created_at": "2026-12-17T09:19:10Z"
     },
     {
-      "id": 7074085869,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 \u2014 [Bounty] [BOUNTY $150] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503",
-      "created_at": "2026-12-17T09:19:09Z"
-    },
-    {
       "id": 7074085695,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "title": "[Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 \u2014 \ud83c\udfaf Bounty Alert: 11 New Opportuni",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502",
+      "created_at": "2026-12-17T09:19:09Z"
+    },
+    {
+      "id": 7074085869,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 \u2014 [Bounty] [BOUNTY $150] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503",
       "created_at": "2026-12-17T09:19:09Z"
     },
     {
