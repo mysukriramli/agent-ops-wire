@@ -1,6 +1,8 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **Ikalus1988/MisakaNet**: [[Bounty] `files local path task` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6865) (Opened: 2026-12-19T12:51:03Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-19T11:53](https://github.com/relayhop/sn-monetization-runtime/issues/1479) (Opened: 2026-12-19T11:53:15Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528) (Opened: 2026-12-18T15:39:51Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527) (Opened: 2026-12-18T15:39:50Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525) (Opened: 2026-12-18T15:39:49Z)
@@ -25,5 +27,3 @@
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportuni](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502) (Opened: 2026-12-17T09:19:09Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-elope](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4501) (Opened: 2026-12-17T09:19:08Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500) (Opened: 2026-12-17T09:19:08Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#15](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4499) (Opened: 2026-12-17T09:19:07Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497) (Opened: 2026-12-17T09:19:06Z)

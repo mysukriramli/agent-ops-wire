@@ -1,11 +1,25 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-19T11:36:46.365602+00:00",
+    "generated_at": "2026-12-19T16:38:18.428063+00:00",
     "total_items": 26,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7121548735,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `files local path task` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6865",
+      "created_at": "2026-12-19T12:51:03Z"
+    },
+    {
+      "id": 7120901659,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-19T11:53",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1479",
+      "created_at": "2026-12-19T11:53:15Z"
+    },
     {
       "id": 7105518931,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
@@ -173,20 +187,6 @@
       "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 \u2014 [BOUNTY][Docs] Configuration Guide (EN + zh-CN",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500",
       "created_at": "2026-12-17T09:19:08Z"
-    },
-    {
-      "id": 7074085127,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#70 \u2014 [BOUNTY $50] NoFxAiOS/nofx#15",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4499",
-      "created_at": "2026-12-17T09:19:07Z"
-    },
-    {
-      "id": 7074084736,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 \u2014 [BOUNTY $430] adityasaxena15",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497",
-      "created_at": "2026-12-17T09:19:06Z"
     }
   ]
 }
