@@ -1,11 +1,32 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-20T16:57:10.737765+00:00",
-    "total_items": 29,
+    "generated_at": "2026-12-20T21:11:34.773719+00:00",
+    "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7142159233,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536",
+      "created_at": "2026-12-20T20:09:51Z"
+    },
+    {
+      "id": 7140788048,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-20T18:14",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1482",
+      "created_at": "2026-12-20T18:14:50Z"
+    },
+    {
+      "id": 7139921263,
+      "repository": "siccfo/sic-escrow",
+      "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
+      "url": "https://github.com/siccfo/sic-escrow/issues/111",
+      "created_at": "2026-12-20T17:03:34Z"
+    },
     {
       "id": 7137111192,
       "repository": "relayhop/sn-monetization-runtime",
@@ -194,20 +215,6 @@
       "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 \u2014 [Bounty] [BOUNTY $50] No",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519",
       "created_at": "2026-12-17T20:24:46Z"
-    },
-    {
-      "id": 7082061575,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 \u2014 [Bounty] [BOUNTY $5000",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518",
-      "created_at": "2026-12-17T15:55:04Z"
-    },
-    {
-      "id": 7082061335,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 \u2014 [Bounty] [BOUNTY $50] No",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517",
-      "created_at": "2026-12-17T15:55:03Z"
     }
   ]
 }

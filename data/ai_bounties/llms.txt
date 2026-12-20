@@ -1,6 +1,9 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536) (Opened: 2026-12-20T20:09:51Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-20T18:14](https://github.com/relayhop/sn-monetization-runtime/issues/1482) (Opened: 2026-12-20T18:14:50Z)
+- **siccfo/sic-escrow**: [Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework](https://github.com/siccfo/sic-escrow/issues/111) (Opened: 2026-12-20T17:03:34Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-20T13:11](https://github.com/relayhop/sn-monetization-runtime/issues/1481) (Opened: 2026-12-20T13:11:33Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `available command portable preserves` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6869) (Opened: 2026-12-20T12:54:02Z)
 - **Ikalus1988/MisakaNet**: [[Bounty] `way` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6868) (Opened: 2026-12-20T12:53:55Z)
@@ -28,5 +31,3 @@
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-18T12:30](https://github.com/relayhop/sn-monetization-runtime/issues/1478) (Opened: 2026-12-18T12:30:21Z)
 - **alwaystrueio/devx-bounties**: [[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka](https://github.com/alwaystrueio/devx-bounties/issues/12) (Opened: 2026-12-18T09:22:14Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519) (Opened: 2026-12-17T20:24:46Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518) (Opened: 2026-12-17T15:55:04Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] No](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517) (Opened: 2026-12-17T15:55:03Z)
