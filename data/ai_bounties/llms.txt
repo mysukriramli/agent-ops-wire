@@ -1,6 +1,11 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-20T13:11](https://github.com/relayhop/sn-monetization-runtime/issues/1481) (Opened: 2026-12-20T13:11:33Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `available command portable preserves` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6869) (Opened: 2026-12-20T12:54:02Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `way` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6868) (Opened: 2026-12-20T12:53:55Z)
+- **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1390](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1480) (Opened: 2026-12-20T12:34:58Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-20T11:58](https://github.com/relayhop/sn-monetization-runtime/issues/1480) (Opened: 2026-12-20T11:58:46Z)
 - **xaviercallens/runux**: [Community challenge (free): make RunuX faster and better tested](https://github.com/xaviercallens/runux/issues/3) (Opened: 2026-12-20T08:22:32Z)
 - **LBD-Literature-Based-Discovery/conjecture-lab**: [[Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd genetically encoded amino acid (T1, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/8) (Opened: 2026-12-20T04:59:36Z)
 - **LBD-Literature-Based-Discovery/conjecture-lab**: [[Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7) (Opened: 2026-12-20T04:59:33Z)
@@ -8,7 +13,6 @@
 - **LBD-Literature-Based-Discovery/conjecture-lab**: [[Bounty · 0.8× Replication] Independently verify #138: RNA-only group I intron in a hypovirus (META-08, 41 BioProjects, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/5) (Opened: 2026-12-20T04:59:27Z)
 - **LBD-Literature-Based-Discovery/conjecture-lab**: [[Bounty · 0.8× Replication] Independently verify #284: Archaeal TnpB relatives cleaving host tRNAs (META-06, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/4) (Opened: 2026-12-20T04:59:24Z)
 - **rafarfafara/nexus-1**: [Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)](https://github.com/rafarfafara/nexus-1/issues/18) (Opened: 2026-12-19T23:18:11Z)
-- **Ikalus1988/MisakaNet**: [[Bounty] `files local path task` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6865) (Opened: 2026-12-19T12:51:03Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-19T11:53](https://github.com/relayhop/sn-monetization-runtime/issues/1479) (Opened: 2026-12-19T11:53:15Z)
 - **LBD-Literature-Based-Discovery/conjecture-lab**: [[Track Lead] META-01: Phage DNA Modifications & CRISPR Immune Arms Race (5 conjectures, 30 tasks)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/3) (Opened: 2026-12-19T02:18:25Z)
 - **LBD-Literature-Based-Discovery/conjecture-lab**: [[Track Lead] META-06: Archaeal tRNA splicing × TnpB/Cas12f gene editors (5 conjectures, 30 tasks)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/2) (Opened: 2026-12-19T02:18:09Z)
@@ -25,7 +29,4 @@
 - **alwaystrueio/devx-bounties**: [[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka](https://github.com/alwaystrueio/devx-bounties/issues/12) (Opened: 2026-12-18T09:22:14Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519) (Opened: 2026-12-17T20:24:46Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518) (Opened: 2026-12-17T15:55:04Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516) (Opened: 2026-12-17T15:55:03Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] No](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517) (Opened: 2026-12-17T15:55:03Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515) (Opened: 2026-12-17T15:55:02Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#15](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4514) (Opened: 2026-12-17T15:55:01Z)

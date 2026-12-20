@@ -1,11 +1,46 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-20T11:44:53.283272+00:00",
-    "total_items": 28,
+    "generated_at": "2026-12-20T16:57:10.737765+00:00",
+    "total_items": 29,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7137111192,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-20T13:11",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1481",
+      "created_at": "2026-12-20T13:11:33Z"
+    },
+    {
+      "id": 7136916213,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `available command portable preserves` \u2014 answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6869",
+      "created_at": "2026-12-20T12:54:02Z"
+    },
+    {
+      "id": 7136914862,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `way` \u2014 answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6868",
+      "created_at": "2026-12-20T12:53:55Z"
+    },
+    {
+      "id": 7136704445,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1390",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1480",
+      "created_at": "2026-12-20T12:34:58Z"
+    },
+    {
+      "id": 7136305656,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-20T11:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1480",
+      "created_at": "2026-12-20T11:58:46Z"
+    },
     {
       "id": 7134078608,
       "repository": "xaviercallens/runux",
@@ -54,13 +89,6 @@
       "title": "Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)",
       "url": "https://github.com/rafarfafara/nexus-1/issues/18",
       "created_at": "2026-12-19T23:18:11Z"
-    },
-    {
-      "id": 7121548735,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `files local path task` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6865",
-      "created_at": "2026-12-19T12:51:03Z"
     },
     {
       "id": 7120901659,
@@ -175,32 +203,11 @@
       "created_at": "2026-12-17T15:55:04Z"
     },
     {
-      "id": 7082061102,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 \u2014 [Bounty] [BOUNTY $430] ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516",
-      "created_at": "2026-12-17T15:55:03Z"
-    },
-    {
       "id": 7082061335,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 \u2014 [Bounty] [BOUNTY $50] No",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517",
       "created_at": "2026-12-17T15:55:03Z"
-    },
-    {
-      "id": 7082060896,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 \u2014 [BOUNTY CLAIM] Proposal: weight Go package cov",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515",
-      "created_at": "2026-12-17T15:55:02Z"
-    },
-    {
-      "id": 7082060664,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#73 \u2014 [BOUNTY $50] NoFxAiOS/nofx#15",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4514",
-      "created_at": "2026-12-17T15:55:01Z"
     }
   ]
 }
