@@ -1,11 +1,18 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-19T20:57:07.532955+00:00",
+    "generated_at": "2026-12-20T03:57:12.797206+00:00",
     "total_items": 26,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7129054138,
+      "repository": "rafarfafara/nexus-1",
+      "title": "Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)",
+      "url": "https://github.com/rafarfafara/nexus-1/issues/18",
+      "created_at": "2026-12-19T23:18:11Z"
+    },
     {
       "id": 7121548735,
       "repository": "Ikalus1988/MisakaNet",
@@ -179,13 +186,6 @@
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "title": "[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#69 \u2014 [BOUNTY $5000] dev-kp-elope",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4501",
-      "created_at": "2026-12-17T09:19:08Z"
-    },
-    {
-      "id": 7074085338,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 \u2014 [BOUNTY][Docs] Configuration Guide (EN + zh-CN",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500",
       "created_at": "2026-12-17T09:19:08Z"
     }
   ]
