@@ -1,11 +1,18 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-21T04:26:07.940367+00:00",
+    "generated_at": "2026-12-21T14:29:04.942214+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7151896531,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-21T08:45",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1485",
+      "created_at": "2026-12-21T08:45:00Z"
+    },
     {
       "id": 7146256889,
       "repository": "relayhop/sn-monetization-runtime",
@@ -208,13 +215,6 @@
       "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 \u2014 \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
       "url": "https://github.com/Directcode2/floky-board/issues/111",
       "created_at": "2026-12-18T13:25:58Z"
-    },
-    {
-      "id": 7101930063,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-18T12:30",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1478",
-      "created_at": "2026-12-18T12:30:21Z"
     }
   ]
 }
