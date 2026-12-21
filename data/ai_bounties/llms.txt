@@ -1,6 +1,8 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-21T01:58](https://github.com/relayhop/sn-monetization-runtime/issues/1484) (Opened: 2026-12-21T01:58:09Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-20T22:16](https://github.com/relayhop/sn-monetization-runtime/issues/1483) (Opened: 2026-12-20T22:16:01Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536) (Opened: 2026-12-20T20:09:51Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-20T18:14](https://github.com/relayhop/sn-monetization-runtime/issues/1482) (Opened: 2026-12-20T18:14:50Z)
 - **siccfo/sic-escrow**: [Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework](https://github.com/siccfo/sic-escrow/issues/111) (Opened: 2026-12-20T17:03:34Z)
@@ -29,5 +31,3 @@
 - **Directcode2/floky-board**: [[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness](https://github.com/Directcode2/floky-board/issues/113) (Opened: 2026-12-18T13:26:01Z)
 - **Directcode2/floky-board**: [[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit](https://github.com/Directcode2/floky-board/issues/111) (Opened: 2026-12-18T13:25:58Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-18T12:30](https://github.com/relayhop/sn-monetization-runtime/issues/1478) (Opened: 2026-12-18T12:30:21Z)
-- **alwaystrueio/devx-bounties**: [[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka](https://github.com/alwaystrueio/devx-bounties/issues/12) (Opened: 2026-12-18T09:22:14Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519) (Opened: 2026-12-17T20:24:46Z)

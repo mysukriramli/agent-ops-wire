@@ -1,11 +1,25 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-20T21:11:34.773719+00:00",
+    "generated_at": "2026-12-21T04:26:07.940367+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7146256889,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-21T01:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1484",
+      "created_at": "2026-12-21T01:58:09Z"
+    },
+    {
+      "id": 7143647801,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-20T22:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1483",
+      "created_at": "2026-12-20T22:16:01Z"
+    },
     {
       "id": 7142159233,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
@@ -201,20 +215,6 @@
       "title": "[radar] SN open bounty 2026-12-18T12:30",
       "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1478",
       "created_at": "2026-12-18T12:30:21Z"
-    },
-    {
-      "id": 7098690020,
-      "repository": "alwaystrueio/devx-bounties",
-      "title": "[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/12",
-      "created_at": "2026-12-18T09:22:14Z"
-    },
-    {
-      "id": 7087447163,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 \u2014 [Bounty] [BOUNTY $50] No",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519",
-      "created_at": "2026-12-17T20:24:46Z"
     }
   ]
 }
