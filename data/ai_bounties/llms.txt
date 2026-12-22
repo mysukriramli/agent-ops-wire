@@ -1,6 +1,11 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **SPLURT-Station/S.P.L.U.R.T-tg**: [[BOUNTY] Suggestion #1384](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483) (Opened: 2026-12-22T22:41:23Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T16:38](https://github.com/relayhop/sn-monetization-runtime/issues/1495) (Opened: 2026-12-22T16:38:53Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T15:00](https://github.com/relayhop/sn-monetization-runtime/issues/1494) (Opened: 2026-12-22T15:00:44Z)
+- **Ikalus1988/MisakaNet**: [[Bounty] `pdf powershell project way` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6900) (Opened: 2026-12-22T14:35:35Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T13:51](https://github.com/relayhop/sn-monetization-runtime/issues/1493) (Opened: 2026-12-22T13:51:41Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T08:44](https://github.com/relayhop/sn-monetization-runtime/issues/1492) (Opened: 2026-12-22T08:44:35Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T07:04](https://github.com/relayhop/sn-monetization-runtime/issues/1491) (Opened: 2026-12-22T07:04:23Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T01:18](https://github.com/relayhop/sn-monetization-runtime/issues/1490) (Opened: 2026-12-22T01:18:47Z)
@@ -26,8 +31,3 @@
 - **dmarzzz/argleaf**: [[options] Read option defaults from environment variables](https://github.com/dmarzzz/argleaf/issues/6) (Opened: 2026-12-21T21:03:17Z)
 - **dmarzzz/argleaf**: [[options] Restrict an option to a set of choices](https://github.com/dmarzzz/argleaf/issues/5) (Opened: 2026-12-21T21:03:15Z)
 - **dmarzzz/argleaf**: [[options] Convert option values with `type`](https://github.com/dmarzzz/argleaf/issues/4) (Opened: 2026-12-21T21:03:13Z)
-- **dmarzzz/argleaf**: [[options] Flags that can be turned off with `--no-`](https://github.com/dmarzzz/argleaf/issues/3) (Opened: 2026-12-21T21:03:12Z)
-- **dmarzzz/argleaf**: [[options] Short options written together](https://github.com/dmarzzz/argleaf/issues/2) (Opened: 2026-12-21T21:03:10Z)
-- **dmarzzz/argleaf**: [[options] Options that can be given more than once](https://github.com/dmarzzz/argleaf/issues/1) (Opened: 2026-12-21T21:03:08Z)
-- **decentralpark1/bounty-argreed**: [[options] Suggest the closest option for a mistyped name](https://github.com/decentralpark1/bounty-argreed/issues/8) (Opened: 2026-12-21T21:02:59Z)
-- **decentralpark1/bounty-argreed**: [[options] Accept unique prefixes of long option names](https://github.com/decentralpark1/bounty-argreed/issues/7) (Opened: 2026-12-21T21:02:57Z)
