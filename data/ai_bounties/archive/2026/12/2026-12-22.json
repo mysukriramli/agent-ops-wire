@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-22T00:08:32.512586+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 7166616285,
+      "repository": "decentralpark1/optgrove",
+      "title": "[options] Suggest the closest option for a mistyped name",
+      "url": "https://github.com/decentralpark1/optgrove/issues/8",
+      "created_at": "2026-12-21T21:04:02Z"
+    },
+    {
+      "id": 7166615778,
+      "repository": "decentralpark1/optgrove",
+      "title": "[options] Accept unique prefixes of long option names",
+      "url": "https://github.com/decentralpark1/optgrove/issues/7",
+      "created_at": "2026-12-21T21:04:00Z"
+    },
+    {
+      "id": 7166615266,
+      "repository": "decentralpark1/optgrove",
+      "title": "[options] Read option defaults from environment variables",
+      "url": "https://github.com/decentralpark1/optgrove/issues/6",
+      "created_at": "2026-12-21T21:03:58Z"
+    },
+    {
+      "id": 7166614778,
+      "repository": "decentralpark1/optgrove",
+      "title": "[options] Restrict an option to a set of choices",
+      "url": "https://github.com/decentralpark1/optgrove/issues/5",
+      "created_at": "2026-12-21T21:03:57Z"
+    },
+    {
+      "id": 7166614255,
+      "repository": "decentralpark1/optgrove",
+      "title": "[options] Convert option values with `type`",
+      "url": "https://github.com/decentralpark1/optgrove/issues/4",
+      "created_at": "2026-12-21T21:03:55Z"
+    },
+    {
+      "id": 7166613741,
+      "repository": "decentralpark1/optgrove",
+      "title": "[options] Flags that can be turned off with `--no-`",
+      "url": "https://github.com/decentralpark1/optgrove/issues/3",
+      "created_at": "2026-12-21T21:03:54Z"
+    },
+    {
+      "id": 7166613153,
+      "repository": "decentralpark1/optgrove",
+      "title": "[options] Short options written together",
+      "url": "https://github.com/decentralpark1/optgrove/issues/2",
+      "created_at": "2026-12-21T21:03:52Z"
+    },
+    {
+      "id": 7166612631,
+      "repository": "decentralpark1/optgrove",
+      "title": "[options] Options that can be given more than once",
+      "url": "https://github.com/decentralpark1/optgrove/issues/1",
+      "created_at": "2026-12-21T21:03:50Z"
+    },
+    {
+      "id": 7166609584,
+      "repository": "dmarzzz/bounty-flagstem",
+      "title": "[options] Suggest the closest option for a mistyped name",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/8",
+      "created_at": "2026-12-21T21:03:41Z"
+    },
+    {
+      "id": 7166609068,
+      "repository": "dmarzzz/bounty-flagstem",
+      "title": "[options] Accept unique prefixes of long option names",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/7",
+      "created_at": "2026-12-21T21:03:40Z"
+    },
+    {
+      "id": 7166608543,
+      "repository": "dmarzzz/bounty-flagstem",
+      "title": "[options] Read option defaults from environment variables",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/6",
+      "created_at": "2026-12-21T21:03:38Z"
+    },
+    {
+      "id": 7166607972,
+      "repository": "dmarzzz/bounty-flagstem",
+      "title": "[options] Restrict an option to a set of choices ($5 bounty)",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/5",
+      "created_at": "2026-12-21T21:03:36Z"
+    },
+    {
+      "id": 7166607433,
+      "repository": "dmarzzz/bounty-flagstem",
+      "title": "[options] Convert option values with `type`",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/4",
+      "created_at": "2026-12-21T21:03:35Z"
+    },
+    {
+      "id": 7166606848,
+      "repository": "dmarzzz/bounty-flagstem",
+      "title": "[options] Flags that can be turned off with `--no-`",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/3",
+      "created_at": "2026-12-21T21:03:33Z"
+    },
+    {
+      "id": 7166606237,
+      "repository": "dmarzzz/bounty-flagstem",
+      "title": "[options] Short options written together",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/2",
+      "created_at": "2026-12-21T21:03:31Z"
+    },
+    {
+      "id": 7166605686,
+      "repository": "dmarzzz/bounty-flagstem",
+      "title": "[options] Options that can be given more than once",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/1",
+      "created_at": "2026-12-21T21:03:29Z"
+    },
+    {
+      "id": 7166602384,
+      "repository": "dmarzzz/argleaf",
+      "title": "[options] Suggest the closest option for a mistyped name",
+      "url": "https://github.com/dmarzzz/argleaf/issues/8",
+      "created_at": "2026-12-21T21:03:20Z"
+    },
+    {
+      "id": 7166601801,
+      "repository": "dmarzzz/argleaf",
+      "title": "[options] Accept unique prefixes of long option names",
+      "url": "https://github.com/dmarzzz/argleaf/issues/7",
+      "created_at": "2026-12-21T21:03:18Z"
+    },
+    {
+      "id": 7166601196,
+      "repository": "dmarzzz/argleaf",
+      "title": "[options] Read option defaults from environment variables",
+      "url": "https://github.com/dmarzzz/argleaf/issues/6",
+      "created_at": "2026-12-21T21:03:17Z"
+    },
+    {
+      "id": 7166600648,
+      "repository": "dmarzzz/argleaf",
+      "title": "[options] Restrict an option to a set of choices",
+      "url": "https://github.com/dmarzzz/argleaf/issues/5",
+      "created_at": "2026-12-21T21:03:15Z"
+    },
+    {
+      "id": 7166600104,
+      "repository": "dmarzzz/argleaf",
+      "title": "[options] Convert option values with `type`",
+      "url": "https://github.com/dmarzzz/argleaf/issues/4",
+      "created_at": "2026-12-21T21:03:13Z"
+    },
+    {
+      "id": 7166599552,
+      "repository": "dmarzzz/argleaf",
+      "title": "[options] Flags that can be turned off with `--no-`",
+      "url": "https://github.com/dmarzzz/argleaf/issues/3",
+      "created_at": "2026-12-21T21:03:12Z"
+    },
+    {
+      "id": 7166599023,
+      "repository": "dmarzzz/argleaf",
+      "title": "[options] Short options written together",
+      "url": "https://github.com/dmarzzz/argleaf/issues/2",
+      "created_at": "2026-12-21T21:03:10Z"
+    },
+    {
+      "id": 7166598457,
+      "repository": "dmarzzz/argleaf",
+      "title": "[options] Options that can be given more than once",
+      "url": "https://github.com/dmarzzz/argleaf/issues/1",
+      "created_at": "2026-12-21T21:03:08Z"
+    },
+    {
+      "id": 7166595392,
+      "repository": "decentralpark1/bounty-argreed",
+      "title": "[options] Suggest the closest option for a mistyped name",
+      "url": "https://github.com/decentralpark1/bounty-argreed/issues/8",
+      "created_at": "2026-12-21T21:02:59Z"
+    },
+    {
+      "id": 7166594858,
+      "repository": "decentralpark1/bounty-argreed",
+      "title": "[options] Accept unique prefixes of long option names",
+      "url": "https://github.com/decentralpark1/bounty-argreed/issues/7",
+      "created_at": "2026-12-21T21:02:57Z"
+    },
+    {
+      "id": 7166594333,
+      "repository": "decentralpark1/bounty-argreed",
+      "title": "[options] Read option defaults from environment variables",
+      "url": "https://github.com/decentralpark1/bounty-argreed/issues/6",
+      "created_at": "2026-12-21T21:02:55Z"
+    },
+    {
+      "id": 7166593827,
+      "repository": "decentralpark1/bounty-argreed",
+      "title": "[options] Restrict an option to a set of choices",
+      "url": "https://github.com/decentralpark1/bounty-argreed/issues/5",
+      "created_at": "2026-12-21T21:02:54Z"
+    },
+    {
+      "id": 7166593297,
+      "repository": "decentralpark1/bounty-argreed",
+      "title": "[options] Convert option values with `type`",
+      "url": "https://github.com/decentralpark1/bounty-argreed/issues/4",
+      "created_at": "2026-12-21T21:02:52Z"
+    },
+    {
+      "id": 7166592793,
+      "repository": "decentralpark1/bounty-argreed",
+      "title": "[options] Flags that can be turned off with `--no-`",
+      "url": "https://github.com/decentralpark1/bounty-argreed/issues/3",
+      "created_at": "2026-12-21T21:02:50Z"
+    }
+  ]
+}
