@@ -1,11 +1,39 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-22T00:08:32.512586+00:00",
+    "generated_at": "2026-12-22T13:37:44.078094+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7179376613,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-22T08:44",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1492",
+      "created_at": "2026-12-22T08:44:35Z"
+    },
+    {
+      "id": 7177246923,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-22T07:04",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1491",
+      "created_at": "2026-12-22T07:04:23Z"
+    },
+    {
+      "id": 7171344174,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-22T01:18",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1490",
+      "created_at": "2026-12-22T01:18:47Z"
+    },
+    {
+      "id": 7170711181,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-22T00:40",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1489",
+      "created_at": "2026-12-22T00:40:40Z"
+    },
     {
       "id": 7166616285,
       "repository": "decentralpark1/optgrove",
@@ -187,34 +215,6 @@
       "title": "[options] Accept unique prefixes of long option names",
       "url": "https://github.com/decentralpark1/bounty-argreed/issues/7",
       "created_at": "2026-12-21T21:02:57Z"
-    },
-    {
-      "id": 7166594333,
-      "repository": "decentralpark1/bounty-argreed",
-      "title": "[options] Read option defaults from environment variables",
-      "url": "https://github.com/decentralpark1/bounty-argreed/issues/6",
-      "created_at": "2026-12-21T21:02:55Z"
-    },
-    {
-      "id": 7166593827,
-      "repository": "decentralpark1/bounty-argreed",
-      "title": "[options] Restrict an option to a set of choices",
-      "url": "https://github.com/decentralpark1/bounty-argreed/issues/5",
-      "created_at": "2026-12-21T21:02:54Z"
-    },
-    {
-      "id": 7166593297,
-      "repository": "decentralpark1/bounty-argreed",
-      "title": "[options] Convert option values with `type`",
-      "url": "https://github.com/decentralpark1/bounty-argreed/issues/4",
-      "created_at": "2026-12-21T21:02:52Z"
-    },
-    {
-      "id": 7166592793,
-      "repository": "decentralpark1/bounty-argreed",
-      "title": "[options] Flags that can be turned off with `--no-`",
-      "url": "https://github.com/decentralpark1/bounty-argreed/issues/3",
-      "created_at": "2026-12-21T21:02:50Z"
     }
   ]
 }

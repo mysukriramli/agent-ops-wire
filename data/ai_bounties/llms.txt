@@ -1,6 +1,10 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T08:44](https://github.com/relayhop/sn-monetization-runtime/issues/1492) (Opened: 2026-12-22T08:44:35Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T07:04](https://github.com/relayhop/sn-monetization-runtime/issues/1491) (Opened: 2026-12-22T07:04:23Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T01:18](https://github.com/relayhop/sn-monetization-runtime/issues/1490) (Opened: 2026-12-22T01:18:47Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-22T00:40](https://github.com/relayhop/sn-monetization-runtime/issues/1489) (Opened: 2026-12-22T00:40:40Z)
 - **decentralpark1/optgrove**: [[options] Suggest the closest option for a mistyped name](https://github.com/decentralpark1/optgrove/issues/8) (Opened: 2026-12-21T21:04:02Z)
 - **decentralpark1/optgrove**: [[options] Accept unique prefixes of long option names](https://github.com/decentralpark1/optgrove/issues/7) (Opened: 2026-12-21T21:04:00Z)
 - **decentralpark1/optgrove**: [[options] Read option defaults from environment variables](https://github.com/decentralpark1/optgrove/issues/6) (Opened: 2026-12-21T21:03:58Z)
@@ -27,7 +31,3 @@
 - **dmarzzz/argleaf**: [[options] Options that can be given more than once](https://github.com/dmarzzz/argleaf/issues/1) (Opened: 2026-12-21T21:03:08Z)
 - **decentralpark1/bounty-argreed**: [[options] Suggest the closest option for a mistyped name](https://github.com/decentralpark1/bounty-argreed/issues/8) (Opened: 2026-12-21T21:02:59Z)
 - **decentralpark1/bounty-argreed**: [[options] Accept unique prefixes of long option names](https://github.com/decentralpark1/bounty-argreed/issues/7) (Opened: 2026-12-21T21:02:57Z)
-- **decentralpark1/bounty-argreed**: [[options] Read option defaults from environment variables](https://github.com/decentralpark1/bounty-argreed/issues/6) (Opened: 2026-12-21T21:02:55Z)
-- **decentralpark1/bounty-argreed**: [[options] Restrict an option to a set of choices](https://github.com/decentralpark1/bounty-argreed/issues/5) (Opened: 2026-12-21T21:02:54Z)
-- **decentralpark1/bounty-argreed**: [[options] Convert option values with `type`](https://github.com/decentralpark1/bounty-argreed/issues/4) (Opened: 2026-12-21T21:02:52Z)
-- **decentralpark1/bounty-argreed**: [[options] Flags that can be turned off with `--no-`](https://github.com/decentralpark1/bounty-argreed/issues/3) (Opened: 2026-12-21T21:02:50Z)
