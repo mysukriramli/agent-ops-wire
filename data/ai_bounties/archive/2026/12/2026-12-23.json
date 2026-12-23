@@ -1,220 +1,220 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-23T13:14:55.823711+00:00",
+    "generated_at": "2026-12-23T22:38:43.808595+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
     {
-      "id": 7199364222,
+      "id": 7229666022,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $50] MiniMax-AI/minimax-code#743 \u2014 [BOUNTY][Docs] French README (README_FR.md) \u2014 $50 proposal",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/102",
+      "created_at": "2026-12-23T22:14:45Z"
+    },
+    {
+      "id": 7229665217,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $75] vivirony955/ShopVerse#44 \u2014 Bounty proposal: Thailand region pack (`shopverse-thailand`) \u2014 VAT TaxStrategy, ",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/101",
+      "created_at": "2026-12-23T22:14:42Z"
+    },
+    {
+      "id": 7228986048,
       "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1384",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483",
-      "created_at": "2026-12-22T22:41:23Z"
+      "title": "[BOUNTY] Suggestion #1406",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1485",
+      "created_at": "2026-12-23T21:43:27Z"
     },
     {
-      "id": 7190917587,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-22T16:38",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1495",
-      "created_at": "2026-12-22T16:38:53Z"
+      "id": 7227801457,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 \u2014 [Bounty] Bounty P1 (25 ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
+      "created_at": "2026-12-23T20:49:09Z"
     },
     {
-      "id": 7188373087,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-22T15:00",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1494",
-      "created_at": "2026-12-22T15:00:44Z"
+      "id": 7227801224,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $75] akash-network/website#1498 \u2014 [BOUNTY][Docs] Arabic (ar) deployment ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554",
+      "created_at": "2026-12-23T20:49:08Z"
     },
     {
-      "id": 7187704629,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `pdf powershell project way` \u2014 answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6900",
-      "created_at": "2026-12-22T14:35:35Z"
+      "id": 7227800949,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1743 \u2014 [BOUNTY][Docs] Italian (it) Getting Started + ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4553",
+      "created_at": "2026-12-23T20:49:08Z"
     },
     {
-      "id": 7186546696,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-22T13:51",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1493",
-      "created_at": "2026-12-22T13:51:41Z"
+      "id": 7227800727,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 \u2014 [BOUNTY][Docs] Arabic (ar) README (",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552",
+      "created_at": "2026-12-23T20:49:07Z"
     },
     {
-      "id": 7179376613,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-22T08:44",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1492",
-      "created_at": "2026-12-22T08:44:35Z"
+      "id": 7227800484,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2593 \u2014 [BOUNTY][Docs] Arabic (ar) README (RE",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4551",
+      "created_at": "2026-12-23T20:49:06Z"
     },
     {
-      "id": 7177246923,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-22T07:04",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1491",
-      "created_at": "2026-12-22T07:04:23Z"
+      "id": 7227800303,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2591 \u2014 [BOUNTY][Docs] \u65e5\u672c\u8a9e\u7ffb\u8a33 docs/mcp-server.",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4550",
+      "created_at": "2026-12-23T20:49:06Z"
     },
     {
-      "id": 7171344174,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-22T01:18",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1490",
-      "created_at": "2026-12-22T01:18:47Z"
+      "id": 7227799898,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1741 \u2014 [BOUNTY][Docs] Indonesian (id) Custom AI API g",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4548",
+      "created_at": "2026-12-23T20:49:05Z"
     },
     {
-      "id": 7170711181,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-22T00:40",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1489",
-      "created_at": "2026-12-22T00:40:40Z"
+      "id": 7227800130,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-prototype#45 \u2014 [BOUNTY][Docs] \u65e5\u672c\u8a9e",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4549",
+      "created_at": "2026-12-23T20:49:05Z"
     },
     {
-      "id": 7166616285,
-      "repository": "decentralpark1/optgrove",
-      "title": "[options] Suggest the closest option for a mistyped name",
-      "url": "https://github.com/decentralpark1/optgrove/issues/8",
-      "created_at": "2026-12-21T21:04:02Z"
+      "id": 7227799541,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1738 \u2014 [BOUNTY][Docs] Arabic (ar) FAQ + Getting Start",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4546",
+      "created_at": "2026-12-23T20:49:04Z"
     },
     {
-      "id": 7166615778,
-      "repository": "decentralpark1/optgrove",
-      "title": "[options] Accept unique prefixes of long option names",
-      "url": "https://github.com/decentralpark1/optgrove/issues/7",
-      "created_at": "2026-12-21T21:04:00Z"
+      "id": 7227799708,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1739 \u2014 [BOUNTY][Docs] Korean (ko) FAQ guide (docs/gui",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4547",
+      "created_at": "2026-12-23T20:49:04Z"
     },
     {
-      "id": 7166615266,
-      "repository": "decentralpark1/optgrove",
-      "title": "[options] Read option defaults from environment variables",
-      "url": "https://github.com/decentralpark1/optgrove/issues/6",
-      "created_at": "2026-12-21T21:03:58Z"
+      "id": 7227799136,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $100] urllib3/urllib3#5486 \u2014 [Bounty proposal] Simplified Chinese README",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4544",
+      "created_at": "2026-12-23T20:49:03Z"
     },
     {
-      "id": 7166614778,
-      "repository": "decentralpark1/optgrove",
-      "title": "[options] Restrict an option to a set of choices",
-      "url": "https://github.com/decentralpark1/optgrove/issues/5",
-      "created_at": "2026-12-21T21:03:57Z"
+      "id": 7227799327,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty proposal] Simplified Chinese READM",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4545",
+      "created_at": "2026-12-23T20:49:03Z"
     },
     {
-      "id": 7166614255,
-      "repository": "decentralpark1/optgrove",
-      "title": "[options] Convert option values with `type`",
-      "url": "https://github.com/decentralpark1/optgrove/issues/4",
-      "created_at": "2026-12-21T21:03:55Z"
+      "id": 7227798764,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 \u2014 [BOUNTY][Docs] Simplified Chinese R",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4542",
+      "created_at": "2026-12-23T20:49:02Z"
     },
     {
-      "id": 7166613741,
-      "repository": "decentralpark1/optgrove",
-      "title": "[options] Flags that can be turned off with `--no-`",
-      "url": "https://github.com/decentralpark1/optgrove/issues/3",
-      "created_at": "2026-12-21T21:03:54Z"
+      "id": 7227798945,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1737 \u2014 [BOUNTY][Docs] Simplified Chinese (zh-CN) Ligh",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4543",
+      "created_at": "2026-12-23T20:49:02Z"
     },
     {
-      "id": 7166613153,
-      "repository": "decentralpark1/optgrove",
-      "title": "[options] Short options written together",
-      "url": "https://github.com/decentralpark1/optgrove/issues/2",
-      "created_at": "2026-12-21T21:03:52Z"
+      "id": 7227798565,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 \u2014 [BOUNTY][Docs] English guide: Paper Trading &",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4541",
+      "created_at": "2026-12-23T20:49:01Z"
     },
     {
-      "id": 7166612631,
-      "repository": "decentralpark1/optgrove",
-      "title": "[options] Options that can be given more than once",
-      "url": "https://github.com/decentralpark1/optgrove/issues/1",
-      "created_at": "2026-12-21T21:03:50Z"
+      "id": 7227798398,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $250] hashgraph/guardian#7696 \u2014 [BOUNTY PROPOSAL] Arabic documentation g",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4540",
+      "created_at": "2026-12-23T20:49:01Z"
     },
     {
-      "id": 7166609584,
-      "repository": "dmarzzz/bounty-flagstem",
-      "title": "[options] Suggest the closest option for a mistyped name",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/8",
-      "created_at": "2026-12-21T21:03:41Z"
+      "id": 7227798229,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $100] firecrawl/firecrawl#6601 \u2014 [BOUNTY][Docs] Arabic README (README.ar",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4539",
+      "created_at": "2026-12-23T20:49:00Z"
     },
     {
-      "id": 7166609068,
-      "repository": "dmarzzz/bounty-flagstem",
-      "title": "[options] Accept unique prefixes of long option names",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/7",
-      "created_at": "2026-12-21T21:03:40Z"
+      "id": 7227798045,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $400] vivirony955/ShopVerse#42 \u2014 Bounty proposal: Indonesia region pack ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4538",
+      "created_at": "2026-12-23T20:48:59Z"
     },
     {
-      "id": 7166608543,
-      "repository": "dmarzzz/bounty-flagstem",
-      "title": "[options] Read option defaults from environment variables",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/6",
-      "created_at": "2026-12-21T21:03:38Z"
+      "id": 7227299930,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $400] vivirony955/ShopVerse#42 \u2014 Bounty proposal: Indonesia region pack (`shopverse-id`) \u2014 PPN TaxStrategy, IDR f",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/98",
+      "created_at": "2026-12-23T20:27:11Z"
     },
     {
-      "id": 7166607972,
-      "repository": "dmarzzz/bounty-flagstem",
-      "title": "[options] Restrict an option to a set of choices ($5 bounty)",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/5",
-      "created_at": "2026-12-21T21:03:36Z"
+      "id": 7227299180,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $100] firecrawl/firecrawl#6601 \u2014 [BOUNTY][Docs] Arabic README (README.ar.md) - US$100 proposal",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/97",
+      "created_at": "2026-12-23T20:27:09Z"
     },
     {
-      "id": 7166607433,
-      "repository": "dmarzzz/bounty-flagstem",
-      "title": "[options] Convert option values with `type`",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/4",
-      "created_at": "2026-12-21T21:03:35Z"
+      "id": 7227298234,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $250] hashgraph/guardian#7696 \u2014 [BOUNTY PROPOSAL] Arabic documentation guide: Guardian policies and VC issuance ",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/96",
+      "created_at": "2026-12-23T20:27:06Z"
     },
     {
-      "id": 7166606848,
-      "repository": "dmarzzz/bounty-flagstem",
-      "title": "[options] Flags that can be turned off with `--no-`",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/3",
-      "created_at": "2026-12-21T21:03:33Z"
+      "id": 7227297295,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $150] NoFxAiOS/nofx#1735 \u2014 [BOUNTY][Docs] English guide: Paper Trading & Risk Limits - US$150 proposal",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/95",
+      "created_at": "2026-12-23T20:27:04Z"
     },
     {
-      "id": 7166606237,
-      "repository": "dmarzzz/bounty-flagstem",
-      "title": "[options] Short options written together",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/2",
-      "created_at": "2026-12-21T21:03:31Z"
+      "id": 7227296479,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $75] liana-banyan/librarian-mcp#61 \u2014 [BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) \u2014 $50 proposal",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/94",
+      "created_at": "2026-12-23T20:27:02Z"
     },
     {
-      "id": 7166605686,
-      "repository": "dmarzzz/bounty-flagstem",
-      "title": "[options] Options that can be given more than once",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/1",
-      "created_at": "2026-12-21T21:03:29Z"
+      "id": 7227295850,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1737 \u2014 [BOUNTY][Docs] Simplified Chinese (zh-CN) Lighter Agent Wallet setup guide (docs",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/93",
+      "created_at": "2026-12-23T20:27:00Z"
     },
     {
-      "id": 7166602384,
-      "repository": "dmarzzz/argleaf",
-      "title": "[options] Suggest the closest option for a mistyped name",
-      "url": "https://github.com/dmarzzz/argleaf/issues/8",
-      "created_at": "2026-12-21T21:03:20Z"
+      "id": 7227295118,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $100] urllib3/urllib3#5486 \u2014 [Bounty proposal] Simplified Chinese README (README.zh-CN.md) \u2014 $100",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/92",
+      "created_at": "2026-12-23T20:26:58Z"
     },
     {
-      "id": 7166601801,
-      "repository": "dmarzzz/argleaf",
-      "title": "[options] Accept unique prefixes of long option names",
-      "url": "https://github.com/dmarzzz/argleaf/issues/7",
-      "created_at": "2026-12-21T21:03:18Z"
+      "id": 7227294139,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty proposal] Simplified Chinese README (README.zh-CN.md) \u2014 50 USDC",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/91",
+      "created_at": "2026-12-23T20:26:56Z"
     },
     {
-      "id": 7166601196,
-      "repository": "dmarzzz/argleaf",
-      "title": "[options] Read option defaults from environment variables",
-      "url": "https://github.com/dmarzzz/argleaf/issues/6",
-      "created_at": "2026-12-21T21:03:17Z"
-    },
-    {
-      "id": 7166600648,
-      "repository": "dmarzzz/argleaf",
-      "title": "[options] Restrict an option to a set of choices",
-      "url": "https://github.com/dmarzzz/argleaf/issues/5",
-      "created_at": "2026-12-21T21:03:15Z"
-    },
-    {
-      "id": 7166600104,
-      "repository": "dmarzzz/argleaf",
-      "title": "[options] Convert option values with `type`",
-      "url": "https://github.com/dmarzzz/argleaf/issues/4",
-      "created_at": "2026-12-21T21:03:13Z"
+      "id": 7227293282,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1738 \u2014 [BOUNTY][Docs] Arabic (ar) FAQ + Getting Started guide - US$50 proposal",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/90",
+      "created_at": "2026-12-23T20:26:53Z"
     }
   ]
 }
