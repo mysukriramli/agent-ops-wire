@@ -1,11 +1,53 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-24T05:12:11.215057+00:00",
+    "generated_at": "2026-12-24T13:24:48.451741+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7245788354,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Standing][Good first issue][$0] \u63a5\u5165\u6587\u6863\u6838\u9a8c\uff1a\u8865\u9f50 8 \u4e2a docs:null \u5ba2\u6237\u7aef /integrations/ \u9875\uff08\u5b98\u65b9\u6587\u6863\u53d6\u8bc1 \u00b7 \u957f\u671f\u5f00\u653e\uff09",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6972",
+      "created_at": "2026-12-24T12:24:34Z"
+    },
+    {
+      "id": 7245787394,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Standing][Good first issue][$0] \u516c\u5f00\u5931\u8d25\u91c7\u96c6\uff1a\u628a\u516c\u5f00 issue \u91cc\u7684\u771f\u5b9e\u6545\u969c\u53d8\u6210\u53ef\u6838\u9a8c lesson\uff08\u957f\u671f\u5f00\u653e \u00b7 \u4e0d\u5173\u95ed\uff09",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
+      "created_at": "2026-12-24T12:24:32Z"
+    },
+    {
+      "id": 7239657129,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558",
+      "created_at": "2026-12-24T07:19:05Z"
+    },
+    {
+      "id": 7239657341,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559",
+      "created_at": "2026-12-24T07:19:05Z"
+    },
+    {
+      "id": 7239656855,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprob",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556",
+      "created_at": "2026-12-24T07:19:04Z"
+    },
+    {
+      "id": 7239657008,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557",
+      "created_at": "2026-12-24T07:19:04Z"
+    },
     {
       "id": 7235226394,
       "repository": "Solizardking/crust-svm",
@@ -173,48 +215,6 @@
       "title": "[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 \u2014 [BOUNTY][Docs] Arabic (ar) README (",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552",
       "created_at": "2026-12-23T20:49:07Z"
-    },
-    {
-      "id": 7227800484,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2593 \u2014 [BOUNTY][Docs] Arabic (ar) README (RE",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4551",
-      "created_at": "2026-12-23T20:49:06Z"
-    },
-    {
-      "id": 7227800303,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2591 \u2014 [BOUNTY][Docs] \u65e5\u672c\u8a9e\u7ffb\u8a33 docs/mcp-server.",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4550",
-      "created_at": "2026-12-23T20:49:06Z"
-    },
-    {
-      "id": 7227799898,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1741 \u2014 [BOUNTY][Docs] Indonesian (id) Custom AI API g",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4548",
-      "created_at": "2026-12-23T20:49:05Z"
-    },
-    {
-      "id": 7227800130,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-prototype#45 \u2014 [BOUNTY][Docs] \u65e5\u672c\u8a9e",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4549",
-      "created_at": "2026-12-23T20:49:05Z"
-    },
-    {
-      "id": 7227799541,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1738 \u2014 [BOUNTY][Docs] Arabic (ar) FAQ + Getting Start",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4546",
-      "created_at": "2026-12-23T20:49:04Z"
-    },
-    {
-      "id": 7227799708,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1739 \u2014 [BOUNTY][Docs] Korean (ko) FAQ guide (docs/gui",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4547",
-      "created_at": "2026-12-23T20:49:04Z"
     }
   ]
 }

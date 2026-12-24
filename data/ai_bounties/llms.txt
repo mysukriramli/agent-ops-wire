@@ -1,6 +1,12 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **Ikalus1988/MisakaNet**: [[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）](https://github.com/Ikalus1988/MisakaNet/issues/6972) (Opened: 2026-12-24T12:24:34Z)
+- **Ikalus1988/MisakaNet**: [[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Ikalus1988/MisakaNet/issues/6971) (Opened: 2026-12-24T12:24:32Z)
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558) (Opened: 2026-12-24T07:19:05Z)
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559) (Opened: 2026-12-24T07:19:05Z)
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556) (Opened: 2026-12-24T07:19:04Z)
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557) (Opened: 2026-12-24T07:19:04Z)
 - **Solizardking/crust-svm**: [[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/7) (Opened: 2026-12-24T03:06:46Z)
 - **Solizardking/crust-svm**: [[Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/6) (Opened: 2026-12-24T03:06:44Z)
 - **Solizardking/crust-svm**: [[Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/5) (Opened: 2026-12-24T03:06:43Z)
@@ -25,9 +31,3 @@
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554) (Opened: 2026-12-23T20:49:08Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1743 — [BOUNTY][Docs] Italian (it) Getting Started + ](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4553) (Opened: 2026-12-23T20:49:08Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 — [BOUNTY][Docs] Arabic (ar) README (](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552) (Opened: 2026-12-23T20:49:07Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2593 — [BOUNTY][Docs] Arabic (ar) README (RE](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4551) (Opened: 2026-12-23T20:49:06Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2591 — [BOUNTY][Docs] 日本語翻訳 docs/mcp-server.](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4550) (Opened: 2026-12-23T20:49:06Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1741 — [BOUNTY][Docs] Indonesian (id) Custom AI API g](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4548) (Opened: 2026-12-23T20:49:05Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-prototype#45 — [BOUNTY][Docs] 日本語](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4549) (Opened: 2026-12-23T20:49:05Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1738 — [BOUNTY][Docs] Arabic (ar) FAQ + Getting Start](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4546) (Opened: 2026-12-23T20:49:04Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1739 — [BOUNTY][Docs] Korean (ko) FAQ guide (docs/gui](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4547) (Opened: 2026-12-23T20:49:04Z)
