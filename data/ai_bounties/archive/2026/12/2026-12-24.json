@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-24T05:12:11.215057+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 7235226394,
+      "repository": "Solizardking/crust-svm",
+      "title": "[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/7",
+      "created_at": "2026-12-24T03:06:46Z"
+    },
+    {
+      "id": 7235225982,
+      "repository": "Solizardking/crust-svm",
+      "title": "[Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/6",
+      "created_at": "2026-12-24T03:06:44Z"
+    },
+    {
+      "id": 7235225655,
+      "repository": "Solizardking/crust-svm",
+      "title": "[Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/5",
+      "created_at": "2026-12-24T03:06:43Z"
+    },
+    {
+      "id": 7235225241,
+      "repository": "Solizardking/crust-svm",
+      "title": "[Bounty][Round 2] TCB audit of CrustSVM/Core.lean & CrustSVM/Frontend/Elab.lean (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/4",
+      "created_at": "2026-12-24T03:06:42Z"
+    },
+    {
+      "id": 7235224843,
+      "repository": "Solizardking/crust-svm",
+      "title": "[Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/3",
+      "created_at": "2026-12-24T03:06:41Z"
+    },
+    {
+      "id": 7232985924,
+      "repository": "Directcode2/floky-board",
+      "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
+      "url": "https://github.com/Directcode2/floky-board/issues/117",
+      "created_at": "2026-12-24T01:04:32Z"
+    },
+    {
+      "id": 7232985286,
+      "repository": "Directcode2/floky-board",
+      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/Directcode2/floky-board/issues/116",
+      "created_at": "2026-12-24T01:04:30Z"
+    },
+    {
+      "id": 7232918334,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/142",
+      "created_at": "2026-12-24T01:00:53Z"
+    },
+    {
+      "id": 7232917962,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/141",
+      "created_at": "2026-12-24T01:00:52Z"
+    },
+    {
+      "id": 7231256123,
+      "repository": "riverside-pirates/shipyard",
+      "title": "List the skills guides in the Shipyard README",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/23",
+      "created_at": "2026-12-23T23:32:45Z"
+    },
+    {
+      "id": 7231255632,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Add one problem you hit to Troubleshooting",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/22",
+      "created_at": "2026-12-23T23:32:44Z"
+    },
+    {
+      "id": 7231255285,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Add a \"Spot a mistake?\" line to the guides README",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/21",
+      "created_at": "2026-12-23T23:32:43Z"
+    },
+    {
+      "id": 7231254850,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Make each Python Tutor link say which day it is",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/20",
+      "created_at": "2026-12-23T23:32:41Z"
+    },
+    {
+      "id": 7231254477,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Say what \"the order\" means in Troubleshooting",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/19",
+      "created_at": "2026-12-23T23:32:40Z"
+    },
+    {
+      "id": 7231254122,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Add \"fork\" and \"issue\" to the glossary",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/18",
+      "created_at": "2026-12-23T23:32:39Z"
+    },
+    {
+      "id": 7231253544,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Add \"scorecard\" to the glossary",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/17",
+      "created_at": "2026-12-23T23:32:37Z"
+    },
+    {
+      "id": 7231253101,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Add \"tuple\" to the glossary",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/16",
+      "created_at": "2026-12-23T23:32:36Z"
+    },
+    {
+      "id": 7231252666,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Use the teacher's full name in the glossary",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/15",
+      "created_at": "2026-12-23T23:32:35Z"
+    },
+    {
+      "id": 7230793170,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Use the teacher's full name in the guides README",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/14",
+      "created_at": "2026-12-23T23:09:19Z"
+    },
+    {
+      "id": 7228986048,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1406",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1485",
+      "created_at": "2026-12-23T21:43:27Z"
+    },
+    {
+      "id": 7227801457,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 \u2014 [Bounty] Bounty P1 (25 ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
+      "created_at": "2026-12-23T20:49:09Z"
+    },
+    {
+      "id": 7227801224,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $75] akash-network/website#1498 \u2014 [BOUNTY][Docs] Arabic (ar) deployment ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554",
+      "created_at": "2026-12-23T20:49:08Z"
+    },
+    {
+      "id": 7227800949,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1743 \u2014 [BOUNTY][Docs] Italian (it) Getting Started + ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4553",
+      "created_at": "2026-12-23T20:49:08Z"
+    },
+    {
+      "id": 7227800727,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 \u2014 [BOUNTY][Docs] Arabic (ar) README (",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552",
+      "created_at": "2026-12-23T20:49:07Z"
+    },
+    {
+      "id": 7227800484,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2593 \u2014 [BOUNTY][Docs] Arabic (ar) README (RE",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4551",
+      "created_at": "2026-12-23T20:49:06Z"
+    },
+    {
+      "id": 7227800303,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] AI-WorkDeck/aiworkdeck#2591 \u2014 [BOUNTY][Docs] \u65e5\u672c\u8a9e\u7ffb\u8a33 docs/mcp-server.",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4550",
+      "created_at": "2026-12-23T20:49:06Z"
+    },
+    {
+      "id": 7227799898,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1741 \u2014 [BOUNTY][Docs] Indonesian (id) Custom AI API g",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4548",
+      "created_at": "2026-12-23T20:49:05Z"
+    },
+    {
+      "id": 7227800130,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-prototype#45 \u2014 [BOUNTY][Docs] \u65e5\u672c\u8a9e",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4549",
+      "created_at": "2026-12-23T20:49:05Z"
+    },
+    {
+      "id": 7227799541,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1738 \u2014 [BOUNTY][Docs] Arabic (ar) FAQ + Getting Start",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4546",
+      "created_at": "2026-12-23T20:49:04Z"
+    },
+    {
+      "id": 7227799708,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1739 \u2014 [BOUNTY][Docs] Korean (ko) FAQ guide (docs/gui",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4547",
+      "created_at": "2026-12-23T20:49:04Z"
+    }
+  ]
+}
