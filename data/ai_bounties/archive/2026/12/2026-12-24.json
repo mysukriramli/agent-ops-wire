@@ -1,11 +1,81 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-24T13:24:48.451741+00:00",
+    "generated_at": "2026-12-24T22:33:37.693914+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7255065121,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-24T20:09",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1498",
+      "created_at": "2026-12-24T20:09:51Z"
+    },
+    {
+      "id": 7253849113,
+      "repository": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 \u2014 [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with \"invali",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/115",
+      "created_at": "2026-12-24T19:01:26Z"
+    },
+    {
+      "id": 7253440193,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-24T18:39",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1497",
+      "created_at": "2026-12-24T18:39:06Z"
+    },
+    {
+      "id": 7250258215,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Recover a multi-query ledger read after disconnection - Ogmios",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/35",
+      "created_at": "2026-12-24T15:57:52Z"
+    },
+    {
+      "id": 7250256475,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Rebuild affected payments when a parent transaction changes - Evolution SDK",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/34",
+      "created_at": "2026-12-24T15:57:47Z"
+    },
+    {
+      "id": 7250251853,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Run an external blueprint in the Scalus emulator - Scalus",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/33",
+      "created_at": "2026-12-24T15:57:35Z"
+    },
+    {
+      "id": 7250250063,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Compare validator releases against saved spends - OpShin",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/32",
+      "created_at": "2026-12-24T15:57:30Z"
+    },
+    {
+      "id": 7250248362,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Preview effective listeners and detect deployment conflicts - Dolos",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/31",
+      "created_at": "2026-12-24T15:57:25Z"
+    },
+    {
+      "id": 7250239246,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Preview sponsorship changes before signing - UTxOS",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/30",
+      "created_at": "2026-12-24T15:57:00Z"
+    },
+    {
+      "id": 7248301779,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-24T14:24",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1496",
+      "created_at": "2026-12-24T14:24:46Z"
+    },
     {
       "id": 7245788354,
       "repository": "Ikalus1988/MisakaNet",
@@ -68,13 +138,6 @@
       "title": "[Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)",
       "url": "https://github.com/Solizardking/crust-svm/issues/5",
       "created_at": "2026-12-24T03:06:43Z"
-    },
-    {
-      "id": 7235225241,
-      "repository": "Solizardking/crust-svm",
-      "title": "[Bounty][Round 2] TCB audit of CrustSVM/Core.lean & CrustSVM/Frontend/Elab.lean (0.25 SOL)",
-      "url": "https://github.com/Solizardking/crust-svm/issues/4",
-      "created_at": "2026-12-24T03:06:42Z"
     },
     {
       "id": 7235224843,
@@ -152,69 +215,6 @@
       "title": "Add \"fork\" and \"issue\" to the glossary",
       "url": "https://github.com/riverside-pirates/shipyard/issues/18",
       "created_at": "2026-12-23T23:32:39Z"
-    },
-    {
-      "id": 7231253544,
-      "repository": "riverside-pirates/shipyard",
-      "title": "Add \"scorecard\" to the glossary",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/17",
-      "created_at": "2026-12-23T23:32:37Z"
-    },
-    {
-      "id": 7231253101,
-      "repository": "riverside-pirates/shipyard",
-      "title": "Add \"tuple\" to the glossary",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/16",
-      "created_at": "2026-12-23T23:32:36Z"
-    },
-    {
-      "id": 7231252666,
-      "repository": "riverside-pirates/shipyard",
-      "title": "Use the teacher's full name in the glossary",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/15",
-      "created_at": "2026-12-23T23:32:35Z"
-    },
-    {
-      "id": 7230793170,
-      "repository": "riverside-pirates/shipyard",
-      "title": "Use the teacher's full name in the guides README",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/14",
-      "created_at": "2026-12-23T23:09:19Z"
-    },
-    {
-      "id": 7228986048,
-      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1406",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1485",
-      "created_at": "2026-12-23T21:43:27Z"
-    },
-    {
-      "id": 7227801457,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 \u2014 [Bounty] Bounty P1 (25 ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4555",
-      "created_at": "2026-12-23T20:49:09Z"
-    },
-    {
-      "id": 7227801224,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $75] akash-network/website#1498 \u2014 [BOUNTY][Docs] Arabic (ar) deployment ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4554",
-      "created_at": "2026-12-23T20:49:08Z"
-    },
-    {
-      "id": 7227800949,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1743 \u2014 [BOUNTY][Docs] Italian (it) Getting Started + ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4553",
-      "created_at": "2026-12-23T20:49:08Z"
-    },
-    {
-      "id": 7227800727,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#62 \u2014 [BOUNTY][Docs] Arabic (ar) README (",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4552",
-      "created_at": "2026-12-23T20:49:07Z"
     }
   ]
 }
