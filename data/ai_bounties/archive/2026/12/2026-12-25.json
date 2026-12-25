@@ -1,11 +1,53 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-25T13:13:05.984934+00:00",
+    "generated_at": "2026-12-25T22:32:33.180596+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7278435701,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $100] fastify/fastify#7475 \u2014 [Docs + bounty request] Getting-Started: document pnpm/bun install alongside npm",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/121",
+      "created_at": "2026-12-25T21:16:35Z"
+    },
+    {
+      "id": 7277822536,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 \u2014 [BOUNTY][Example] Python LangGraph buyer-agent quickstart with offline mock 402 ",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/119",
+      "created_at": "2026-12-25T20:32:36Z"
+    },
+    {
+      "id": 7273968443,
+      "repository": "INDIGOAZUL/la-tanda-web",
+      "title": "[BUG] Settings tabs overlap on phones (configuracion.html)",
+      "url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/445",
+      "created_at": "2026-12-25T16:04:00Z"
+    },
+    {
+      "id": 7272253861,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-25T14:11",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1505",
+      "created_at": "2026-12-25T14:11:26Z"
+    },
+    {
+      "id": 7271672533,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-25T13:32",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1504",
+      "created_at": "2026-12-25T13:32:37Z"
+    },
+    {
+      "id": 7271667264,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-25T13:32",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1503",
+      "created_at": "2026-12-25T13:32:18Z"
+    },
     {
       "id": 7265596520,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
@@ -173,48 +215,6 @@
       "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprob",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556",
       "created_at": "2026-12-24T07:19:04Z"
-    },
-    {
-      "id": 7239657008,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557",
-      "created_at": "2026-12-24T07:19:04Z"
-    },
-    {
-      "id": 7235226394,
-      "repository": "Solizardking/crust-svm",
-      "title": "[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)",
-      "url": "https://github.com/Solizardking/crust-svm/issues/7",
-      "created_at": "2026-12-24T03:06:46Z"
-    },
-    {
-      "id": 7235225982,
-      "repository": "Solizardking/crust-svm",
-      "title": "[Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 SOL)",
-      "url": "https://github.com/Solizardking/crust-svm/issues/6",
-      "created_at": "2026-12-24T03:06:44Z"
-    },
-    {
-      "id": 7235225655,
-      "repository": "Solizardking/crust-svm",
-      "title": "[Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)",
-      "url": "https://github.com/Solizardking/crust-svm/issues/5",
-      "created_at": "2026-12-24T03:06:43Z"
-    },
-    {
-      "id": 7235224843,
-      "repository": "Solizardking/crust-svm",
-      "title": "[Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL)",
-      "url": "https://github.com/Solizardking/crust-svm/issues/3",
-      "created_at": "2026-12-24T03:06:41Z"
-    },
-    {
-      "id": 7232985924,
-      "repository": "Directcode2/floky-board",
-      "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
-      "url": "https://github.com/Directcode2/floky-board/issues/117",
-      "created_at": "2026-12-24T01:04:32Z"
     }
   ]
 }

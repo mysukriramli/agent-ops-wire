@@ -1,6 +1,12 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **Bx1-dev/bounty-board**: [[BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: document pnpm/bun install alongside npm](https://github.com/Bx1-dev/bounty-board/issues/121) (Opened: 2026-12-25T21:16:35Z)
+- **Bx1-dev/bounty-board**: [[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] Python LangGraph buyer-agent quickstart with offline mock 402 ](https://github.com/Bx1-dev/bounty-board/issues/119) (Opened: 2026-12-25T20:32:36Z)
+- **INDIGOAZUL/la-tanda-web**: [[BUG] Settings tabs overlap on phones (configuracion.html)](https://github.com/INDIGOAZUL/la-tanda-web/issues/445) (Opened: 2026-12-25T16:04:00Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-25T14:11](https://github.com/relayhop/sn-monetization-runtime/issues/1505) (Opened: 2026-12-25T14:11:26Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-25T13:32](https://github.com/relayhop/sn-monetization-runtime/issues/1504) (Opened: 2026-12-25T13:32:37Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-25T13:32](https://github.com/relayhop/sn-monetization-runtime/issues/1503) (Opened: 2026-12-25T13:32:18Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563) (Opened: 2026-12-25T07:04:14Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562) (Opened: 2026-12-25T07:04:13Z)
 - **Bx1-dev/bounty-board**: [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Bx1-dev/bounty-board/issues/118) (Opened: 2026-12-25T07:03:19Z)
@@ -25,9 +31,3 @@
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558) (Opened: 2026-12-24T07:19:05Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559) (Opened: 2026-12-24T07:19:05Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556) (Opened: 2026-12-24T07:19:04Z)
-- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557) (Opened: 2026-12-24T07:19:04Z)
-- **Solizardking/crust-svm**: [[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/7) (Opened: 2026-12-24T03:06:46Z)
-- **Solizardking/crust-svm**: [[Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/6) (Opened: 2026-12-24T03:06:44Z)
-- **Solizardking/crust-svm**: [[Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/5) (Opened: 2026-12-24T03:06:43Z)
-- **Solizardking/crust-svm**: [[Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/3) (Opened: 2026-12-24T03:06:41Z)
-- **Directcode2/floky-board**: [[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/Directcode2/floky-board/issues/117) (Opened: 2026-12-24T01:04:32Z)
