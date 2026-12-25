@@ -1,6 +1,12 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563) (Opened: 2026-12-25T07:04:14Z)
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562) (Opened: 2026-12-25T07:04:13Z)
+- **Bx1-dev/bounty-board**: [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Bx1-dev/bounty-board/issues/118) (Opened: 2026-12-25T07:03:19Z)
+- **Bx1-dev/bounty-board**: [[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Bx1-dev/bounty-board/issues/117) (Opened: 2026-12-25T07:03:17Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-25T06:23](https://github.com/relayhop/sn-monetization-runtime/issues/1502) (Opened: 2026-12-25T06:23:29Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-25T05:46](https://github.com/relayhop/sn-monetization-runtime/issues/1501) (Opened: 2026-12-25T05:46:02Z)
 - **alfrexo95/bounty-bot**: [🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [](https://github.com/alfrexo95/bounty-bot/issues/144) (Opened: 2026-12-25T00:58:23Z)
 - **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561) (Opened: 2026-12-25T00:42:58Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-25T00:16](https://github.com/relayhop/sn-monetization-runtime/issues/1500) (Opened: 2026-12-25T00:16:23Z)
@@ -25,9 +31,3 @@
 - **Solizardking/crust-svm**: [[Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/5) (Opened: 2026-12-24T03:06:43Z)
 - **Solizardking/crust-svm**: [[Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/3) (Opened: 2026-12-24T03:06:41Z)
 - **Directcode2/floky-board**: [[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/Directcode2/floky-board/issues/117) (Opened: 2026-12-24T01:04:32Z)
-- **Directcode2/floky-board**: [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Directcode2/floky-board/issues/116) (Opened: 2026-12-24T01:04:30Z)
-- **alfrexo95/bounty-bot**: [🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/alfrexo95/bounty-bot/issues/142) (Opened: 2026-12-24T01:00:53Z)
-- **alfrexo95/bounty-bot**: [🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/alfrexo95/bounty-bot/issues/141) (Opened: 2026-12-24T01:00:52Z)
-- **riverside-pirates/shipyard**: [List the skills guides in the Shipyard README](https://github.com/riverside-pirates/shipyard/issues/23) (Opened: 2026-12-23T23:32:45Z)
-- **riverside-pirates/shipyard**: [Add one problem you hit to Troubleshooting](https://github.com/riverside-pirates/shipyard/issues/22) (Opened: 2026-12-23T23:32:44Z)
-- **riverside-pirates/shipyard**: [Add a "Spot a mistake?" line to the guides README](https://github.com/riverside-pirates/shipyard/issues/21) (Opened: 2026-12-23T23:32:43Z)

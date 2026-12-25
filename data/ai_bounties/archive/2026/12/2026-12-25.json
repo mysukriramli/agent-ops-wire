@@ -1,11 +1,53 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-25T04:57:02.889350+00:00",
+    "generated_at": "2026-12-25T13:13:05.984934+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7265596520,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 \u2014 [Bounty] \ud83e\ude99 [Web3] [BOUNT",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563",
+      "created_at": "2026-12-25T07:04:14Z"
+    },
+    {
+      "id": 7265596386,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562",
+      "created_at": "2026-12-25T07:04:13Z"
+    },
+    {
+      "id": 7265579204,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/118",
+      "created_at": "2026-12-25T07:03:19Z"
+    },
+    {
+      "id": 7265578563,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 \u2014 [Bounty] \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/117",
+      "created_at": "2026-12-25T07:03:17Z"
+    },
+    {
+      "id": 7264911100,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-25T06:23",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1502",
+      "created_at": "2026-12-25T06:23:29Z"
+    },
+    {
+      "id": 7264333454,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-25T05:46",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1501",
+      "created_at": "2026-12-25T05:46:02Z"
+    },
     {
       "id": 7259862668,
       "repository": "alfrexo95/bounty-bot",
@@ -173,48 +215,6 @@
       "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
       "url": "https://github.com/Directcode2/floky-board/issues/117",
       "created_at": "2026-12-24T01:04:32Z"
-    },
-    {
-      "id": 7232985286,
-      "repository": "Directcode2/floky-board",
-      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/Directcode2/floky-board/issues/116",
-      "created_at": "2026-12-24T01:04:30Z"
-    },
-    {
-      "id": 7232918334,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/142",
-      "created_at": "2026-12-24T01:00:53Z"
-    },
-    {
-      "id": 7232917962,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/141",
-      "created_at": "2026-12-24T01:00:52Z"
-    },
-    {
-      "id": 7231256123,
-      "repository": "riverside-pirates/shipyard",
-      "title": "List the skills guides in the Shipyard README",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/23",
-      "created_at": "2026-12-23T23:32:45Z"
-    },
-    {
-      "id": 7231255632,
-      "repository": "riverside-pirates/shipyard",
-      "title": "Add one problem you hit to Troubleshooting",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/22",
-      "created_at": "2026-12-23T23:32:44Z"
-    },
-    {
-      "id": 7231255285,
-      "repository": "riverside-pirates/shipyard",
-      "title": "Add a \"Spot a mistake?\" line to the guides README",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/21",
-      "created_at": "2026-12-23T23:32:43Z"
     }
   ]
 }
