@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-25T04:57:02.889350+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 7259862668,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 \u2014 [",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/144",
+      "created_at": "2026-12-25T00:58:23Z"
+    },
+    {
+      "id": 7259613163,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 \u2014 Claim: crear 3 ejemplos de HyperCode (bo",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561",
+      "created_at": "2026-12-25T00:42:58Z"
+    },
+    {
+      "id": 7259155868,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-25T00:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1500",
+      "created_at": "2026-12-25T00:16:23Z"
+    },
+    {
+      "id": 7258343819,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-24T23:25",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1499",
+      "created_at": "2026-12-24T23:25:18Z"
+    },
+    {
+      "id": 7255065121,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-24T20:09",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1498",
+      "created_at": "2026-12-24T20:09:51Z"
+    },
+    {
+      "id": 7253440193,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-24T18:39",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1497",
+      "created_at": "2026-12-24T18:39:06Z"
+    },
+    {
+      "id": 7250258215,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Recover a multi-query ledger read after disconnection - Ogmios",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/35",
+      "created_at": "2026-12-24T15:57:52Z"
+    },
+    {
+      "id": 7250256475,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Rebuild affected payments when a parent transaction changes - Evolution SDK",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/34",
+      "created_at": "2026-12-24T15:57:47Z"
+    },
+    {
+      "id": 7250251853,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Run an external blueprint in the Scalus emulator - Scalus",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/33",
+      "created_at": "2026-12-24T15:57:35Z"
+    },
+    {
+      "id": 7250250063,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Compare validator releases against saved spends - OpShin",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/32",
+      "created_at": "2026-12-24T15:57:30Z"
+    },
+    {
+      "id": 7250248362,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Preview effective listeners and detect deployment conflicts - Dolos",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/31",
+      "created_at": "2026-12-24T15:57:25Z"
+    },
+    {
+      "id": 7250239246,
+      "repository": "alwaystrueio/devx-bounties",
+      "title": "[Bounty] Preview sponsorship changes before signing - UTxOS",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/30",
+      "created_at": "2026-12-24T15:57:00Z"
+    },
+    {
+      "id": 7248301779,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-24T14:24",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1496",
+      "created_at": "2026-12-24T14:24:46Z"
+    },
+    {
+      "id": 7245788354,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Standing][Good first issue][$0] \u63a5\u5165\u6587\u6863\u6838\u9a8c\uff1a\u8865\u9f50 8 \u4e2a docs:null \u5ba2\u6237\u7aef /integrations/ \u9875\uff08\u5b98\u65b9\u6587\u6863\u53d6\u8bc1 \u00b7 \u957f\u671f\u5f00\u653e\uff09",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6972",
+      "created_at": "2026-12-24T12:24:34Z"
+    },
+    {
+      "id": 7245787394,
+      "repository": "Ikalus1988/MisakaNet",
+      "title": "[Standing][Good first issue][$0] \u516c\u5f00\u5931\u8d25\u91c7\u96c6\uff1a\u628a\u516c\u5f00 issue \u91cc\u7684\u771f\u5b9e\u6545\u969c\u53d8\u6210\u53ef\u6838\u9a8c lesson\uff08\u957f\u671f\u5f00\u653e \u00b7 \u4e0d\u5173\u95ed\uff09",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
+      "created_at": "2026-12-24T12:24:32Z"
+    },
+    {
+      "id": 7239657129,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558",
+      "created_at": "2026-12-24T07:19:05Z"
+    },
+    {
+      "id": 7239657341,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559",
+      "created_at": "2026-12-24T07:19:05Z"
+    },
+    {
+      "id": 7239656855,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprob",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556",
+      "created_at": "2026-12-24T07:19:04Z"
+    },
+    {
+      "id": 7239657008,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557",
+      "created_at": "2026-12-24T07:19:04Z"
+    },
+    {
+      "id": 7235226394,
+      "repository": "Solizardking/crust-svm",
+      "title": "[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/7",
+      "created_at": "2026-12-24T03:06:46Z"
+    },
+    {
+      "id": 7235225982,
+      "repository": "Solizardking/crust-svm",
+      "title": "[Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/6",
+      "created_at": "2026-12-24T03:06:44Z"
+    },
+    {
+      "id": 7235225655,
+      "repository": "Solizardking/crust-svm",
+      "title": "[Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/5",
+      "created_at": "2026-12-24T03:06:43Z"
+    },
+    {
+      "id": 7235224843,
+      "repository": "Solizardking/crust-svm",
+      "title": "[Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL)",
+      "url": "https://github.com/Solizardking/crust-svm/issues/3",
+      "created_at": "2026-12-24T03:06:41Z"
+    },
+    {
+      "id": 7232985924,
+      "repository": "Directcode2/floky-board",
+      "title": "[BOUNTY $50] alfrexo95/bounty-bot#141 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
+      "url": "https://github.com/Directcode2/floky-board/issues/117",
+      "created_at": "2026-12-24T01:04:32Z"
+    },
+    {
+      "id": 7232985286,
+      "repository": "Directcode2/floky-board",
+      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/Directcode2/floky-board/issues/116",
+      "created_at": "2026-12-24T01:04:30Z"
+    },
+    {
+      "id": 7232918334,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/142",
+      "created_at": "2026-12-24T01:00:53Z"
+    },
+    {
+      "id": 7232917962,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/141",
+      "created_at": "2026-12-24T01:00:52Z"
+    },
+    {
+      "id": 7231256123,
+      "repository": "riverside-pirates/shipyard",
+      "title": "List the skills guides in the Shipyard README",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/23",
+      "created_at": "2026-12-23T23:32:45Z"
+    },
+    {
+      "id": 7231255632,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Add one problem you hit to Troubleshooting",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/22",
+      "created_at": "2026-12-23T23:32:44Z"
+    },
+    {
+      "id": 7231255285,
+      "repository": "riverside-pirates/shipyard",
+      "title": "Add a \"Spot a mistake?\" line to the guides README",
+      "url": "https://github.com/riverside-pirates/shipyard/issues/21",
+      "created_at": "2026-12-23T23:32:43Z"
+    }
+  ]
+}

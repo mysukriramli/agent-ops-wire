@@ -1,8 +1,11 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **alfrexo95/bounty-bot**: [🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [](https://github.com/alfrexo95/bounty-bot/issues/144) (Opened: 2026-12-25T00:58:23Z)
+- **zhangjiayang6835-cyber/bounty-plaza**: [[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561) (Opened: 2026-12-25T00:42:58Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-25T00:16](https://github.com/relayhop/sn-monetization-runtime/issues/1500) (Opened: 2026-12-25T00:16:23Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-24T23:25](https://github.com/relayhop/sn-monetization-runtime/issues/1499) (Opened: 2026-12-24T23:25:18Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-24T20:09](https://github.com/relayhop/sn-monetization-runtime/issues/1498) (Opened: 2026-12-24T20:09:51Z)
-- **digitopia376-sketch/bounty-board**: [[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with "invali](https://github.com/digitopia376-sketch/bounty-board/issues/115) (Opened: 2026-12-24T19:01:26Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-24T18:39](https://github.com/relayhop/sn-monetization-runtime/issues/1497) (Opened: 2026-12-24T18:39:06Z)
 - **alwaystrueio/devx-bounties**: [[Bounty] Recover a multi-query ledger read after disconnection - Ogmios](https://github.com/alwaystrueio/devx-bounties/issues/35) (Opened: 2026-12-24T15:57:52Z)
 - **alwaystrueio/devx-bounties**: [[Bounty] Rebuild affected payments when a parent transaction changes - Evolution SDK](https://github.com/alwaystrueio/devx-bounties/issues/34) (Opened: 2026-12-24T15:57:47Z)
@@ -28,6 +31,3 @@
 - **riverside-pirates/shipyard**: [List the skills guides in the Shipyard README](https://github.com/riverside-pirates/shipyard/issues/23) (Opened: 2026-12-23T23:32:45Z)
 - **riverside-pirates/shipyard**: [Add one problem you hit to Troubleshooting](https://github.com/riverside-pirates/shipyard/issues/22) (Opened: 2026-12-23T23:32:44Z)
 - **riverside-pirates/shipyard**: [Add a "Spot a mistake?" line to the guides README](https://github.com/riverside-pirates/shipyard/issues/21) (Opened: 2026-12-23T23:32:43Z)
-- **riverside-pirates/shipyard**: [Make each Python Tutor link say which day it is](https://github.com/riverside-pirates/shipyard/issues/20) (Opened: 2026-12-23T23:32:41Z)
-- **riverside-pirates/shipyard**: [Say what "the order" means in Troubleshooting](https://github.com/riverside-pirates/shipyard/issues/19) (Opened: 2026-12-23T23:32:40Z)
-- **riverside-pirates/shipyard**: [Add "fork" and "issue" to the glossary](https://github.com/riverside-pirates/shipyard/issues/18) (Opened: 2026-12-23T23:32:39Z)

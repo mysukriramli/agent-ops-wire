@@ -1,24 +1,45 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-24T22:33:37.693914+00:00",
+    "generated_at": "2026-12-25T04:57:02.889350+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7259862668,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 \u2014 [",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/144",
+      "created_at": "2026-12-25T00:58:23Z"
+    },
+    {
+      "id": 7259613163,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 \u2014 Claim: crear 3 ejemplos de HyperCode (bo",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561",
+      "created_at": "2026-12-25T00:42:58Z"
+    },
+    {
+      "id": 7259155868,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-25T00:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1500",
+      "created_at": "2026-12-25T00:16:23Z"
+    },
+    {
+      "id": 7258343819,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-24T23:25",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1499",
+      "created_at": "2026-12-24T23:25:18Z"
+    },
     {
       "id": 7255065121,
       "repository": "relayhop/sn-monetization-runtime",
       "title": "[radar] SN open bounty 2026-12-24T20:09",
       "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1498",
       "created_at": "2026-12-24T20:09:51Z"
-    },
-    {
-      "id": 7253849113,
-      "repository": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 \u2014 [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with \"invali",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/115",
-      "created_at": "2026-12-24T19:01:26Z"
     },
     {
       "id": 7253440193,
@@ -194,27 +215,6 @@
       "title": "Add a \"Spot a mistake?\" line to the guides README",
       "url": "https://github.com/riverside-pirates/shipyard/issues/21",
       "created_at": "2026-12-23T23:32:43Z"
-    },
-    {
-      "id": 7231254850,
-      "repository": "riverside-pirates/shipyard",
-      "title": "Make each Python Tutor link say which day it is",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/20",
-      "created_at": "2026-12-23T23:32:41Z"
-    },
-    {
-      "id": 7231254477,
-      "repository": "riverside-pirates/shipyard",
-      "title": "Say what \"the order\" means in Troubleshooting",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/19",
-      "created_at": "2026-12-23T23:32:40Z"
-    },
-    {
-      "id": 7231254122,
-      "repository": "riverside-pirates/shipyard",
-      "title": "Add \"fork\" and \"issue\" to the glossary",
-      "url": "https://github.com/riverside-pirates/shipyard/issues/18",
-      "created_at": "2026-12-23T23:32:39Z"
     }
   ]
 }
