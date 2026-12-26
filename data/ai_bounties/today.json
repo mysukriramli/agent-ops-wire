@@ -1,11 +1,81 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-25T22:32:33.180596+00:00",
+    "generated_at": "2026-12-26T04:55:04.268561+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7284229274,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2897 \u2014 [bounty] Eligibility check for a two-lane ferry loading Python port",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/132",
+      "created_at": "2026-12-26T04:42:32Z"
+    },
+    {
+      "id": 7284159422,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2896 \u2014 [bounty] Python port \u2014 cold-chain temperature excursion summary",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/131",
+      "created_at": "2026-12-26T04:36:43Z"
+    },
+    {
+      "id": 7282358223,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2884 \u2014 [bounty] Buishand range test \u2014 eligibility question before claiming",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/129",
+      "created_at": "2026-12-26T02:08:28Z"
+    },
+    {
+      "id": 7282216943,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $100] fastify/fastify#7476 \u2014 [Docs bounty request $100] Runnable validation + serialization example with inje",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/128",
+      "created_at": "2026-12-26T01:57:36Z"
+    },
+    {
+      "id": 7281790476,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2882 \u2014 [bounty] Python port \u2014 detect long floats across a weaving repeat",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/126",
+      "created_at": "2026-12-26T01:24:42Z"
+    },
+    {
+      "id": 7281411372,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2880 \u2014 [bounty] stdlib/time/tz.ltl tutorial \u2014 why Berlin sees 02:30 twice",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/124",
+      "created_at": "2026-12-26T00:56:49Z"
+    },
+    {
+      "id": 7280841265,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 \u2014 [BOUNTY][Example] ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4566",
+      "created_at": "2026-12-26T00:16:03Z"
+    },
+    {
+      "id": 7280840943,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2863 \u2014 [bounty] Python port of a thermal ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4564",
+      "created_at": "2026-12-26T00:16:02Z"
+    },
+    {
+      "id": 7280841083,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $100] fastify/fastify#7475 \u2014 [Docs + bounty request] Getting-Started: do",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4565",
+      "created_at": "2026-12-26T00:16:02Z"
+    },
+    {
+      "id": 7279552319,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2863 \u2014 [bounty] Python port of a thermal printer row cooldown simulator",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/123",
+      "created_at": "2026-12-25T22:39:09Z"
+    },
     {
       "id": 7278435701,
       "repository": "Bx1-dev/bounty-board",
@@ -145,76 +215,6 @@
       "title": "[Bounty] Rebuild affected payments when a parent transaction changes - Evolution SDK",
       "url": "https://github.com/alwaystrueio/devx-bounties/issues/34",
       "created_at": "2026-12-24T15:57:47Z"
-    },
-    {
-      "id": 7250251853,
-      "repository": "alwaystrueio/devx-bounties",
-      "title": "[Bounty] Run an external blueprint in the Scalus emulator - Scalus",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/33",
-      "created_at": "2026-12-24T15:57:35Z"
-    },
-    {
-      "id": 7250250063,
-      "repository": "alwaystrueio/devx-bounties",
-      "title": "[Bounty] Compare validator releases against saved spends - OpShin",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/32",
-      "created_at": "2026-12-24T15:57:30Z"
-    },
-    {
-      "id": 7250248362,
-      "repository": "alwaystrueio/devx-bounties",
-      "title": "[Bounty] Preview effective listeners and detect deployment conflicts - Dolos",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/31",
-      "created_at": "2026-12-24T15:57:25Z"
-    },
-    {
-      "id": 7250239246,
-      "repository": "alwaystrueio/devx-bounties",
-      "title": "[Bounty] Preview sponsorship changes before signing - UTxOS",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/30",
-      "created_at": "2026-12-24T15:57:00Z"
-    },
-    {
-      "id": 7248301779,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-24T14:24",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1496",
-      "created_at": "2026-12-24T14:24:46Z"
-    },
-    {
-      "id": 7245788354,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Standing][Good first issue][$0] \u63a5\u5165\u6587\u6863\u6838\u9a8c\uff1a\u8865\u9f50 8 \u4e2a docs:null \u5ba2\u6237\u7aef /integrations/ \u9875\uff08\u5b98\u65b9\u6587\u6863\u53d6\u8bc1 \u00b7 \u957f\u671f\u5f00\u653e\uff09",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6972",
-      "created_at": "2026-12-24T12:24:34Z"
-    },
-    {
-      "id": 7245787394,
-      "repository": "Ikalus1988/MisakaNet",
-      "title": "[Standing][Good first issue][$0] \u516c\u5f00\u5931\u8d25\u91c7\u96c6\uff1a\u628a\u516c\u5f00 issue \u91cc\u7684\u771f\u5b9e\u6545\u969c\u53d8\u6210\u53ef\u6838\u9a8c lesson\uff08\u957f\u671f\u5f00\u653e \u00b7 \u4e0d\u5173\u95ed\uff09",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
-      "created_at": "2026-12-24T12:24:32Z"
-    },
-    {
-      "id": 7239657129,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558",
-      "created_at": "2026-12-24T07:19:05Z"
-    },
-    {
-      "id": 7239657341,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 \u2014 [Bounty prop",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559",
-      "created_at": "2026-12-24T07:19:05Z"
-    },
-    {
-      "id": 7239656855,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] bondprobe/bondprob",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556",
-      "created_at": "2026-12-24T07:19:04Z"
     }
   ]
 }
