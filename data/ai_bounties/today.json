@@ -1,11 +1,137 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-26T04:55:04.268561+00:00",
+    "generated_at": "2026-12-26T12:35:18.730123+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7290146172,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2931 \u2014 [bounty] Is a Python port of a CNC backlash simulator eligible?",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/143",
+      "created_at": "2026-12-26T12:28:21Z"
+    },
+    {
+      "id": 7289171517,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $200] UniflexAI/tinynav#291 \u2014 Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/142",
+      "created_at": "2026-12-26T11:16:48Z"
+    },
+    {
+      "id": 7289171175,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $200] UniflexAI/tinynav#292 \u2014 [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/141",
+      "created_at": "2026-12-26T11:16:46Z"
+    },
+    {
+      "id": 7288880537,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $35] UniflexAI/tinynav#290 \u2014 Control bounty: should shifting waypoint timestamps preserve the sampled path?",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/140",
+      "created_at": "2026-12-26T10:55:00Z"
+    },
+    {
+      "id": 7286893726,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2914 \u2014 [bounty] Python port \u2014 thread left on sewing-machine bobbins",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/139",
+      "created_at": "2026-12-26T08:21:39Z"
+    },
+    {
+      "id": 7286624061,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2912 \u2014 [bounty] Python port \u2014 mixed-row pallet loading",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/138",
+      "created_at": "2026-12-26T07:59:55Z"
+    },
+    {
+      "id": 7286493237,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2910 \u2014 [bounty] Python port \u2014 batch photo print sizing and crop checks",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/137",
+      "created_at": "2026-12-26T07:49:05Z"
+    },
+    {
+      "id": 7285955458,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $50] firecrawl/firecrawl#6679 \u2014 [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/136",
+      "created_at": "2026-12-26T07:05:11Z"
+    },
+    {
+      "id": 7285364240,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2880 \u2014 [bounty] stdlib/time/tz.ltl tutori",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4574",
+      "created_at": "2026-12-26T06:16:59Z"
+    },
+    {
+      "id": 7285364154,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2882 \u2014 [bounty] Python port \u2014 detect long",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4573",
+      "created_at": "2026-12-26T06:16:59Z"
+    },
+    {
+      "id": 7285363939,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2884 \u2014 [bounty] Buishand range test \u2014 eli",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4571",
+      "created_at": "2026-12-26T06:16:58Z"
+    },
+    {
+      "id": 7285364055,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $100] fastify/fastify#7476 \u2014 [Docs bounty request $100] Runnable validat",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4572",
+      "created_at": "2026-12-26T06:16:58Z"
+    },
+    {
+      "id": 7285363753,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2897 \u2014 [bounty] Eligibility check for a t",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4569",
+      "created_at": "2026-12-26T06:16:57Z"
+    },
+    {
+      "id": 7285363848,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2896 \u2014 [bounty] Python port \u2014 cold-chain ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4570",
+      "created_at": "2026-12-26T06:16:57Z"
+    },
+    {
+      "id": 7285363536,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2905 \u2014 [bounty] Is the $25 Python port op",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4567",
+      "created_at": "2026-12-26T06:16:56Z"
+    },
+    {
+      "id": 7285363645,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2901 \u2014 [bounty] Python port \u2014 Kubernetes ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4568",
+      "created_at": "2026-12-26T06:16:56Z"
+    },
+    {
+      "id": 7285215312,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2905 \u2014 [bounty] Is the $25 Python port open for weighted interval scheduling with a job",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/135",
+      "created_at": "2026-12-26T06:04:52Z"
+    },
+    {
+      "id": 7284953731,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2901 \u2014 [bounty] Python port \u2014 Kubernetes quota drift summary",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/134",
+      "created_at": "2026-12-26T05:43:05Z"
+    },
     {
       "id": 7284229274,
       "repository": "Bx1-dev/bounty-board",
@@ -26,13 +152,6 @@
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2884 \u2014 [bounty] Buishand range test \u2014 eligibility question before claiming",
       "url": "https://github.com/Bx1-dev/bounty-board/issues/129",
       "created_at": "2026-12-26T02:08:28Z"
-    },
-    {
-      "id": 7282216943,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $100] fastify/fastify#7476 \u2014 [Docs bounty request $100] Runnable validation + serialization example with inje",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/128",
-      "created_at": "2026-12-26T01:57:36Z"
     },
     {
       "id": 7281790476,
@@ -77,20 +196,6 @@
       "created_at": "2026-12-25T22:39:09Z"
     },
     {
-      "id": 7278435701,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $100] fastify/fastify#7475 \u2014 [Docs + bounty request] Getting-Started: document pnpm/bun install alongside npm",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/121",
-      "created_at": "2026-12-25T21:16:35Z"
-    },
-    {
-      "id": 7277822536,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 \u2014 [BOUNTY][Example] Python LangGraph buyer-agent quickstart with offline mock 402 ",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/119",
-      "created_at": "2026-12-25T20:32:36Z"
-    },
-    {
       "id": 7273968443,
       "repository": "INDIGOAZUL/la-tanda-web",
       "title": "[BUG] Settings tabs overlap on phones (configuracion.html)",
@@ -110,111 +215,6 @@
       "title": "[radar] SN open bounty 2026-12-25T13:32",
       "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1504",
       "created_at": "2026-12-25T13:32:37Z"
-    },
-    {
-      "id": 7271667264,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-25T13:32",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1503",
-      "created_at": "2026-12-25T13:32:18Z"
-    },
-    {
-      "id": 7265596520,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 \u2014 [Bounty] \ud83e\ude99 [Web3] [BOUNT",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563",
-      "created_at": "2026-12-25T07:04:14Z"
-    },
-    {
-      "id": 7265596386,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agent",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562",
-      "created_at": "2026-12-25T07:04:13Z"
-    },
-    {
-      "id": 7265579204,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 \u2014 \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/118",
-      "created_at": "2026-12-25T07:03:19Z"
-    },
-    {
-      "id": 7265578563,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 \u2014 [Bounty] \ud83e\ude99 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/117",
-      "created_at": "2026-12-25T07:03:17Z"
-    },
-    {
-      "id": 7264911100,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-25T06:23",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1502",
-      "created_at": "2026-12-25T06:23:29Z"
-    },
-    {
-      "id": 7264333454,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-25T05:46",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1501",
-      "created_at": "2026-12-25T05:46:02Z"
-    },
-    {
-      "id": 7259862668,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 \u2014 [",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/144",
-      "created_at": "2026-12-25T00:58:23Z"
-    },
-    {
-      "id": 7259613163,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 \u2014 Claim: crear 3 ejemplos de HyperCode (bo",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561",
-      "created_at": "2026-12-25T00:42:58Z"
-    },
-    {
-      "id": 7259155868,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-25T00:16",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1500",
-      "created_at": "2026-12-25T00:16:23Z"
-    },
-    {
-      "id": 7258343819,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-24T23:25",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1499",
-      "created_at": "2026-12-24T23:25:18Z"
-    },
-    {
-      "id": 7255065121,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-24T20:09",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1498",
-      "created_at": "2026-12-24T20:09:51Z"
-    },
-    {
-      "id": 7253440193,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-24T18:39",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1497",
-      "created_at": "2026-12-24T18:39:06Z"
-    },
-    {
-      "id": 7250258215,
-      "repository": "alwaystrueio/devx-bounties",
-      "title": "[Bounty] Recover a multi-query ledger read after disconnection - Ogmios",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/35",
-      "created_at": "2026-12-24T15:57:52Z"
-    },
-    {
-      "id": 7250256475,
-      "repository": "alwaystrueio/devx-bounties",
-      "title": "[Bounty] Rebuild affected payments when a parent transaction changes - Evolution SDK",
-      "url": "https://github.com/alwaystrueio/devx-bounties/issues/34",
-      "created_at": "2026-12-24T15:57:47Z"
     }
   ]
 }
