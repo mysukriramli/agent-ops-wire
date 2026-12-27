@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2026-12-27T04:43:03.069089+00:00",
+    "total_items": 30,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 7303053052,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-03: Raydium and Orca fa",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/151",
+      "created_at": "2026-12-27T03:29:22Z"
+    },
+    {
+      "id": 7303052877,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-04: LP accounting and r",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/150",
+      "created_at": "2026-12-27T03:29:21Z"
+    },
+    {
+      "id": 7303052711,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-05: Human-controlled De",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/149",
+      "created_at": "2026-12-27T03:29:20Z"
+    },
+    {
+      "id": 7303052348,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-07: reBase public evide",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/147",
+      "created_at": "2026-12-27T03:29:19Z"
+    },
+    {
+      "id": 7303052515,
+      "repository": "alfrexo95/bounty-bot",
+      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/148",
+      "created_at": "2026-12-27T03:29:19Z"
+    },
+    {
+      "id": 7302347987,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3037 \u2014 [bounty] Python port \u2014 raster coastline length by terrain class",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/155",
+      "created_at": "2026-12-27T02:29:17Z"
+    },
+    {
+      "id": 7301771677,
+      "repository": "Solizardking/Crust",
+      "title": "[Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/820",
+      "created_at": "2026-12-27T01:42:04Z"
+    },
+    {
+      "id": 7301621187,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3007 \u2014 [bounty] Python port \u2014 Cricket sco",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4595",
+      "created_at": "2026-12-27T01:30:20Z"
+    },
+    {
+      "id": 7301621063,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3009 \u2014 [Feature]: [bounty] Python port \u2014 ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4594",
+      "created_at": "2026-12-27T01:30:19Z"
+    },
+    {
+      "id": 7301620783,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $100] UniflexAI/tinynav#310 \u2014 MPC alternative for the control-node bount",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4592",
+      "created_at": "2026-12-27T01:30:18Z"
+    },
+    {
+      "id": 7301620907,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3016 \u2014 [bounty] Python port \u2014 Trading Ris",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4593",
+      "created_at": "2026-12-27T01:30:18Z"
+    },
+    {
+      "id": 7301261619,
+      "repository": "Solizardking/Crust",
+      "title": "[Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/816",
+      "created_at": "2026-12-27T01:03:24Z"
+    },
+    {
+      "id": 7301261429,
+      "repository": "Solizardking/Crust",
+      "title": "[Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/815",
+      "created_at": "2026-12-27T01:03:23Z"
+    },
+    {
+      "id": 7301261301,
+      "repository": "Solizardking/Crust",
+      "title": "[Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/814",
+      "created_at": "2026-12-27T01:03:23Z"
+    },
+    {
+      "id": 7301261088,
+      "repository": "Solizardking/Crust",
+      "title": "[Crust DeFAI bounty] DEFAI-03: Raydium and Orca farm discovery and provenance (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/813",
+      "created_at": "2026-12-27T01:03:22Z"
+    },
+    {
+      "id": 7301260883,
+      "repository": "Solizardking/Crust",
+      "title": "[Crust DeFAI bounty] DEFAI-02: Crust stake accounting and proof receipts (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/812",
+      "created_at": "2026-12-27T01:03:21Z"
+    },
+    {
+      "id": 7301260726,
+      "repository": "Solizardking/Crust",
+      "title": "[Crust DeFAI bounty] DEFAI-01: Native stake lifecycle interoperability (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/811",
+      "created_at": "2026-12-27T01:03:20Z"
+    },
+    {
+      "id": 7300999606,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $100] UniflexAI/tinynav#310 \u2014 MPC alternative for the control-node bounty: offline validation and eligibility",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/154",
+      "created_at": "2026-12-27T00:42:29Z"
+    },
+    {
+      "id": 7300203962,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3016 \u2014 [bounty] Python port \u2014 Trading Risk and Position Size Calculator",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/153",
+      "created_at": "2026-12-26T23:42:30Z"
+    },
+    {
+      "id": 7299097601,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3009 \u2014 [Feature]: [bounty] Python port \u2014 optimal resistor combination calculator",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/152",
+      "created_at": "2026-12-26T22:25:41Z"
+    },
+    {
+      "id": 7298930848,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3007 \u2014 [bounty] Python port \u2014 Cricket score and strike rotation calculator",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/151",
+      "created_at": "2026-12-26T22:14:40Z"
+    },
+    {
+      "id": 7298859121,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $100] UniflexAI/tinynav#304 \u2014 Control bounty: should a PID/MPC replay sc",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4591",
+      "created_at": "2026-12-26T22:09:31Z"
+    },
+    {
+      "id": 7298858999,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2998 \u2014 [bounty] stdlib.serialize tutorial",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4590",
+      "created_at": "2026-12-26T22:09:31Z"
+    },
+    {
+      "id": 7298858861,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] \ud83e\ude99 [Web3] [BOUNTY $20000] Solizardking/Crust#766 \u2014 [Imperial",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4589",
+      "created_at": "2026-12-26T22:09:30Z"
+    },
+    {
+      "id": 7298858588,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3003 \u2014 [bounty] Python port \u2014 ISBN-13/ISS",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4587",
+      "created_at": "2026-12-26T22:09:29Z"
+    },
+    {
+      "id": 7298858704,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 \u2014 \ud83e\ude99 [Web3] [BOUNTY $20000] Solizardking",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4588",
+      "created_at": "2026-12-26T22:09:29Z"
+    },
+    {
+      "id": 7298310930,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1407",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1490",
+      "created_at": "2026-12-26T21:30:48Z"
+    },
+    {
+      "id": 7298280589,
+      "repository": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1373",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1489",
+      "created_at": "2026-12-26T21:28:42Z"
+    },
+    {
+      "id": 7298235677,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3003 \u2014 [bounty] Python port \u2014 ISBN-13/ISSN check-digit validator with pinned vectors",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/150",
+      "created_at": "2026-12-26T21:25:33Z"
+    },
+    {
+      "id": 7298089256,
+      "repository": "Directcode2/floky-board",
+      "title": "[BOUNTY $20000] alfrexo95/bounty-bot#146 \u2014 \ud83e\ude99 [Web3] [BOUNTY $20000] Solizardking/Crust#766 \u2014 [Imperial",
+      "url": "https://github.com/Directcode2/floky-board/issues/119",
+      "created_at": "2026-12-26T21:15:18Z"
+    }
+  ]
+}
