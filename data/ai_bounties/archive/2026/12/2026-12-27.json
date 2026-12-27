@@ -1,24 +1,101 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-27T12:47:14.384006+00:00",
+    "generated_at": "2026-12-27T21:56:11.320324+00:00",
     "total_items": 30,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7316846201,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-27T20:34",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1508",
+      "created_at": "2026-12-27T20:34:13Z"
+    },
+    {
+      "id": 7315805348,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3154 \u2014 [bounty] qgram tutorial \u2014 when a p",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4611",
+      "created_at": "2026-12-27T19:23:04Z"
+    },
+    {
+      "id": 7315805474,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3151 \u2014 [bounty] Python port \u2014 wait times ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4612",
+      "created_at": "2026-12-27T19:23:04Z"
+    },
+    {
+      "id": 7314018317,
+      "repository": "Bx1-dev/bounty-board",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3154 \u2014 [bounty] qgram tutorial \u2014 when a perfect bigram score hides a different string",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/172",
+      "created_at": "2026-12-27T17:24:24Z"
+    },
+    {
+      "id": 7312735182,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-27T16:01",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1507",
+      "created_at": "2026-12-27T16:01:00Z"
+    },
+    {
+      "id": 7311679654,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3077 \u2014 [bounty] dict_encoding tutorial: w",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4610",
+      "created_at": "2026-12-27T14:51:27Z"
+    },
+    {
+      "id": 7311679511,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3082 \u2014 [bounty] Python port \u2014 whole-box r",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4609",
+      "created_at": "2026-12-27T14:51:26Z"
+    },
+    {
+      "id": 7311679362,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3093 \u2014 [bounty] Python port \u2014 cold-chain ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4608",
+      "created_at": "2026-12-27T14:51:25Z"
+    },
+    {
+      "id": 7311679225,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3096 \u2014 [Feature]: [bounty] Python port \u2014 ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4607",
+      "created_at": "2026-12-27T14:51:25Z"
+    },
+    {
+      "id": 7311679059,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3125 \u2014 [bounty] Python port \u2014 sprinkler c",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4606",
+      "created_at": "2026-12-27T14:51:24Z"
+    },
+    {
+      "id": 7311678926,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3128 \u2014 [bounty] Python port \u2014 rolling att",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4605",
+      "created_at": "2026-12-27T14:51:23Z"
+    },
+    {
+      "id": 7310072156,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-27T13:00",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1506",
+      "created_at": "2026-12-27T13:00:51Z"
+    },
     {
       "id": 7309542844,
       "repository": "Bx1-dev/bounty-board",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#3125 \u2014 [bounty] Python port \u2014 sprinkler coverage along a garden bed",
       "url": "https://github.com/Bx1-dev/bounty-board/issues/169",
       "created_at": "2026-12-27T12:22:17Z"
-    },
-    {
-      "id": 7307022941,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3082 \u2014 [bounty] Python port \u2014 whole-box replenishment with price and surplus tie-breaks",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/165",
-      "created_at": "2026-12-27T09:10:06Z"
     },
     {
       "id": 7306883468,
@@ -138,83 +215,6 @@
       "title": "[BOUNTY $250] laymanzzh/bounty-scout#1 \u2014 Bounty Scout \u7b80\u62a5 2026-12-27",
       "url": "https://github.com/Bx1-dev/bounty-board/issues/159",
       "created_at": "2026-12-27T05:30:24Z"
-    },
-    {
-      "id": 7304444118,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $250] laymanzzh/bounty-scout#2 \u2014 Bounty Scout \u7b80\u62a5 2026-12-27",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/158",
-      "created_at": "2026-12-27T05:30:22Z"
-    },
-    {
-      "id": 7304382649,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $250] bad-antics/lateralus-lang#3050 \u2014 [bounty] benchmark-ingest",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/157",
-      "created_at": "2026-12-27T05:24:49Z"
-    },
-    {
-      "id": 7304382370,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $150] bad-antics/lateralus-lang#3051 \u2014 [bounty] rosetta-20",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/156",
-      "created_at": "2026-12-27T05:24:47Z"
-    },
-    {
-      "id": 7303053052,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-03: Raydium and Orca fa",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/151",
-      "created_at": "2026-12-27T03:29:22Z"
-    },
-    {
-      "id": 7303052877,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-04: LP accounting and r",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/150",
-      "created_at": "2026-12-27T03:29:21Z"
-    },
-    {
-      "id": 7303052711,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-05: Human-controlled De",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/149",
-      "created_at": "2026-12-27T03:29:20Z"
-    },
-    {
-      "id": 7303052348,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-07: reBase public evide",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/147",
-      "created_at": "2026-12-27T03:29:19Z"
-    },
-    {
-      "id": 7303052515,
-      "repository": "alfrexo95/bounty-bot",
-      "title": "\ud83e\ude99 [Web3] [Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/148",
-      "created_at": "2026-12-27T03:29:19Z"
-    },
-    {
-      "id": 7302347987,
-      "repository": "Bx1-dev/bounty-board",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3037 \u2014 [bounty] Python port \u2014 raster coastline length by terrain class",
-      "url": "https://github.com/Bx1-dev/bounty-board/issues/155",
-      "created_at": "2026-12-27T02:29:17Z"
-    },
-    {
-      "id": 7301771677,
-      "repository": "Solizardking/Crust",
-      "title": "[Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 SOL)",
-      "url": "https://github.com/Solizardking/Crust/issues/820",
-      "created_at": "2026-12-27T01:42:04Z"
-    },
-    {
-      "id": 7301621187,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3007 \u2014 [bounty] Python port \u2014 Cricket sco",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4595",
-      "created_at": "2026-12-27T01:30:20Z"
     }
   ]
 }
