@@ -1,11 +1,25 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-29T01:32:40.960801+00:00",
-    "total_items": 16,
+    "generated_at": "2026-12-29T14:40:04.771223+00:00",
+    "total_items": 18,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7356478950,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-29T10:45",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1514",
+      "created_at": "2026-12-29T10:45:17Z"
+    },
+    {
+      "id": 7348106318,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-29T02:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1513",
+      "created_at": "2026-12-29T02:19:35Z"
+    },
     {
       "id": 7342915517,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
@@ -14,17 +28,17 @@
       "created_at": "2026-12-28T21:12:17Z"
     },
     {
-      "id": 7342915053,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 \u2014 [$50 bounty] Kamra + To",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635",
-      "created_at": "2026-12-28T21:12:16Z"
-    },
-    {
       "id": 7342915296,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 \u2014 [bounty] stdlib.csv tutorial \u2014 rep",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636",
+      "created_at": "2026-12-28T21:12:16Z"
+    },
+    {
+      "id": 7342915053,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 \u2014 [$50 bounty] Kamra + To",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635",
       "created_at": "2026-12-28T21:12:16Z"
     },
     {
