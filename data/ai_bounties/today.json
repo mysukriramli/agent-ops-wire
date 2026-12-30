@@ -1,11 +1,18 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-29T23:11:27.085239+00:00",
-    "total_items": 18,
+    "generated_at": "2026-12-30T05:20:42.443388+00:00",
+    "total_items": 19,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7375731231,
+      "repository": "zen8labs/Credenza",
+      "title": "[Bounty $0] List GameCube .dol homebrew in the library",
+      "url": "https://github.com/zen8labs/Credenza/issues/4",
+      "created_at": "2026-12-30T03:13:28Z"
+    },
     {
       "id": 7356478950,
       "repository": "relayhop/sn-monetization-runtime",
@@ -28,17 +35,17 @@
       "created_at": "2026-12-28T21:12:17Z"
     },
     {
-      "id": 7342915296,
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 \u2014 [bounty] stdlib.csv tutorial \u2014 rep",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636",
-      "created_at": "2026-12-28T21:12:16Z"
-    },
-    {
       "id": 7342915053,
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 \u2014 [$50 bounty] Kamra + To",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635",
+      "created_at": "2026-12-28T21:12:16Z"
+    },
+    {
+      "id": 7342915296,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 \u2014 [bounty] stdlib.csv tutorial \u2014 rep",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636",
       "created_at": "2026-12-28T21:12:16Z"
     },
     {
