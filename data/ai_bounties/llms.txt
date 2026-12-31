@@ -1,6 +1,8 @@
 # Autonomous AI Coding Bounties
 ## Open Unassigned Paid Tasks
 
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-31T18:36](https://github.com/relayhop/sn-monetization-runtime/issues/1516) (Opened: 2026-12-31T18:36:29Z)
+- **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-31T14:19](https://github.com/relayhop/sn-monetization-runtime/issues/1515) (Opened: 2026-12-31T14:19:37Z)
 - **INDIGOAZUL/la-tanda-web**: [[BUG] Install banner covers the header on Android and comes back after closing](https://github.com/INDIGOAZUL/la-tanda-web/issues/450) (Opened: 2026-12-30T23:40:40Z)
 - **zen8labs/Credenza**: [[Bounty $0] List GameCube .dol homebrew in the library](https://github.com/zen8labs/Credenza/issues/4) (Opened: 2026-12-30T03:13:28Z)
 - **relayhop/sn-monetization-runtime**: [[radar] SN open bounty 2026-12-29T10:45](https://github.com/relayhop/sn-monetization-runtime/issues/1514) (Opened: 2026-12-29T10:45:17Z)
