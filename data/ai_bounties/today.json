@@ -1,11 +1,18 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-30T23:20:59.380728+00:00",
-    "total_items": 19,
+    "generated_at": "2026-12-31T05:22:59.720371+00:00",
+    "total_items": 20,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7398273755,
+      "repository": "INDIGOAZUL/la-tanda-web",
+      "title": "[BUG] Install banner covers the header on Android and comes back after closing",
+      "url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/450",
+      "created_at": "2026-12-30T23:40:40Z"
+    },
     {
       "id": 7375731231,
       "repository": "zen8labs/Credenza",
