@@ -1,11 +1,18 @@
 {
   "metadata": {
     "domain": "ai_bounties",
-    "generated_at": "2026-12-31T23:13:57.878998+00:00",
+    "generated_at": "2027-01-01T05:44:37.026765+00:00",
     "total_items": 22,
     "schema_version": "1.0.0"
   },
   "open_tasks": [
+    {
+      "id": 7420964551,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2027-01-01T00:18",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1517",
+      "created_at": "2027-01-01T00:18:15Z"
+    },
     {
       "id": 7416225262,
       "repository": "relayhop/sn-monetization-runtime",
@@ -152,13 +159,6 @@
       "title": "[radar] SN open bounty 2026-12-28T18:54",
       "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1512",
       "created_at": "2026-12-28T18:54:08Z"
-    },
-    {
-      "id": 7336941096,
-      "repository": "relayhop/sn-monetization-runtime",
-      "title": "[radar] SN open bounty 2026-12-28T16:20",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1511",
-      "created_at": "2026-12-28T16:20:54Z"
     }
   ]
 }

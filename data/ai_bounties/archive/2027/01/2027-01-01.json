@@ -1,0 +1,164 @@
+{
+  "metadata": {
+    "domain": "ai_bounties",
+    "generated_at": "2027-01-01T05:44:37.026765+00:00",
+    "total_items": 22,
+    "schema_version": "1.0.0"
+  },
+  "open_tasks": [
+    {
+      "id": 7420964551,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2027-01-01T00:18",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1517",
+      "created_at": "2027-01-01T00:18:15Z"
+    },
+    {
+      "id": 7416225262,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-31T18:36",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1516",
+      "created_at": "2026-12-31T18:36:29Z"
+    },
+    {
+      "id": 7411744443,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-31T14:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1515",
+      "created_at": "2026-12-31T14:19:37Z"
+    },
+    {
+      "id": 7398273755,
+      "repository": "INDIGOAZUL/la-tanda-web",
+      "title": "[BUG] Install banner covers the header on Android and comes back after closing",
+      "url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/450",
+      "created_at": "2026-12-30T23:40:40Z"
+    },
+    {
+      "id": 7375731231,
+      "repository": "zen8labs/Credenza",
+      "title": "[Bounty $0] List GameCube .dol homebrew in the library",
+      "url": "https://github.com/zen8labs/Credenza/issues/4",
+      "created_at": "2026-12-30T03:13:28Z"
+    },
+    {
+      "id": 7356478950,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-29T10:45",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1514",
+      "created_at": "2026-12-29T10:45:17Z"
+    },
+    {
+      "id": 7348106318,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-29T02:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1513",
+      "created_at": "2026-12-29T02:19:35Z"
+    },
+    {
+      "id": 7342915517,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 \u2014 [bounty] Python port \u2014 find the sh",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637",
+      "created_at": "2026-12-28T21:12:17Z"
+    },
+    {
+      "id": 7342915053,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 \u2014 [$50 bounty] Kamra + To",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635",
+      "created_at": "2026-12-28T21:12:16Z"
+    },
+    {
+      "id": 7342915296,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 \u2014 [bounty] stdlib.csv tutorial \u2014 rep",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636",
+      "created_at": "2026-12-28T21:12:16Z"
+    },
+    {
+      "id": 7342914818,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 \u2014 [bounty] Python port \u2014 detecting s",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634",
+      "created_at": "2026-12-28T21:12:15Z"
+    },
+    {
+      "id": 7342914612,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3270 \u2014 [bounty] automorphic: Python-to-La",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4633",
+      "created_at": "2026-12-28T21:12:14Z"
+    },
+    {
+      "id": 7342914104,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3275 \u2014 [bounty] Python port \u2014 detect repl",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4631",
+      "created_at": "2026-12-28T21:12:13Z"
+    },
+    {
+      "id": 7342914394,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3274 \u2014 [bounty] stdlib.csv tutorial \u2014 rec",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632",
+      "created_at": "2026-12-28T21:12:13Z"
+    },
+    {
+      "id": 7342913739,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#3280 \u2014 [bounty] lsp-hover-signatures",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4630",
+      "created_at": "2026-12-28T21:12:11Z"
+    },
+    {
+      "id": 7342913471,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3283 \u2014 [bounty] stdlib.influx_line tutori",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4629",
+      "created_at": "2026-12-28T21:12:10Z"
+    },
+    {
+      "id": 7342913234,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3288 \u2014 [bounty] benchmark-ingest",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4628",
+      "created_at": "2026-12-28T21:12:10Z"
+    },
+    {
+      "id": 7342912895,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 \u2014 [$80 bounty] Kamra + To",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627",
+      "created_at": "2026-12-28T21:12:09Z"
+    },
+    {
+      "id": 7342912567,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3294 \u2014 [bounty] Python port \u2014 ten-pin bow",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4626",
+      "created_at": "2026-12-28T21:12:08Z"
+    },
+    {
+      "id": 7342912263,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3293 \u2014 [bounty] Python port \u2014 shelf life ",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4625",
+      "created_at": "2026-12-28T21:12:07Z"
+    },
+    {
+      "id": 7342911971,
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "title": "[Bounty] [BOUNTY $110] titantf/titan#4838 \u2014 Contract designer: \"Untitled bounty\", and the",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4624",
+      "created_at": "2026-12-28T21:12:06Z"
+    },
+    {
+      "id": 7340149408,
+      "repository": "relayhop/sn-monetization-runtime",
+      "title": "[radar] SN open bounty 2026-12-28T18:54",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1512",
+      "created_at": "2026-12-28T18:54:08Z"
+    }
+  ]
+}
